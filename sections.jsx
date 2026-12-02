@@ -10,25 +10,25 @@ const Reasons = () => (
         center
         eyebrow="WHY SHISHINOTE"
         title={<>シシノテが<span className="accent">選ばれる理由</span></>}
-        lead="他社では断られがちな「素材が揃っていない店舗」こそ、シシノテの得意領域です。"
+        lead="他社では断られがちな「素材がそろっていないお店」の制作こそ、シシノテが得意とするところです。"
       />
       <div className="reason-grid">
         <article className="reason-card">
           <span className="num">01</span>
-          <h3><span className="accent">マーケのプロ</span>が構成設計から伴走</h3>
-          <p>誰に何を伝えるか、どこで予約させるかを、店舗マーケ経験豊富なディレクターが設計。「作って終わり」のWebではなく、来店・予約につながる導線を組み立てます。</p>
-          <div className="stat">構成・コピー・写真の見せ方まで一貫</div>
+          <h3><span className="accent">マーケティングのプロ</span>が構成設計から伴走</h3>
+          <p>誰に何を伝えるか、どこで予約につなげるかを、店舗マーケティングの経験豊富なディレクターが設計します。「作って終わり」のWebサイトではなく、来店や予約につながる導線をしっかりと組み立てます。</p>
+          <div className="stat">構成・コピー・写真の見せ方まで一貫して対応</div>
         </article>
         <article className="reason-card">
           <span className="num">02</span>
           <h3>素材は<span className="accent">スマホ写真</span>と箇条書きでOK</h3>
-          <p>写真補正、撮影指示書の作成、原稿のたたき台まで全部こちらで整えます。店舗側にお願いするのは、お店の魅力と現状を教えていただくことだけ。</p>
+          <p>写真補正や撮影指示書の作成、原稿のたたき台づくりまで、すべてシシノテで対応します。お客様にお願いするのは、お店の魅力と現状をお聞かせいただくことだけです。</p>
           <div className="stat">「素材ゼロ」からのご依頼にも対応</div>
         </article>
         <article className="reason-card">
           <span className="num">03</span>
-          <h3>料金は<span className="accent">完全明朗</span>・必要なときだけ保守</h3>
-          <p>お見積もりは事前明示が原則で、ご了承いただいた範囲を超える追加請求は行いません。公開後の保守も月額5,000円〜の必要分だけで、年間契約は不要です。</p>
+          <h3><span className="accent">明朗な料金体系</span>・保守は必要なときだけ</h3>
+          <p>費用は事前にお見積もりで明確にご提示し、ご了承いただいた範囲を超える追加請求はいたしません。公開後の保守も月額5,000円〜で必要なときだけご利用いただけ、年間契約は不要です。</p>
           <div className="stat">追加費用は事前に必ずご相談</div>
         </article>
       </div>
@@ -104,8 +104,8 @@ const BeforeAfter = () => (
     <Container>
       <SectionHead
         eyebrow="BEFORE / AFTER"
-        title={<>スマホ写真が、<br/><span className="accent">Web素材</span>に生まれ変わる。</>}
-        lead="お客様から送られてきたスマホ写真を、シシノテが Web 用に補正・整理します（バーをドラッグして比較）。"
+        title={<>スマホ写真が、<br/><span className="accent">Web素材</span>に生まれ変わります。</>}
+        lead="お客様からお送りいただいたスマホ写真を、シシノテがWebサイト用に補正・調整します（バーをドラッグして比較できます）。"
       />
       <div className="ba-grid">
         <BeforeAfterCard
@@ -139,7 +139,7 @@ const DIAG_QUESTIONS = [
     q: "現在のWebサイトの状況を教えてください",
     options: [
       { label: "まだHPは無い（SNSのみ）", score: { mini: 2, std: 1, prem: 0 } },
-      { label: "古いHPを刷新したい", score: { mini: 1, std: 3, prem: 1 } },
+      { label: "古いWebサイトを刷新したい", score: { mini: 1, std: 3, prem: 1 } },
       { label: "新店舗のオープン告知が必要", score: { mini: 3, std: 1, prem: 0 } },
       { label: "集客を本気で伸ばしたい", score: { mini: 0, std: 2, prem: 3 } },
     ]
@@ -181,7 +181,7 @@ const DIAG_QUESTIONS = [
 const PLAN_INFO = {
   mini: {
     badge: "おすすめプラン",
-    name: "ミニマム（LP1枚）",
+    name: "ミニマムLP",
     price: "30,000円〜",
     items: [
       "1ページLP・5セクションまで",
@@ -206,7 +206,7 @@ const PLAN_INFO = {
     name: "プレミアム",
     price: "300,000円〜",
     items: [
-      "本格サイト + LP1本",
+      "3〜5ページ + LP1本",
       "MEO初期整備・口コミ導線設計",
       "SNS/広告用コピー作成",
       "月次アクセス解析レポート"
@@ -254,8 +254,8 @@ const DiagnosticTool = () => {
             <span style={{ background: "linear-gradient(180deg, transparent 62%, rgba(247,183,51,.5) 62%)", padding: "0 4px" }}>プランと概算費用</span>
           </h2>
           <p style={{ color: "rgba(255,255,255,.78)", fontSize: 16, lineHeight: 1.9, fontWeight: 700, marginTop: 18 }}>
-            業種・規模・目的を5つの質問でお聞きするだけ。匿名でもご利用いただけます。<br/>
-            お見積もりはあくまで目安。正式な金額は無料相談でお出しします。
+            業種・規模・目的について5つの質問にお答えいただくだけです。匿名でもご利用いただけます。<br/>
+            表示されるお見積もりはあくまで目安です。正式な金額は無料相談にてご提示します。
           </p>
           <div style={{ marginTop: 28, display: "flex", gap: 16, flexWrap: "wrap" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 14, fontWeight: 800 }}>

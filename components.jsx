@@ -138,15 +138,15 @@ const Hero = ({ variant }) => {
         <span className="nowrap"><span className="hl">集客</span>につながる</span><wbr/>
         <span className="nowrap">Webサイトを、</span><br/>
         <span className="nowrap"><span className="accent">写真も原稿も</span></span><wbr/>
-        <span className="nowrap">丸ごとお任せ。</span>
+        <span className="nowrap">丸ごとお任せください。</span>
       </>,
-      lead: "スマホ写真と箇条書きでOK。マーケのプロが構成・コピー・写真補正まで整え、予約・来店につながる店舗Webを制作します。",
+      lead: "スマホ写真と箇条書きがあれば大丈夫です。マーケティングのプロが構成・コピー・写真補正までまとめて手がけ、予約・来店につながる店舗のWebサイトを制作します。",
       cta: "まずは無料相談",
       sub: "制作イメージを見る",
       offer: {
         head: "ご相談無料",
-        strong: "店舗ヒアリングから構成案までを無料でご提示",
-        small: "概算費用・進め方をご提案。営業の電話は一切しません"
+        strong: "ヒアリングから構成案まで無料でご提示",
+        small: "概算費用と進め方をご提案します。営業の電話は一切いたしません。"
       }
     },
     B: {
@@ -177,7 +177,7 @@ const Hero = ({ variant }) => {
       sub: "制作例を見る",
       offer: {
         head: "初期費用",
-        strong: "30,000円〜（LP1枚プラン）",
+        strong: "30,000円〜",
         small: "保守は必要なときだけ・月額5,000円〜"
       }
     }
@@ -229,11 +229,11 @@ const Hero = ({ variant }) => {
         </div>
         <div>
           <span className="label">原稿作成</span>
-          <span className="value"><span className="accent">プロ</span><span className="unit">が代筆</span></span>
+          <span className="value"><span className="accent">プロ</span><span className="unit">が執筆</span></span>
         </div>
         <div>
           <span className="label">構成設計</span>
-          <span className="value"><span className="accent">マーケ視点</span><span className="unit">で組み立て</span></span>
+          <span className="value"><span className="accent">マーケティング視点</span><span className="unit">で組み立て</span></span>
         </div>
         <div>
           <span className="label">初期費用</span>
@@ -250,14 +250,14 @@ const Hero = ({ variant }) => {
 const PainBar = () => (
   <section className="pain-bar" aria-label="よくあるお悩み">
     <div className="pain-inner">
-      <h3>こんなお悩み、<span className="underline">全部任せてOK</span>です</h3>
+      <h3>こんなお悩み、<span className="underline">すべてお任せください</span></h3>
       <ul className="pain-list">
         <li>写真がスマホで撮ったものしかない</li>
         <li>文章を書く時間がない</li>
-        <li>何を載せればいいか分からない</li>
+        <li>何を載せればいいかわからない</li>
         <li>大手の制作会社は高くて手が出ない</li>
-        <li>SNSはあるけどHPが無い</li>
-        <li>古いHPを刷新したい</li>
+        <li>SNSはあるけれどWebサイトがない</li>
+        <li>古いWebサイトを刷新したい</li>
       </ul>
     </div>
   </section>

@@ -9,13 +9,13 @@ const Plans = () => (
       <SectionHead
         center
         eyebrow="PRICING"
-        title={<><span className="accent">3万円</span>から、料金は<span className="hl">完全明朗</span></>}
-        lead="初期制作費でサイトを公開できる状態まで整えます。公開後の更新は必要なときだけ。追加料金は事前明示が原則です。"
+        title={<><span className="accent">3万円</span>から、わかりやすい<span className="hl">明朗会計</span></>}
+        lead="初期制作費の中で、Webサイトを公開できる状態まで仕上げます。全プラン共通の基本対応を含んでおり、ページ数・追加導線・集客支援の範囲によってプランが異なります。"
       />
       <div className="plan-grid">
         <article className="plan-card">
-          <p className="plan-label">まずはお手軽に</p>
-          <h3>ミニマム（LP1枚）</h3>
+          <p className="plan-label">まずは体験予約ページから</p>
+          <h3>ミニマムLP</h3>
           <p className="price">30,000<small>円〜</small></p>
           <p className="plan-note">1ページで、お店の魅力と問い合わせ導線をシンプルに整えます。</p>
           <ul className="plan-features">
@@ -29,7 +29,7 @@ const Plans = () => (
         </article>
         <article className="plan-card highlight">
           <span className="ribbon">人気No.1</span>
-          <p className="plan-label">店舗サイトをしっかり整える</p>
+          <p className="plan-label">予約前の不安まで解消</p>
           <h3>スタンダード</h3>
           <p className="price">100,000<small>円〜</small></p>
           <p className="plan-note">店舗情報をしっかり整理し、予約・問い合わせにつながる基本サイトを作ります。</p>
@@ -43,12 +43,12 @@ const Plans = () => (
           <div className="cta"><Button variant="primary" full href="#contact">このプランで相談 →</Button></div>
         </article>
         <article className="plan-card">
-          <p className="plan-label">集客施策までまとめて</p>
+          <p className="plan-label">集客施策までまとめて支援</p>
           <h3>プレミアム</h3>
           <p className="price">300,000<small>円〜</small></p>
           <p className="plan-note">サイト制作に加え、GoogleマップやSNSまで含めた集客導線を整えます。</p>
           <ul className="plan-features">
-            <li>本格サイト + LP1本</li>
+            <li>3〜5ページ + LP1本</li>
             <li>MEO初期整備</li>
             <li>口コミ依頼導線の設計</li>
             <li>SNS/広告用コピー作成</li>
@@ -71,7 +71,7 @@ const Compare = () => (
         center
         eyebrow="COMPARISON"
         title={<>他社との<span className="accent">違い</span>を、正直に比較</>}
-        lead="フリーランス・大手制作会社それぞれに良さがあります。シシノテが向く方の特徴を見極めてください。"
+        lead="フリーランス・大手制作会社それぞれに良さがあります。シシノテがどのような方に向いているか、ぜひ比較してみてください。"
       />
       <div className="compare-wrap">
         <table className="compare-table">
@@ -95,14 +95,14 @@ const Compare = () => (
             </tr>
             <tr>
               <td>素材（写真・原稿）の準備</td>
-              <td className="us">お任せ可・補正/原稿作成込み</td>
-              <td className="bad">基本ご自身で用意</td>
+              <td className="us">お任せ可（補正・原稿作成込み）</td>
+              <td className="bad">基本はご自身で用意</td>
               <td>別途料金で対応</td>
             </tr>
             <tr>
-              <td>マーケ視点の構成設計</td>
-              <td className="us">標準対応・専任ディレクター</td>
-              <td className="bad">対応者によりばらつき</td>
+              <td>マーケティング視点の構成設計</td>
+              <td className="us">標準対応（専任ディレクター）</td>
+              <td className="bad">対応者によりばらつきあり</td>
               <td>標準対応</td>
             </tr>
             <tr>
@@ -113,14 +113,14 @@ const Compare = () => (
             </tr>
             <tr>
               <td>追加料金の扱い</td>
-              <td className="us">見積もり時に事前明示</td>
+              <td className="us">お見積もり時に事前明示</td>
               <td className="bad">対応者により差が大きい</td>
-              <td>契約に準ずる</td>
+              <td>契約内容に準ずる</td>
             </tr>
             <tr>
               <td>公開後の運用相談</td>
               <td className="us">月額5,000円〜・解約自由</td>
-              <td>都度見積もり</td>
+              <td>都度お見積もり</td>
               <td className="bad">年間契約が多い</td>
             </tr>
           </tbody>
@@ -201,23 +201,23 @@ const Guarantee = () => (
       <SectionHead
         center
         eyebrow="OUR PROMISE"
-        title={<>安心して任せていただくための<br/><span className="accent">3つの約束</span></>}
+        title={<>安心してお任せいただくための<br/><span className="accent">3つの約束</span></>}
       />
       <div className="guarantee-grid">
         <article className="guarantee-card">
           <span className="seal">事前<br/>明示</span>
           <h3>追加料金は<br/>事前に必ずご相談</h3>
-          <p>見積もり段階で発生しうる費用を事前にご案内し、ご了承いただいた範囲を超える追加請求は行いません。「気づいたら高くなっていた」を防ぐ、明朗会計を約束します。</p>
+          <p>お見積もりの段階で発生しうる費用を事前にご案内し、ご了承いただいた範囲を超える追加請求はいたしません。「気づいたら高くなっていた」ということがないように、明朗会計をお約束します。</p>
         </article>
         <article className="guarantee-card">
           <span className="seal">伴走型<br/>制作</span>
-          <h3>素材ゼロから<br/>公開まで一気通貫</h3>
-          <p>写真補正・撮影指示書・原稿のたたき台までシシノテで整えます。「写真が無い」「文章が書けない」状態でも、店舗側の準備負担を最小限にして公開まで進めます。</p>
+          <h3>素材ゼロから<br/>公開まで一貫サポート</h3>
+          <p>写真補正や撮影指示書の作成、原稿のたたき台づくりまでシシノテが担当します。「写真がない」「文章が書けない」という状態でも、お客様のご負担を最小限に抑えながら公開まで進めます。</p>
         </article>
         <article className="guarantee-card">
           <span className="seal">縛り<br/>なし</span>
           <h3>公開後の保守は<br/>必要なときだけ</h3>
-          <p>月額保守は5,000円〜・解約自由。年間契約や違約金はありません。「公開後しばらく動きが無い時期」は止めて、繁忙期だけ再開する使い方もできます。</p>
+          <p>月額保守は5,000円〜で、いつでも解約できます。年間契約や違約金はありません。公開後しばらく動きがない時期は一度停止し、繁忙期だけ再開するといった使い方もできます。</p>
         </article>
       </div>
     </Container>
@@ -234,32 +234,32 @@ const Flow = () => (
         center
         eyebrow="FLOW"
         title={<>無料相談から<span className="accent">公開まで</span>の流れ</>}
-        lead="店舗側にお願いするのは、ヒアリングと2回の確認だけ。残りはすべてシシノテで進めます。"
+        lead="お客様にお願いするのは、ヒアリングと2回のご確認だけです。残りの作業はすべてシシノテで進めます。"
       />
       <ol className="flow-list">
         <li>
           <span className="step-num">STEP 01</span>
           <span className="duration">当日〜翌営業日</span>
           <h3>無料相談</h3>
-          <p>業種・必要なページ・素材の状況を確認。概算と進め方をお伝えします。</p>
+          <p>業種や必要なページ、素材の状況をお伺いし、概算費用と進め方をお伝えします。</p>
         </li>
         <li>
           <span className="step-num">STEP 02</span>
           <span className="duration">2〜3日</span>
           <h3>構成提案</h3>
-          <p>誰に何を伝えるかを整理し、ページ構成・予約導線・素材リストを決定。</p>
+          <p>誰に何を伝えるかを整理し、ページ構成・予約導線・必要な素材リストを決定します。</p>
         </li>
         <li>
           <span className="step-num">STEP 03</span>
           <span className="duration">1〜2週間</span>
-          <h3>制作・整え</h3>
-          <p>スマホ写真と箇条書きをWeb向けに整え、デザイン・コピー・公開設定を進めます。</p>
+          <h3>制作・仕上げ</h3>
+          <p>お預かりしたスマホ写真と箇条書きをWebサイト向けに仕上げ、デザイン・コピー制作・公開設定まで進めます。</p>
         </li>
         <li>
           <span className="step-num">STEP 04</span>
           <span className="duration">公開後</span>
           <h3>公開・改善</h3>
-          <p>公開時の動作確認と、次に見直すとよいポイントをご提案します。</p>
+          <p>公開時の動作確認を行い、次に見直すとよいポイントをご提案します。</p>
         </li>
       </ol>
     </Container>
@@ -279,14 +279,14 @@ const FAQ = () => (
         title={<>よくある<span className="accent">ご質問</span></>}
       />
       <div className="faq-grid">
-        <FAQItem q="写真や文章がなくても本当に依頼できますか？" a="可能です。スマホ写真の補正、撮影指示書の作成、ヒアリングからの文章作成まで、ご状況に合わせて進め方をご提案します。素材ゼロからのご依頼が全体の約7割です。" />
-        <FAQItem q="無料デモサイトとは何ですか？" a="ご相談前に、業種・店舗名・特徴をお伝えいただければ、シシノテで1ページのデモサイトを無料で制作します。契約義務はなく、気に入らなければ破棄でOKです。" />
-        <FAQItem q="公開までどれくらいかかりますか？" a="LP1枚で2〜3週間、3〜5ページの基本サイトで4〜6週間が目安です。素材の準備状況や修正のラリーによって前後しますが、シシノテ側で巻き取れる作業が多いので、店舗側の負担は少なく進められます。" />
-        <FAQItem q="修正回数に上限はありますか？" a="プランごとに目安の回数を事前にご案内します。回数を超える大幅な修正や、構成自体の変更が必要な場合は、別途お見積もりとなることがあります。ご了承いただいた範囲を超える追加請求は行いません。" />
-        <FAQItem q="スマホ写真をどこまで整えられますか？" a="明るさ、色味、傾き、余計な写り込み、Web用の切り出しなどを整えられます。実物と違う設備や商品を追加するような、誤認につながる加工は行いません。" />
-        <FAQItem q="予約システムも作れますか？" a="既存の予約サイト、LINE、Googleフォームなどとの連携を基本にします。独自予約システムが必要な場合は別見積もりです。" />
-        <FAQItem q="公開後の更新は誰が行いますか？" a="月額保守プラン（5,000円〜）でシシノテが対応、または操作レクチャー込みで店舗様ご自身で更新、どちらも選べます。プランは解約自由です。" />
-        <FAQItem q="エリアはどこまで対応していますか？" a="基本はオンラインで全国対応します。出張撮影は別途お見積もりで、首都圏・関西圏は対応実績があります。それ以外のエリアもまずはご相談ください。" />
+        <FAQItem q="写真や文章がなくても本当に依頼できますか？" a="はい、ご依頼いただけます。スマホ写真の補正や撮影指示書の作成、ヒアリングをもとにした文章作成まで、ご状況に合わせて進め方をご提案します。素材ゼロからのご依頼が全体の約7割です。" />
+        <FAQItem q="無料デモサイトとは何ですか？" a="ご相談前に、業種・店舗名・特徴をお伝えいただければ、シシノテで1ページのデモサイトを無料で制作します。ご契約の義務はなく、お気に召さなければそのまま破棄していただいて問題ありません。" />
+        <FAQItem q="公開までどれくらいかかりますか？" a="1ページのLPで2〜3週間、3〜5ページの基本サイトで4〜6週間が目安です。素材の準備状況や修正のやり取りによって前後しますが、シシノテでお引き受けできる作業が多いため、お客様のご負担を抑えながら進められます。" />
+        <FAQItem q="修正回数に上限はありますか？" a="プランごとに目安となる修正回数を事前にご案内します。その回数を超える大幅な修正や構成自体の変更が必要な場合は、別途お見積もりとなることがあります。なお、ご了承いただいた範囲を超える追加請求はいたしません。" />
+        <FAQItem q="スマホ写真はどこまで補正できますか？" a="明るさや色味、傾きの調整、余計な写り込みの除去、Webサイト用のトリミング（切り出し）などに対応できます。実物と異なる設備や商品を追加するような、誤認につながる加工は行いません。" />
+        <FAQItem q="予約システムも作れますか？" a="既存の予約サイトやLINE、Googleフォームなどとの連携を基本としています。独自の予約システムが必要な場合は、別途お見積もりとなります。" />
+        <FAQItem q="公開後の更新は誰が行いますか？" a="月額保守プラン（5,000円〜）でシシノテにお任せいただく方法と、操作方法のレクチャーを受けたうえでお客様ご自身で更新いただく方法のどちらも選べます。保守プランはいつでも解約できます。" />
+        <FAQItem q="対応エリアはどこまでですか？" a="基本的にはオンラインにて全国対応しています。出張撮影は別途お見積もりとなり、首都圏・関西圏での対応実績があります。それ以外のエリアについても、まずはご相談ください。" />
       </div>
     </Container>
   </section>
