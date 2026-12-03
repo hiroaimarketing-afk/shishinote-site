@@ -1,33 +1,57 @@
-// シシノテ — 料金の理由・写真補正例
+const TopHero = () => (
+  <section className="top-hero" id="top">
+    <Container className="top-hero-layout">
+      <div className="top-hero-copy">
+        <Eyebrow>店舗向けホームページ制作「シシノテ」</Eyebrow>
+        <h1>スマホ写真だけで、<wbr />予約が増えるお店の<wbr />ホームページを。</h1>
+        <p>美容室・飲食店・ジムなど小規模店舗専門。文章も写真補正も、ヒアリングからまるごとお任せ。</p>
+        <div className="top-hero-actions">
+          <Button href="#contact" large>30分の無料相談を予約する</Button>
+          <a href="#works">制作実績を見る ↓</a>
+        </div>
+      </div>
+      <img className="top-hero-image" src="assets/concepts/shishinote-fv-v2-right-visual-clean.png" width="895" height="620" alt="スマホ写真と箇条書きのメモから、写真補正・文章作成・予約導線を経て完成した店舗サイトのイメージ" fetchpriority="high" />
+    </Container>
+  </section>
+);
 
-const Reasons = () => (
-  <section className="section pricing-section" id="why">
+const ToolAndPainBar = () => (
+  <section className="tool-band" id="pain">
     <Container>
-      <h2 className="section-title" id="why-title">「最初の見積もりと違う」「ずっと月額が抜けない」をなくしました。</h2>
-      <div className="pricing-grid">
-        <article className="pricing-card">
-          <h3>必要なものをすべて含んだ買い切り価格</h3>
-          <p>文章のたたき台作成、スマホ写真の明るさ・色味補正、予約ボタンへの導線設計、スマホ画面対応まで制作費に含まれています。表示価格以外に、ご説明のない追加費用はいただきません。</p>
-        </article>
-        <article className="pricing-card">
-          <h3>公開後の保守は「任意」。当社への月額費用は0円にできる</h3>
-          <p>「最初は更新も全部まかせたい」「落ち着いたら毎月の固定費を最小限にしたい」に合わせて、公開後のプランは毎月自由に見直せます。保守を外せば<strong>シシノテへの月額費用は0円になり、毎月かかるのはWixのプラン料金（実費）だけ</strong>。最低契約期間も解約金もありません。</p>
-          <div className="pricing-notes">
-            <p>※標準のWix「ライト」プランで月1,000〜1,500円程度が目安です（独自ドメイン費用等は実費）。</p>
-          </div>
-        </article>
-        <article className="pricing-card">
-          <h3>ドメインもWixサイトも、最初からお店のもの</h3>
-          <p>ホームページの住所（ドメイン）は最初からお店の名義でご用意し、サイト本体もお店のWixアカウント上で制作します。公開後（または保守終了時）は管理権限を完全にお店へお渡しし、シシノテ側の権限を外せるため、自社更新や将来の引き継ぎも安心です。</p>
-        </article>
+      <h2>おなじみのツールと、つなげて作れます</h2>
+      <ul className="tool-list">
+        {["Googleマップ", "Instagram", "LINE", "既存予約サイト", "Wix"].map(tool => <li key={tool}>{tool}</li>)}
+      </ul>
+      <p className="tool-note">※サービス名は各社の商標または登録商標です。</p>
+      <ul className="pain-list">
+        {["スマホ写真しかない", "文章を書く時間がない", "何を載せればいいか分からない"].map(pain => <li key={pain}>{pain}</li>)}
+      </ul>
+    </Container>
+  </section>
+);
+
+const ServiceOverview = () => (
+  <section className="section" id="service">
+    <Container>
+      <SectionHead center title="素材ゼロから、予約につながる1ページを。" />
+      <div className="value-grid">
+        {[
+          ["構成・文章たたき台作成", "ヒアリングから文章たたき台を作成", "icon_document_creation_transparent.png"],
+          ["スマホ写真補正・撮影ガイド", "スマホ撮影のコツ案内と写真補正", "icon_photo_retouch_transparent.png"],
+          ["Googleマップ・SNS・予約導線設計", "Googleマップ・SNSから予約を増やす", "icon_booking_flow_transparent.png"],
+          ["Wix制作＆将来の業務システム連携", "予約管理・業務アプリ連携（bescode）", "completed_web_mockup_transparent.png"],
+        ].map(([title, description, image]) => (
+          <article className="value-card" key={title}>
+            <img src={`assets/concepts/${image}`} alt="" loading="lazy" />
+            <h3>{title}</h3>
+            <p>{description}</p>
+          </article>
+        ))}
       </div>
     </Container>
   </section>
 );
 
-// ========================================================================
-// BEFORE / AFTER — slider showing photo correction
-// ========================================================================
 const BeforeAfterCard = ({ before, after, title, desc }) => {
   const [pos, setPos] = React.useState(50);
   const ref = React.useRef(null);
@@ -74,8 +98,8 @@ const BeforeAfterCard = ({ before, after, title, desc }) => {
         onMouseDown={onDown}
         onTouchStart={onDown}
       >
-        <img className="after" src={after} alt="" />
-        <img className="before" src={before} alt="" />
+        <img className="after" loading="lazy" src={after} alt="" />
+        <img className="before" loading="lazy" src={before} alt="" />
         <span className="tag before-tag">BEFORE</span>
         <span className="tag after-tag">AFTER</span>
         <div className="handle"></div>
@@ -119,6 +143,3 @@ const BeforeAfter = () => (
     </Container>
   </section>
 );
-
-window.Reasons = Reasons;
-window.BeforeAfter = BeforeAfter;
