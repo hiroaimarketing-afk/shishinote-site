@@ -1,4 +1,4 @@
-﻿// シシノテ LP v2 — Components
+// シシノテ LP v2 — Components
 // Babel transpiles this; exports go on window for cross-script sharing.
 
 // ========================================================================
@@ -7,56 +7,6 @@
 const Container = ({ children, className = "" }) => (
   <div className={`container ${className}`}>{children}</div>
 );
-
-// Line-drawn brand-safe icons (no emoji / Unicode pictographs).
-// Stroke = currentColor so they inherit accent.
-const Icon = {
-  check: (p) => (
-    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" {...p}>
-      <polyline points="4 11 8 15 16 6" />
-    </svg>
-  ),
-  cross: (p) => (
-    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" {...p}>
-      <line x1="5" y1="5" x2="15" y2="15" />
-      <line x1="15" y1="5" x2="5" y2="15" />
-    </svg>
-  ),
-  arrowRight: (p) => (
-    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" {...p}>
-      <line x1="4" y1="10" x2="16" y2="10" />
-      <polyline points="11 5 16 10 11 15" />
-    </svg>
-  ),
-  drag: (p) => (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...p}>
-      <polyline points="9 6 4 12 9 18" />
-      <polyline points="15 6 20 12 15 18" />
-    </svg>
-  ),
-  sparkle: (p) => (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...p}>
-      <path d="M12 3 L13.5 9 L19.5 10.5 L13.5 12 L12 18 L10.5 12 L4.5 10.5 L10.5 9 Z" />
-    </svg>
-  ),
-  gift: (p) => (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...p}>
-      <rect x="3" y="8" width="18" height="13" rx="1" />
-      <line x1="12" y1="8" x2="12" y2="21" />
-      <line x1="3" y1="13" x2="21" y2="13" />
-      <path d="M12 8c-1.5-3-6-3-6 0 0 1 1 2 3 2h3" />
-      <path d="M12 8c1.5-3 6-3 6 0 0 1-1 2-3 2h-3" />
-    </svg>
-  ),
-  coin: (p) => (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...p}>
-      <circle cx="12" cy="12" r="9" />
-      <path d="M14 8.5h-3.5a1.5 1.5 0 0 0 0 3h3a1.5 1.5 0 0 1 0 3H10" />
-      <line x1="12" y1="7" x2="12" y2="8.5" />
-      <line x1="12" y1="14.5" x2="12" y2="17" />
-    </svg>
-  ),
-};
 
 const Eyebrow = ({ children }) => <p className="eyebrow">{children}</p>;
 
@@ -81,20 +31,6 @@ const Button = ({ children, variant = "primary", href = "#", onClick, type, disa
 };
 
 // ========================================================================
-// URGENCY BAR (top notification)
-// ========================================================================
-const UrgencyBar = ({ enabled }) => {
-  if (!enabled) return null;
-  return (
-    <div className="urgency-bar">
-      <span><span className="dot"></span>今月の受付 <strong>&nbsp;残り3枠</strong></span>
-      <span aria-hidden="true">·</span>
-      <span>無料相談から成約で <strong>&nbsp;初期費用 最大2万円OFF</strong></span>
-    </div>
-  );
-};
-
-// ========================================================================
 // HEADER
 // ========================================================================
 const Header = () => {
@@ -115,7 +51,7 @@ const Header = () => {
         <a href="#why" onClick={() => setOpen(false)}>選ばれる理由</a>
         <a href="#proof" onClick={() => setOpen(false)}>制作イメージ</a>
         <a href="#plans" onClick={() => setOpen(false)}>料金</a>
-        <a href="#diagnose" onClick={() => setOpen(false)}>簡単見積もり</a>
+        <a href="#cost-examples" onClick={() => setOpen(false)}>費用イメージ</a>
         <a href="#flow" onClick={() => setOpen(false)}>制作の流れ</a>
         <a href="#faq" onClick={() => setOpen(false)}>FAQ</a>
       </nav>
@@ -124,129 +60,36 @@ const Header = () => {
   );
 };
 
-// ========================================================================
-// HERO — 3 variants (A/B/C)
-// ========================================================================
-const Hero = ({ variant }) => {
-  // A: ベネフィット訴求（マーケのプロが集客につながるWebを）
-  // B: 無料デモサイト訴求
-  // C: 3万円〜のスペック訴求（元のシシノテ）
-  const content = {
-    A: {
-      flag: { badge: <Icon.sparkle width="14" height="14" />, text: "マーケティングのプロが伴走" },
-      title: <>
-        <span className="nowrap"><span className="hl">集客</span>につながる</span><wbr/>
-        <span className="nowrap">Webサイトを、</span><br/>
-        <span className="nowrap"><span className="accent">写真も原稿も</span></span><wbr/>
-        <span className="nowrap">丸ごとお任せください。</span>
-      </>,
-      lead: "スマホ写真と箇条書きがあれば大丈夫です。マーケティングのプロが構成・コピー・写真補正までまとめて手がけ、予約・来店につながる店舗のWebサイトを制作します。",
-      cta: "まずは無料相談",
-      sub: "制作イメージを見る",
-      offer: {
-        head: "ご相談無料",
-        strong: "ヒアリングから構成案まで無料でご提示",
-        small: "概算費用と進め方をご提案します。営業の電話は一切いたしません。"
-      }
-    },
-    B: {
-      flag: { badge: <Icon.gift width="14" height="14" />, text: "ご相談者限定" },
-      title: <>
-        あなたの店舗の<br/>
-        <span className="accent">デモサイト</span>を<br/>
-        <span className="hl">無料で作成</span>します。
-      </>,
-      lead: "「契約前に仕上がりが見たい」を解決。業種・店名・特徴をお伝えいただければ、シシノテがゼロから1ページのデモを無料で制作します。",
-      cta: "無料でデモを依頼する",
-      sub: "サンプルを見る",
-      offer: {
-        head: "デモ制作料",
-        strong: "0円・契約義務なし",
-        small: "気に入らなければそのまま破棄でOK"
-      }
-    },
-    C: {
-      flag: { badge: <Icon.coin width="14" height="14" />, text: "3万円から始められる" },
-      title: <>
-        <span className="accent">3万円から</span>LP・<br/>
-        WEBサイト制作<br/>
-        <span className="hl">まるっとお任せ！</span>
-      </>,
-      lead: "スマホ写真と箇条書きから、プロが構成を整え、予約・来店につながるWebサイトを制作します。",
-      cta: "まずは無料見積もり",
-      sub: "制作例を見る",
-      offer: {
-        head: "初期費用",
-        strong: "30,000円〜",
-        small: "保守は必要なときだけ・月額5,000円〜"
-      }
-    }
-  };
-  const c = content[variant] || content.A;
-
-  return (
-    <section className="hero" id="top">
-      <div className="hero-inner">
-        <div className="hero-copy">
-          <span className="hero-flag">
-            <span className="badge">{c.flag.badge}</span>
-            {c.flag.text}
-          </span>
-          <h1>{c.title}</h1>
-          <p className="hero-lead">{c.lead}</p>
-          <div className="hero-actions">
-            <Button variant="primary" large href="#contact">{c.cta} →</Button>
-            <Button variant="secondary" large href="#proof">{c.sub}</Button>
-          </div>
-          <div className="hero-offer">
-            <div className="gift">
-              {variant === "B" ? <Icon.gift width="22" height="22" />
-                : variant === "C" ? <Icon.coin width="22" height="22" />
-                : <Icon.check width="22" height="22" />}
-            </div>
-            <div className="body">
-              <span className="head">{c.offer.head}</span>
-              <strong>{c.offer.strong}</strong>
-              <small>{c.offer.small}</small>
-            </div>
-          </div>
+const Hero = () => (
+  <section className="pricing-hero" id="top">
+    <Container>
+      <nav className="pricing-breadcrumb" aria-label="パンくずリスト"><a href="./">ホーム</a> ＞ 料金プラン</nav>
+      <h1>買い切り59,800円から。公開後のシシノテ月額費用は「0円」にもできる明朗料金。</h1>
+      <p>シシノテは、美容室・飲食店・ジムなど小規模店舗のためのホームページ制作サービスです。文章や写真がまだ揃っていなくても、ヒアリングから原稿作成・写真補正・予約導線づくりまでまとめて対応。公開後、<strong>当社への月額費用は0円にでき、毎月かかるのはWixのプラン料金（実費）だけ</strong>に抑えられます。あとから高額な追加請求や、やめられない長期契約はありません。</p>
+      <div className="pricing-grid pricing-grid-two">
+        <div className="pricing-card">
+          <p><strong>制作費（買い切り・初回のみ）</strong></p>
+          <p className="pricing-amount"><strong>59,800円〜</strong>（税込）</p>
+          <p>1店舗・1ページ完結／おすすめ「集客・MEOスタンダード」は <strong>98,000円</strong>（税込）</p>
         </div>
-        <div className="hero-visual" aria-label="スマホ写真とメモをWebサイトに整える流れ">
-          <picture className="hero-visual-picture">
-            <source media="(max-width: 880px)" srcSet="assets/concepts/shishinote-fv-sp-v3-visual-user-edited.png" />
-            <img
-              className="hero-visual-image"
-              src="assets/concepts/shishinote-fv-v2-right-visual-clean.png"
-              alt="スマホ写真と箇条書きメモから、写真補正、文章作成、予約導線を整えてWebサイトに仕上げる流れ"
-            />
-          </picture>
+        <div className="pricing-card">
+          <p><strong>公開後の運用・保守（任意）</strong></p>
+          <p className="pricing-amount"><strong>シシノテへの月額 0円〜</strong>（税込）</p>
+          <p>更新・管理代行（月2回更新込み）の「おまかせ保守」は <strong>月額 4,980円</strong>（税込）／いつでもシシノテ月額0円（Wix実費のみ）へ切替OK</p>
         </div>
       </div>
-      <div className="hero-trust">
-        <div>
-          <span className="label">素材準備</span>
-          <span className="value"><span className="accent">スマホ写真</span><span className="unit">でOK</span></span>
-        </div>
-        <div>
-          <span className="label">原稿作成</span>
-          <span className="value"><span className="accent">プロ</span><span className="unit">が執筆</span></span>
-        </div>
-        <div>
-          <span className="label">構成設計</span>
-          <span className="value"><span className="accent">マーケティング視点</span><span className="unit">で組み立て</span></span>
-        </div>
-        <div>
-          <span className="label">初期費用</span>
-          <span className="value"><span className="accent">30,000円</span><span className="unit">〜</span></span>
-        </div>
+      <div className="pricing-notes">
+        <p>※公開後のサイト維持には、Wixの有料プラン料金（標準「ライト」プラン目安：月1,000〜1,500円程度）や独自ドメイン費用などの実費が別途かかります（お店からWix等へ直接お支払い）。</p>
       </div>
-    </section>
-  );
-};
+      <ul className="pricing-badges">
+        <li>ドメインは最初からお店名義</li><li>Wix管理権限はお店へ引き渡しOK</li><li>最低契約期間なし・解約金なし</li>
+      </ul>
+      <Button href="#contact" large>30分の無料相談・簡易診断を予約する</Button>
+      <p><a href="#subsidy-teaser">持続化補助金を使ってHP＋チラシをまとめて作りたい方はこちら ↓</a></p>
+    </Container>
+  </section>
+);
 
-// ========================================================================
-// PAIN BAR — pain points → "全部任せてOK"
-// ========================================================================
 const PainBar = () => (
   <section className="pain-bar" aria-label="よくあるお悩み">
     <div className="pain-inner">
@@ -267,8 +110,6 @@ window.Container = Container;
 window.Eyebrow = Eyebrow;
 window.SectionHead = SectionHead;
 window.Button = Button;
-window.UrgencyBar = UrgencyBar;
 window.Header = Header;
 window.Hero = Hero;
 window.PainBar = PainBar;
-
