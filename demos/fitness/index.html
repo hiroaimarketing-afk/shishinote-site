@@ -1,288 +1,680 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>LIFT BASE AOYAMA | 青山の完全予約制パーソナルジム</title>
-    <meta name="description" content="青山一丁目駅徒歩5分の完全予約制パーソナルジム、LIFT BASE AOYAMA。運動初心者にも続けやすいマンツーマントレーニングと食事サポート。">
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="LIFT BASE AOYAMA トップへ">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 48 48" role="img">
-            <path d="M7 18h6v12H7zM13 15h6v18h-6zM29 15h6v18h-6zM35 18h6v12h-6z"></path>
-            <path d="M19 24h10"></path>
-          </svg>
-        </span>
-        <span>
-          <strong>LIFT BASE</strong>
-          <small>AOYAMA PERSONAL GYM</small>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUREA TOKYO | 表参道・南青山の完全個室パーソナルジム</title>
+  <meta name="description" content="表参道駅徒歩3分・南青山の完全個室ラグジュアリーパーソナルジム「AUREA TOKYO」。1日8名限定、医学的エビデンスに基づくオーダーメイド指導と手ぶらで通える上質な空間。">
+  <meta property="og:title" content="AUREA TOKYO | 表参道・南青山の完全個室パーソナルジム">
+  <meta property="og:description" content="静寂と科学が、本来の輪郭を彫り出す。表参道徒歩3分の完全個室パーソナルトレーニングスタジオ。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://static.wixstatic.com/media/391c8a_f35551f430e94e14a6b5fb0cf7786026~mv2.jpg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="AUREA TOKYO ホーム">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="34" height="34" rx="4" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
+          <path d="M18 8L26.5 27H23.5L21.5 22.3H14.5L12.5 27H9.5L18 8ZM18 13.4L15.5 19.7H20.5L18 13.4Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">AUREA TOKYO</span>
+          <span class="brand-sub">MINAMI-AOYAMA PERSONAL GYM</span>
         </span>
       </a>
-      <nav class="site-nav" aria-label="主要メニュー">
-        <a href="#concept">特徴</a>
-        <a href="#program">プログラム</a>
-        <a href="#trainer">トレーナー</a>
-        <a href="#price">料金</a>
-        <a href="#access">アクセス</a>
+
+      <nav class="nav-desktop" aria-label="メインナビゲーション">
+        <a href="#concept">CONCEPT</a>
+        <a href="#program">PROGRAM</a>
+        <a href="#trainers">TRAINERS</a>
+        <a href="#studio">STUDIO</a>
+        <a href="#price">PRICE</a>
+        <a href="#access">ACCESS</a>
+        <a href="#reservation" class="btn btn-gold btn-sm">無料カウンセリング</a>
       </nav>
-      <a class="header-cta" href="#trial">体験予約</a>
-    </header>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">完全予約制 / 青山一丁目駅 徒歩5分</p>
-          <h1>
-            <span>鍛えるより先に、</span>
-            <span>続ける体へ。</span>
-          </h1>
-          <p class="hero-lead">LIFT BASE AOYAMAは、忙しい大人のためのパーソナルトレーニングジム。姿勢・筋力・食事習慣を一人ひとりに合わせて整えます。</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#trial">初回体験を予約する</a>
-            <a class="button ghost" href="#program">プログラムを見る</a>
-          </div>
-        </div>
-        <div class="hero-media">
-          <img src="../../assets/fitness-demo/hero.png" alt="トレーナーがマンツーマンでフォームを確認しているトレーニング風景">
-          <div class="floating-card">
-            <span>Trial lesson</span>
-            <strong>60分 3,300円</strong>
-            <small>カウンセリング・姿勢チェック込み</small>
-          </div>
-        </div>
-      </section>
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileNav">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
 
-      <section class="quick-strip" aria-label="ジムの基本情報">
-        <article>
-          <span>Open</span>
-          <strong>7:00 - 22:00</strong>
-          <p>出勤前・仕事帰りにも通いやすい営業時間</p>
-        </article>
-        <article>
-          <span>Room</span>
-          <strong>完全個室</strong>
-          <p>人目を気にせず集中できるプライベート空間</p>
-        </article>
-        <article>
-          <span>Support</span>
-          <strong>食事サポート</strong>
-          <p>無理な制限ではなく、続けやすい食習慣へ</p>
-        </article>
-      </section>
+    <div class="nav-mobile" id="mobileNav" aria-hidden="true">
+      <div class="nav-mobile-inner">
+        <a href="#concept">CONCEPT<span>選ばれる理由</span></a>
+        <a href="#program">PROGRAM<span>プログラム</span></a>
+        <a href="#trainers">TRAINERS<span>トレーナー</span></a>
+        <a href="#studio">STUDIO<span>空間・設備</span></a>
+        <a href="#price">PRICE<span>料金プラン</span></a>
+        <a href="#faq">FAQ<span>よくある質問</span></a>
+        <a href="#access">ACCESS<span>アクセス</span></a>
+        <a href="#reservation" class="btn btn-gold btn-block">無料カウンセリング予約</a>
+      </div>
+    </div>
+  </header>
 
-      <section class="section intro" id="concept">
-        <div class="container intro-grid">
-          <div>
-            <p class="eyebrow">Concept</p>
-            <h2><span>身体を変えるより、</span><span>毎日を変える拠点。</span></h2>
-          </div>
-          <div class="intro-copy">
-            <p>運動が苦手でも、時間が限られていても、身体は少しずつ整えられます。LIFT BASEでは、体力や生活リズム、過去の運動経験を伺い、無理なく続けられるメニューをご提案します。</p>
-            <p>短期的な追い込みより、フォーム・回復・食事・睡眠のバランスを大切に。清潔な個室空間で、自分のペースで取り組めます。</p>
-          </div>
-        </div>
-      </section>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img
+          src="https://static.wixstatic.com/media/391c8a_f35551f430e94e14a6b5fb0cf7786026~mv2.jpg"
+          alt="AUREA TOKYO 南青山のラグジュアリーなトレーニング空間"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
 
-      <section class="section program" id="program">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">Program</p>
-            <h2>目的に合わせて選べる3つのプログラム</h2>
-          </div>
-          <div class="program-grid">
-            <article>
-              <span>01</span>
-              <h3>Body Make</h3>
-              <p>姿勢を整えながら、引き締まったラインを目指すプログラム。筋力トレーニングが初めての方にもおすすめです。</p>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>Performance</h3>
-              <p>ランニング、ゴルフ、日常の疲れにくさなど、動ける身体づくりを重視。可動域と体幹を整えます。</p>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>Conditioning</h3>
-              <p>デスクワークで固まりやすい肩・背中・股関節にアプローチ。ストレッチと軽い負荷から始められます。</p>
-            </article>
-          </div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow reveal">MINAMI-AOYAMA, TOKYO — BY APPOINTMENT ONLY</p>
+        <h1 class="hero-title reveal">
+          静寂と科学が、<br>
+          本来の輪郭を彫り出す。
+        </h1>
+        <p class="hero-lead reveal">
+          表参道駅徒歩3分、1日8名限定の完全個室パーソナルジム。<br class="br-pc">
+          解剖学とデータ解析に基づくオーダーメイド設計で、一生モノの身体とパフォーマンスを。
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#reservation" class="btn btn-gold btn-lg">
+            <span>無料カウンセリング・体験を予約</span>
+            <svg viewBox="0 0 20 20" fill="none" width="18" height="18" aria-hidden="true">
+              <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#program" class="btn btn-outline btn-lg">プログラムを見る</a>
         </div>
-      </section>
+        <div class="hero-badges reveal">
+          <span>表参道駅 B1出口 徒歩3分</span>
+          <span>完全個室・予約制</span>
+          <span>ウェア・シューズ・プロテイン無料</span>
+        </div>
+      </div>
 
-      <section class="section feature">
-        <div class="feature-image">
-          <img src="../../assets/fitness-demo/consultation.png" alt="トレーナーと利用者が目標や身体の状態を相談している様子">
-        </div>
-        <div class="feature-content">
-          <p class="eyebrow">Personal plan</p>
-          <h2>初回は、測るより先に話すところから。</h2>
-          <p>現在の悩み、生活リズム、食事の傾向、過去の運動経験を丁寧に確認。数字だけで判断せず、続けられる頻度と負荷を一緒に決めます。</p>
-          <ul>
-            <li>姿勢・可動域チェック</li>
-            <li>トレーニング目的の整理</li>
-            <li>食事・睡眠リズムのヒアリング</li>
-            <li>初月メニューの提案</li>
-          </ul>
-        </div>
-      </section>
+      <a href="#metrics" class="scroll-cue" aria-label="下へスクロール">
+        <span>SCROLL</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
 
-      <section class="section trainer" id="trainer">
-        <div class="container trainer-grid">
-          <div class="trainer-card">
-            <p class="eyebrow">Trainer</p>
-            <h2>担当トレーナー</h2>
-            <p class="trainer-name">中村 怜 / Rei Nakamura</p>
-            <p>大手フィットネスクラブ、パーソナルジムでの指導経験を経て、LIFT BASE AOYAMAを開業。初心者のフォームづくりと、仕事をしながら続ける習慣設計を得意としています。</p>
-          </div>
-          <div class="trainer-points">
-            <article>
-              <span>License</span>
-              <strong>NSCA-CPT / 健康運動指導士</strong>
-            </article>
-            <article>
-              <span>Style</span>
-              <strong>追い込みすぎない、続く強度設計</strong>
-            </article>
-            <article>
-              <span>Message</span>
-              <strong>最初の一歩を軽くする場所でありたい</strong>
-            </article>
-          </div>
+    <!-- Metrics Strip -->
+    <section class="metrics" id="metrics" aria-label="スタジオ実績">
+      <div class="container metrics-grid">
+        <div class="metric-item reveal">
+          <p class="metric-num">94.2<span class="metric-unit">%</span></p>
+          <p class="metric-label">会員継続率（6ヶ月以上）</p>
         </div>
-      </section>
+        <div class="metric-item reveal">
+          <p class="metric-num">08<span class="metric-unit">名</span></p>
+          <p class="metric-label">1日限定受け入れ人数</p>
+        </div>
+        <div class="metric-item reveal">
+          <p class="metric-num">03<span class="metric-unit">min</span></p>
+          <p class="metric-label">表参道駅 B1出口より徒歩</p>
+        </div>
+        <div class="metric-item reveal">
+          <p class="metric-num">100<span class="metric-unit">%</span></p>
+          <p class="metric-label">国際資格・国家資格保有トレーナー</p>
+        </div>
+      </div>
+    </section>
 
-      <section class="section studio">
-        <div class="container studio-grid">
-          <div>
-            <p class="eyebrow">Studio</p>
-            <h2>人目を気にせず、集中できる個室空間。</h2>
-            <p>トレーニングエリア、カウンセリングスペース、更衣室をコンパクトに配置。清潔感と動きやすさを両立したスタジオです。</p>
-          </div>
-          <img src="../../assets/fitness-demo/studio.png" alt="黒と木目を基調にした清潔感のある個室トレーニングスタジオ">
+    <!-- Concept -->
+    <section class="section" id="concept">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">CONCEPT</p>
+          <h2 class="section-title">ただ痩せるのではなく、<br>美しく機能する身体へ。</h2>
+          <p class="section-desc">
+            過度な糖質制限や画一的なメニューではなく、あなたの骨格・生活リズム・目標に合わせた科学的アプローチを設計します。
+          </p>
         </div>
-      </section>
 
-      <section class="section price" id="price">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">Price</p>
-            <h2>料金プラン</h2>
-          </div>
-          <div class="price-grid">
-            <article>
-              <p>初回体験</p>
-              <h3>60分</h3>
-              <strong>3,300円</strong>
-              <span>カウンセリング・姿勢チェック込み</span>
-            </article>
-            <article class="featured">
-              <p>月4回</p>
-              <h3>Basic</h3>
-              <strong>39,600円</strong>
-              <span>週1回ペースで習慣化したい方へ</span>
-            </article>
-            <article>
-              <p>月8回</p>
-              <h3>Advance</h3>
-              <strong>72,600円</strong>
-              <span>短期間で集中して整えたい方へ</span>
-            </article>
-          </div>
+        <div class="concept-grid">
+          <article class="concept-card reveal">
+            <span class="concept-index">01</span>
+            <h3>エビデンスに基づく精密設計</h3>
+            <p>
+              初回に高精度体成分分析「InBody 770」と動作・姿勢アセスメントを実施。筋肉量・左右差・関節可動域を数値化し、最短ルートで結果を導きます。
+            </p>
+          </article>
+          <article class="concept-card reveal">
+            <span class="concept-index">02</span>
+            <h3>誰ともすれ違わない完全個室</h3>
+            <p>
+              南青山の閑静な路地に佇む全3室のプライベート空間。入退室のタイミングまで計算された導線で、人目を気にせずトレーニングに没頭できます。
+            </p>
+          </article>
+          <article class="concept-card reveal">
+            <span class="concept-index">03</span>
+            <h3>手ぶらで通えるホテルライクな体験</h3>
+            <p>
+              上質なウェア・シューズ・タオル・オーガニックアメニティ完備。セッション後は国産グラスフェッドプロテインを提供し、仕事前後もスマートに通えます。
+            </p>
+          </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section flow">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">Flow</p>
-            <h2>体験当日の流れ</h2>
-          </div>
-          <ol class="flow-list">
-            <li>
-              <span>01</span>
-              <strong>予約</strong>
-              <p>フォームまたはLINEから希望日時をお送りください。</p>
-            </li>
-            <li>
-              <span>02</span>
-              <strong>カウンセリング</strong>
-              <p>目的、生活リズム、不安なことを伺います。</p>
-            </li>
-            <li>
-              <span>03</span>
-              <strong>体験トレーニング</strong>
-              <p>姿勢とフォームを確認しながら、軽い負荷から始めます。</p>
-            </li>
-            <li>
-              <span>04</span>
-              <strong>プラン提案</strong>
-              <p>無理なく続けられる通い方をご案内します。</p>
-            </li>
-          </ol>
+    <!-- Programs -->
+    <section class="section section-alt" id="program">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">PROGRAM</p>
+          <h2 class="section-title">目的に合わせた3つの専門プログラム</h2>
+          <p class="section-desc">
+            すべてのコースに専属トレーナーによるマンツーマン指導・LINE食事コンシェルジュ・体組成分析が含まれます。
+          </p>
         </div>
-      </section>
 
-      <section class="section access" id="access">
-        <div class="container access-grid">
-          <div>
-            <p class="eyebrow">Access</p>
-            <h2>LIFT BASE AOYAMA</h2>
-            <dl class="access-list">
-              <div>
-                <dt>住所</dt>
-                <dd>東京都港区南青山1-00-00 Aoyama Base 3F</dd>
-              </div>
-              <div>
-                <dt>営業時間</dt>
-                <dd>7:00 - 22:00 / 不定休</dd>
-              </div>
-              <div>
-                <dt>アクセス</dt>
-                <dd>青山一丁目駅 4番出口より徒歩5分</dd>
-              </div>
-            </dl>
-          </div>
-          <div class="map-panel" aria-label="青山一丁目周辺の地図イメージ">
-            <span>AOYAMA</span>
-            <strong>5min walk</strong>
-          </div>
-        </div>
-      </section>
+        <div class="program-grid">
+          <article class="program-card reveal">
+            <div class="program-media">
+              <img
+                src="https://static.wixstatic.com/media/391c8a_5be3f3a8053e4d1092c59b3e843223f7~mv2.jpg"
+                alt="ボディメイク・シェイプアップのパーソナルトレーニング風景"
+                loading="lazy"
+              >
+              <span class="program-tag">01 / BODY MAKE</span>
+            </div>
+            <div class="program-body">
+              <h3>ボディメイク＆シェイプアップ</h3>
+              <p>
+                脂肪を落としながら美しいラインを造形する王道プログラム。外食や会食が多いライフスタイルでも継続できる、現実的な栄養戦略をご提案します。
+              </p>
+              <ul class="program-points">
+                <li>ヒップアップ・くびれ・引き締まった背中づくり</li>
+                <li>リバウンドを防ぐ段階的な食事マネジメント</li>
+                <li>週1〜2回 / 1回60分</li>
+              </ul>
+            </div>
+          </article>
 
-      <section class="section faq">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">FAQ</p>
-            <h2>よくある質問</h2>
-          </div>
-          <div class="faq-list">
-            <details>
-              <summary>運動初心者でも大丈夫ですか？</summary>
-              <p>はい。最初は姿勢確認と軽い負荷から始めます。体力に合わせて段階的に進めます。</p>
-            </details>
-            <details>
-              <summary>食事制限は厳しいですか？</summary>
-              <p>極端な制限は行いません。外食や仕事の予定も踏まえ、続けやすい選び方をご提案します。</p>
-            </details>
-            <details>
-              <summary>持ち物は何が必要ですか？</summary>
-              <p>動きやすい服装、室内シューズ、タオルをご用意ください。水はスタジオ内で購入できます。</p>
-            </details>
-          </div>
-        </div>
-      </section>
+          <article class="program-card reveal">
+            <div class="program-media">
+              <img
+                src="https://static.wixstatic.com/media/391c8a_d38ff5fdf36546ab9939c92f63098b69~mv2.jpg"
+                alt="パフォーマンス強化と姿勢改善のファンクショナルトレーニング"
+                loading="lazy"
+              >
+              <span class="program-tag">02 / PERFORMANCE</span>
+            </div>
+            <div class="program-body">
+              <h3>姿勢改善＆エグゼクティブ強化</h3>
+              <p>
+                デスクワークによる巻き肩・腰痛・慢性疲労を根本から改善。体幹と筋力を高め、ビジネスの集中力とスーツが映える凛とした佇まいをつくります。
+              </p>
+              <ul class="program-points">
+                <li>理学療法の知見を取り入れた可動域改善</li>
+                <li>睡眠の質・疲労回復を高めるコンディショニング</li>
+                <li>早朝7:00からのセッション対応</li>
+              </ul>
+            </div>
+          </article>
 
-      <section class="trial" id="trial">
-        <div>
-          <p class="eyebrow">Trial lesson</p>
-          <h2>まずは60分、身体の状態を一緒に確認しましょう。</h2>
-          <p>フォーム、姿勢、生活リズムを見ながら、続けられるトレーニングの始め方をご案内します。</p>
+          <article class="program-card reveal">
+            <div class="program-media">
+              <img
+                src="https://static.wixstatic.com/media/391c8a_a36251a69e254c2ca86797bfa7eb77a8~mv2.jpg"
+                alt="短期集中プログラムを行うプライベートジム空間"
+                loading="lazy"
+              >
+              <span class="program-tag">03 / INTENSIVE</span>
+            </div>
+            <div class="program-body">
+              <h3>2ヶ月短期集中・ブライダル</h3>
+              <p>
+                結婚式・撮影・大切なイベントに向けて、期間内にベストコンディションへ仕上げる集中コース。週2回のトレーニングと毎日の食事フィードバックで伴走します。
+              </p>
+              <ul class="program-points">
+                <li>デコルテ・二の腕・肩甲骨の重点デザイン</li>
+                <li>毎日のチャット食事サポート＆むくみケア</li>
+                <li>イベント直前の最終調整メニュー付き</li>
+              </ul>
+            </div>
+          </article>
         </div>
-        <a class="button primary" href="mailto:info@example.com">体験予約を申し込む</a>
-      </section>
-    </main>
-  </body>
+      </div>
+    </section>
+
+    <!-- Trainers -->
+    <section class="section" id="trainers">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">TRAINERS</p>
+          <h2 class="section-title">身体を知り尽くした専属トレーナー</h2>
+          <p class="section-desc">
+            採用率3%以下の厳選されたプロフェッショナルが、初回カウンセリングから目標達成まで一貫して担当します。
+          </p>
+        </div>
+
+        <div class="trainer-grid">
+          <article class="trainer-card reveal">
+            <div class="trainer-photo">
+              <img
+                src="https://static.wixstatic.com/media/391c8a_d1b06c5aed3f4b65b1b92e30edf1e526~mv2.jpg"
+                alt="代表トレーナー 高橋 健司"
+                loading="lazy"
+              >
+            </div>
+            <div class="trainer-info">
+              <p class="trainer-role">FOUNDER / HEAD TRAINER</p>
+              <h3 class="trainer-name">高橋 健司 <span>Kenji Takahashi</span></h3>
+              <p class="trainer-certs">NSCA-CSCS / 健康運動指導士 / 指導歴12年</p>
+              <p class="trainer-bio">
+                元プロスポーツチームのストレングス＆コンディショニングコーチを経て南青山にAUREA TOKYOを設立。経営者・医師・アスリートを中心に延べ1,200名以上の身体づくりを担当。「無理なく続けられ、一生使える身体操作」を信条とする。
+              </p>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal">
+            <div class="trainer-photo">
+              <img
+                src="https://static.wixstatic.com/media/391c8a_fb400f1ea0fa4c9e9c3550abaac66065~mv2.jpg"
+                alt="コンディショニングディレクター 佐藤 美咲"
+                loading="lazy"
+              >
+            </div>
+            <div class="trainer-info">
+              <p class="trainer-role">CONDITIONING DIRECTOR</p>
+              <h3 class="trainer-name">佐藤 美咲 <span>Misaki Sato</span></h3>
+              <p class="trainer-certs">理学療法士（国家資格） / PHIピラティス公認</p>
+              <p class="trainer-bio">
+                都内整形外科でのリハビリテーション勤務を経てパーソナルトレーナーへ転身。解剖学的な姿勢評価と女性特有のボディライン設計・産後リカバリーに定評がある。運動初心者にも分かりやすく丁寧な指導が人気。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio & Amenities -->
+    <section class="section section-alt" id="studio">
+      <div class="container studio-layout">
+        <div class="studio-visual reveal">
+          <img
+            src="https://static.wixstatic.com/media/391c8a_a36251a69e254c2ca86797bfa7eb77a8~mv2.jpg"
+            alt="AUREA TOKYO 南青山の完全個室トレーニングルーム"
+            loading="lazy"
+          >
+        </div>
+        <div class="studio-content reveal">
+          <p class="section-eyebrow">STUDIO &amp; AMENITIES</p>
+          <h2 class="section-title">五感を整える、<br>南青山のプライベート空間。</h2>
+          <p class="studio-text">
+            天然石とマットブラックを基調とした建築空間に、世界基準のイタリア製トレーニングマシンを厳選配置。照明・音響・香りまで細部にこだわり、日常の喧騒から切り離された60分をお約束します。
+          </p>
+          <div class="amenity-grid">
+            <div class="amenity-item">
+              <h4>完全個室3ルーム</h4>
+              <p>防音仕様・個別空調完備</p>
+            </div>
+            <div class="amenity-item">
+              <h4>InBody 770</h4>
+              <p>医療レベルの精密体成分分析</p>
+            </div>
+            <div class="amenity-item">
+              <h4>無料レンタル一式</h4>
+              <p>ウェア・シューズ・靴下・タオル</p>
+            </div>
+            <div class="amenity-item">
+              <h4>シャワールーム＆ケア</h4>
+              <p>Aesop等の厳選アメニティ完備</p>
+            </div>
+            <div class="amenity-item">
+              <h4>ドリンクサービス</h4>
+              <p>ミネラルウォーター＆プロテイン無料</p>
+            </div>
+            <div class="amenity-item">
+              <h4>早朝・夜間営業</h4>
+              <p>7:00〜22:00で忙しい方も通いやすい</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="price">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">PRICE</p>
+          <h2 class="section-title">明瞭な料金プラン</h2>
+          <p class="section-desc">
+            ウェアレンタル・プロテイン・体組成計測などすべて込みの価格です。無理な勧誘は一切行いません。
+          </p>
+        </div>
+
+        <div class="campaign-banner reveal">
+          <span class="campaign-badge">OPENING CAMPAIGN</span>
+          <p>
+            <strong>初回カウンセリング＆体験トレーニング（60分）</strong>
+            通常 ¥5,500 → <span class="campaign-free">今月限定 無料</span>
+            <small>（当日ご入会で入会金 ¥33,000 → ¥0）</small>
+          </p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <p class="price-plan">LIGHT 4</p>
+            <p class="price-sub">週1ペースで習慣化・姿勢維持</p>
+            <div class="price-amount">
+              <span class="yen">¥</span>48,400<span class="tax">/ 月（税込）</span>
+            </div>
+            <p class="price-meta">月4回・1回60分（1回あたり ¥12,100）</p>
+            <ul class="price-features">
+              <li>完全個室マンツーマン指導</li>
+              <li>InBody体成分分析（毎月1回）</li>
+              <li>ウェア・シューズ・タオル無料</li>
+              <li>セッション後プロテイン無料</li>
+              <li>未消化分の翌月繰越OK（1回まで）</li>
+            </ul>
+            <a href="#reservation" class="btn btn-outline btn-block" data-plan="LIGHT 4（月4回）">このプランで相談する</a>
+          </article>
+
+          <article class="price-card price-card-featured reveal">
+            <span class="popular-tag">MOST POPULAR</span>
+            <p class="price-plan">STANDARD 16</p>
+            <p class="price-sub">2ヶ月集中・本格的なボディメイク</p>
+            <div class="price-amount">
+              <span class="yen">¥</span>218,000<span class="tax">/ 2ヶ月（税込）</span>
+            </div>
+            <p class="price-meta">全16回・1回60分（1回あたり ¥13,625）</p>
+            <ul class="price-features">
+              <li>完全個室マンツーマン指導（週2回目安）</li>
+              <li>専属トレーナーによる毎日のLINE食事指導</li>
+              <li>InBody体成分分析（毎回利用可）</li>
+              <li>ウェア・シューズ・プロテインすべて無料</li>
+              <li>卒業後メンテナンスプラン優待あり</li>
+            </ul>
+            <a href="#reservation" class="btn btn-gold btn-block" data-plan="STANDARD 16（2ヶ月・全16回）">無料体験を予約する</a>
+          </article>
+
+          <article class="price-card reveal">
+            <p class="price-plan">EXECUTIVE 24</p>
+            <p class="price-sub">3ヶ月徹底変革・コンシェルジュ付</p>
+            <div class="price-amount">
+              <span class="yen">¥</span>312,000<span class="tax">/ 3ヶ月（税込）</span>
+            </div>
+            <p class="price-meta">全24回・1回60分（1回あたり ¥13,000）</p>
+            <ul class="price-features">
+              <li>代表・ディレクター指名無料</li>
+              <li>毎日のLINE栄養・睡眠・外食コンシェルジュ</li>
+              <li>ストレッチ＆筋膜リリース20分延長（月2回）</li>
+              <li>優先予約枠の確保（早朝・土日対応）</li>
+              <li>ウェア・シューズ・プロテインすべて無料</li>
+            </ul>
+            <a href="#reservation" class="btn btn-outline btn-block" data-plan="EXECUTIVE 24（3ヶ月・全24回）">このプランで相談する</a>
+          </article>
+        </div>
+        <p class="price-note reveal">※別途入会金 ¥33,000（税込）がかかります。クレジットカード各種・口座振替・分割払いに対応しています。</p>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-alt" id="voice">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">CLIENT VOICE</p>
+          <h2 class="section-title">ご利用者様の声</h2>
+        </div>
+
+        <div class="voice-grid">
+          <article class="voice-card reveal">
+            <p class="voice-result">3ヶ月で体脂肪率 -6.8% / 慢性腰痛が改善</p>
+            <p class="voice-quote">
+              「会食が多い生活ですが、外食時のメニュー選びまで具体的にアドバイスしてもらえたおかげでストレスなく続けられました。朝7時から手ぶらで通えるのも本当に助かっています。」
+            </p>
+            <p class="voice-author">M.K 様（30代男性・IT企業経営）</p>
+          </article>
+
+          <article class="voice-card reveal">
+            <p class="voice-result">2ヶ月でウエスト -7.5cm / 姿勢の美しさを実感</p>
+            <p class="voice-quote">
+              「運動経験がほとんどなく不安でしたが、骨格のクセから丁寧に見ていただき、毎回楽しく通えました。完全個室で他の人の視線を気にしなくてよい空間がとても心地よいです。」
+            </p>
+            <p class="voice-author">A.S 様（30代女性・勤務医）</p>
+          </article>
+
+          <article class="voice-card reveal">
+            <p class="voice-result">6ヶ月継続 / 筋肉量 +2.4kg・スーツ姿が一変</p>
+            <p class="voice-quote">
+              「自己流のジム通いでは効果が出ませんでしたが、フォームを数ミリ単位で修正してもらうだけで効き方が全く違いました。仕事の集中力も明らかに上がっています。」
+            </p>
+            <p class="voice-author">T.H 様（40代男性・クリエイティブディレクター）</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-title">よくあるご質問</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>運動初心者や体力に自信がない場合でも大丈夫でしょうか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>はい、会員様の約7割がパーソナルジム未経験からスタートされています。初回に体力・柔軟性・関節の状態を丁寧に評価し、無理のない負荷から段階的に進めますのでご安心ください。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>厳しい糖質制限や食事制限はありますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>極端な糖質カットや断食はリバウンドの原因になるため推奨しておりません。外食や会食、コンビニ食も含め、あなたの生活スタイルの中で続けられるPFCバランスをご提案します。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>本当に手ぶらで通えますか？持ち物はありますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>ウェア上下・シューズ・靴下・大小タオル・ミネラルウォーター・プロテイン・シャワーアメニティまですべて無料でご用意しております。お仕事帰りやお買い物の合間にお気軽にお越しください。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>予約の変更やキャンセルはいつまで可能ですか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>ご予約日時の24時間前まで、専用LINEから無料で変更・キャンセルが可能です。急なご予定が入った場合も柔軟にご相談いただけます。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section class="section section-alt" id="access">
+      <div class="container access-layout">
+        <div class="access-info reveal">
+          <p class="section-eyebrow">ACCESS</p>
+          <h2 class="section-title">南青山スタジオのご案内</h2>
+          <dl class="access-dl">
+            <div>
+              <dt>スタジオ名</dt>
+              <dd>AUREA TOKYO（アウレア トウキョウ）</dd>
+            </div>
+            <div>
+              <dt>所在地</dt>
+              <dd>〒107-0062 東京都港区南青山5丁目（サンプル住所）<br>AUREA AOYAMA BLDG. 4F</dd>
+            </div>
+            <div>
+              <dt>アクセス</dt>
+              <dd>東京メトロ銀座線・半蔵門線・千代田線「表参道駅」B1出口より徒歩3分</dd>
+            </div>
+            <div>
+              <dt>営業時間</dt>
+              <dd>7:00 – 22:00（最終受付 21:00 / 年中無休・完全予約制）</dd>
+            </div>
+            <div>
+              <dt>お問い合わせ</dt>
+              <dd>concierge@aurea-tokyo-sample.jp</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="access-map reveal" aria-label="表参道駅からのアクセスマップ（イラスト）">
+          <svg viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg" class="map-svg">
+            <rect width="520" height="360" fill="#131318"/>
+            <!-- Roads -->
+            <path d="M0 110 L520 110" stroke="#252530" stroke-width="24"/>
+            <path d="M0 110 L520 110" stroke="#363645" stroke-width="1" stroke-dasharray="6 6"/>
+            <path d="M185 0 L185 360" stroke="#252530" stroke-width="18"/>
+            <path d="M355 110 L355 360" stroke="#1E1E27" stroke-width="12"/>
+            <path d="M185 245 L520 245" stroke="#1E1E27" stroke-width="12"/>
+            <!-- Blocks -->
+            <rect x="210" y="135" width="125" height="90" rx="4" fill="#1A1A22" stroke="#282834"/>
+            <rect x="375" y="135" width="120" height="90" rx="4" fill="#1A1A22" stroke="#282834"/>
+            <rect x="210" y="265" width="125" height="75" rx="4" fill="#1A1A22" stroke="#282834"/>
+            <!-- Route Highlight -->
+            <path d="M140 110 L185 110 L185 245 L292 245 L292 212" stroke="#C8A97E" stroke-width="2.5" stroke-dasharray="5 5"/>
+            <!-- Omotesando Station -->
+            <circle cx="140" cy="110" r="9" fill="#0C0C0E" stroke="#F4F2EE" stroke-width="2.5"/>
+            <rect x="44" y="62" width="144" height="30" rx="4" fill="#1D1D25" stroke="#3B3B4A"/>
+            <text x="116" y="81" fill="#F4F2EE" font-size="11.5" font-family="Noto Sans JP, sans-serif" text-anchor="middle">表参道駅 B1出口</text>
+            <!-- Aoyama Dori Label -->
+            <text x="435" y="114" fill="#8C8982" font-size="10.5" font-family="Noto Sans JP, sans-serif" text-anchor="middle">青山通り（国道246号）</text>
+            <text x="166" y="205" fill="#8C8982" font-size="10" font-family="Noto Sans JP, sans-serif" text-anchor="end">骨董通り</text>
+            <!-- AUREA TOKYO Pin -->
+            <circle cx="292" cy="200" r="24" fill="#C8A97E" opacity="0.16"/>
+            <circle cx="292" cy="200" r="10" fill="#C8A97E"/>
+            <circle cx="292" cy="200" r="4" fill="#0C0C0E"/>
+            <rect x="220" y="148" width="144" height="34" rx="4" fill="#C8A97E"/>
+            <text x="292" y="169" fill="#0C0C0E" font-size="12" font-weight="600" font-family="Cormorant Garamond, serif" letter-spacing="1.5" text-anchor="middle">AUREA TOKYO</text>
+            <!-- Walk time badge -->
+            <rect x="366" y="305" width="130" height="32" rx="16" fill="#1D1D25" stroke="#C8A97E" stroke-opacity="0.5"/>
+            <text x="431" y="325" fill="#C8A97E" font-size="11" font-family="Noto Sans JP, sans-serif" text-anchor="middle">B1出口より徒歩3分</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="section" id="reservation">
+      <div class="container form-wrapper">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">RESERVATION</p>
+          <h2 class="section-title">無料カウンセリング・体験予約</h2>
+          <p class="section-desc">
+            下記フォームよりお気軽にご予約ください。担当者より24時間以内に日程確定のご連絡を差し上げます。
+          </p>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">お名前 <span class="req">必須</span></label>
+              <input type="text" id="name" name="name" placeholder="例：山田 太郎" required>
+            </div>
+            <div class="form-group">
+              <label for="email">メールアドレス <span class="req">必須</span></label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">電話番号</label>
+              <input type="tel" id="phone" name="phone" placeholder="090-1234-5678">
+            </div>
+            <div class="form-group">
+              <label for="plan">ご検討中のプラン</label>
+              <select id="plan" name="plan">
+                <option value="まずは無料カウンセリング・体験から">まずは無料カウンセリング・体験から</option>
+                <option value="LIGHT 4（月4回）">LIGHT 4（月4回）</option>
+                <option value="STANDARD 16（2ヶ月・全16回）">STANDARD 16（2ヶ月・全16回）</option>
+                <option value="EXECUTIVE 24（3ヶ月・全24回）">EXECUTIVE 24（3ヶ月・全24回）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">ご希望日 <span class="req">必須</span></label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="time">ご希望時間帯 <span class="req">必須</span></label>
+              <select id="time" name="time" required>
+                <option value="">選択してください</option>
+                <option value="07:00 - 10:00（早朝）">07:00 - 10:00（早朝）</option>
+                <option value="10:00 - 13:00（午前）">10:00 - 13:00（午前）</option>
+                <option value="13:00 - 17:00（午後）">13:00 - 17:00（午後）</option>
+                <option value="17:00 - 21:00（夜間）">17:00 - 21:00（夜間）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">目標・お悩み・ご質問など</label>
+            <textarea id="message" name="message" rows="4" placeholder="例：2ヶ月後のイベントに向けて引き締めたい、姿勢改善と肩こり解消を相談したい 等"></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-gold btn-lg btn-block">無料カウンセリングを申し込む</button>
+          <p class="form-disclaimer">※本ページはWix上に制作されたサンプルホームページです。フォーム送信による実際の予約・メール送信は行われません。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="brand-name">AUREA TOKYO</p>
+        <p class="footer-tagline">表参道・南青山 完全個室パーソナルジム</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <a href="#concept">CONCEPT</a>
+        <a href="#program">PROGRAM</a>
+        <a href="#trainers">TRAINERS</a>
+        <a href="#studio">STUDIO</a>
+        <a href="#price">PRICE</a>
+        <a href="#faq">FAQ</a>
+        <a href="#access">ACCESS</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AUREA TOKYO. Sample Website created on Wix.</p>
+    </div>
+  </footer>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <p class="section-eyebrow">THANK YOU</p>
+      <h3 id="modalTitle">ご予約リクエストを受け付けました</h3>
+      <p class="modal-body" id="modalSummary"></p>
+      <p class="modal-note">※こちらはサンプルサイトのため、実際の送信処理は行われておりません。</p>
+      <button type="button" class="btn btn-gold" id="modalClose">閉じる</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
