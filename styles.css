@@ -748,8 +748,44 @@ html { scroll-padding-top: 90px; }
   border-block: 1px solid var(--line);
 }
 .tool-band h2 { margin: 0 0 12px; font-size: clamp(17px, 2vw, 22px); }
-.tool-list, .tool-band .pain-list { display: flex; flex-wrap: wrap; gap: 8px; }
-.tool-list { padding: 0; margin: 0; list-style: none; }
+.tool-band .pain-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-carousel {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+}
+.tool-track {
+  display: flex;
+  width: max-content;
+  min-width: 200%;
+  animation: tool-scroll 65s linear infinite;
+}
+.tool-carousel:hover .tool-track,
+.motion-paused .tool-track { animation-play-state: paused; }
+.tool-list {
+  display: flex;
+  flex: 1 0 auto;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px 12px 0;
+  margin: 0;
+  list-style: none;
+}
+.tool-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.tool-list img { object-fit: contain; }
+@keyframes tool-scroll {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tool-carousel { overflow: visible; mask-image: none; }
+  .tool-track { display: block; width: auto; min-width: 0; animation: none; }
+  .tool-list { flex-wrap: wrap; justify-content: flex-start; padding-inline-end: 0; }
+  .tool-list[aria-hidden="true"] { display: none; }
+}
 .tool-list li, .pricing-shortcuts a {
   padding: 7px 14px;
   border: 1px solid var(--line);
@@ -793,6 +829,7 @@ html { scroll-padding-top: 90px; }
 .pricing-section .section-head { margin-bottom: 22px; }
 .price-grid + .pricing-table-wrap { margin-top: 24px; }
 .table-context { font-size: 13px; color: var(--muted); }
+.contact .section-title + .consultation-perks { margin-top: 28px; }
 .consultation-perks { display: grid; gap: 10px; }
 .consultation-perks li {
   padding: 12px 16px;

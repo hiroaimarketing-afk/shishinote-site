@@ -112,14 +112,42 @@ const TopHero = ({ paused, reduced, onToggleMotion }) => (
   </section>
 );
 
+const connectedTools = [
+  ["Google", "google"],
+  ["Googleマップ", "googlemaps"],
+  ["Instagram", "instagram"],
+  ["LINE", "line"],
+  ["YouTube", "youtube"],
+  ["Googleアナリティクス", "googleanalytics"],
+  ["WordPress", "wordpress"],
+  ["Shopify", "shopify"],
+  ["楽天市場", "rakuten"],
+  ["Stripe", "stripe"],
+  ["Claude", "claude"],
+  ["Gemini", "googlegemini"],
+  ["Facebook", "facebook"],
+  ["X", "x"],
+];
+
 const ToolAndPainBar = () => (
   <section className="tool-band" id="pain">
     <Container>
       <h2>おなじみのツールと、つなげて作れます</h2>
-      <ul className="tool-list">
-        {["Googleマップ", "Instagram", "LINE", "既存予約サイト", "Wix"].map(tool => <li key={tool}>{tool}</li>)}
-      </ul>
-      <p className="tool-note">※サービス名は各社の商標または登録商標です。</p>
+      <div className="tool-carousel">
+        <div className="tool-track">
+          {[false, true].map(duplicate => (
+            <ul className="tool-list" key={String(duplicate)} aria-hidden={duplicate || undefined}>
+              {connectedTools.map(([name, logo]) => (
+                <li key={logo}>
+                  <img src={`assets/logos/${logo}.svg`} alt="" width="20" height="20" />
+                  {name}
+                </li>
+              ))}
+            </ul>
+          ))}
+        </div>
+      </div>
+      <p className="tool-note">※各社のロゴ・名称は、各社の商標または登録商標です。各社との提携や公認を示すものではありません。</p>
       <ul className="pain-list">
         {["スマホ写真しかない", "文章を書く時間がない", "何を載せればいいか分からない"].map(pain => <li key={pain}>{pain}</li>)}
       </ul>
@@ -136,7 +164,7 @@ const ServiceOverview = () => (
           ["構成・文章たたき台作成", "ヒアリングから文章たたき台を作成", "icon_document_creation_transparent.png"],
           ["スマホ写真補正・撮影ガイド", "スマホ撮影のコツ案内と写真補正", "icon_photo_retouch_transparent.png"],
           ["Googleマップ・SNS・予約導線設計", "Googleマップ・SNSから予約を増やす", "icon_booking_flow_transparent.png"],
-          ["Wix制作＆将来の業務システム連携", "予約管理・業務アプリ連携（bescode）", "completed_web_mockup_transparent.png"],
+          ["将来の業務システム連携", "予約管理・業務アプリ連携（bescode）", "completed_web_mockup_transparent.png"],
         ].map(([title, description, image]) => (
           <article className="value-card" data-reveal="" key={title}>
             <img src={`assets/concepts/${image}`} alt="" loading="lazy" />

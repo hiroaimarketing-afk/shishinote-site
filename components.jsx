@@ -139,7 +139,7 @@ const ContactForm = () => {
           <ul className="consultation-perks">
             <li><strong>現状かんたん診断</strong>（Googleマップ・SNS・予約導線の改善点3つ）</li>
             <li><strong>1ページ構成ラフ提示</strong>（お店に合わせたたたき台をその場で確認）</li>
-            <li><strong>総額の明朗お見積り</strong>（初期・月額・Wix実費まで事前にクリア）</li>
+            <li><strong>総額の明朗お見積り</strong>（初期費用・月額費用を事前にご案内）</li>
           </ul>
           <p>オンライン対応・強引な営業なし・スマホ参加OK</p>
         </div>
