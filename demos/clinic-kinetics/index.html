@@ -4,337 +4,321 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KINETICS ORTHO ROPPONGI | 六本木の整形外科・スポーツ医療＆リハビリ</title>
-  <meta name="description" content="六本木駅徒歩2分。エコー精密評価と理学療法士によるマンツーマンリハビリで競技復帰・肩腰の不調改善を支えるスポーツ整形外科。" />
+  <meta name="description" content="六本木駅徒歩2分。運動器エコー診断と理学療法士1対1リハビリを統合したスポーツ整形外科・バイオメカニクスラボ。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="header-inner">
       <a href="#top" class="brand" aria-label="KINETICS ORTHO ROPPONGI トップへ">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
         </span>
         <span class="brand-text">
           <strong>KINETICS ORTHO</strong>
-          <small>ROPPONGI SPORTS MEDICAL</small>
+          <small class="mono">ROPPONGI LAB // 07</small>
         </span>
       </a>
       <nav class="desktop-nav" aria-label="メインナビゲーション">
-        <a href="#specialties">診療領域</a>
-        <a href="#rehab">リハビリプログラム</a>
-        <a href="#team">医師・理学療法士</a>
-        <a href="#access">診療時間・アクセス</a>
+        <a href="#specialties">SPECIALTIES</a>
+        <a href="#rehab">REHAB CONSOLE</a>
+        <a href="#team">TEAM</a>
+        <a href="#access">ACCESS</a>
         <a href="#faq">FAQ</a>
       </nav>
       <div class="header-actions">
-        <a href="#reserve" class="btn btn-primary btn-sm">整形・リハビリ予約</a>
+        <a href="#reserve" class="btn-tech btn-cobalt btn-sm">WEB BOOKING</a>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
         </button>
       </div>
     </div>
     <div id="mobile-drawer" class="mobile-drawer" hidden>
       <nav aria-label="モバイルナビゲーション">
-        <a href="#specialties">診療領域</a>
-        <a href="#rehab">リハビリプログラム</a>
-        <a href="#team">医師・理学療法士</a>
-        <a href="#access">診療時間・アクセス</a>
-        <a href="#faq">FAQ</a>
-        <a href="#reserve" class="btn btn-primary btn-block">整形・リハビリ予約</a>
+        <a href="#specialties">01 // 診療領域ダッシュボード</a>
+        <a href="#rehab">02 // リハビリコンソール</a>
+        <a href="#team">03 // 医師・理学療法士</a>
+        <a href="#access">04 // 診療時間・アクセス</a>
+        <a href="#faq">05 // FAQ</a>
+        <a href="#reserve" class="btn-tech btn-cobalt btn-full">当日・初診WEB予約</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">ROPPONGI SPORTS ORTHOPEDICS &amp; REHAB</p>
+    <section class="hero-lab">
+      <div class="hero-watermark" aria-hidden="true">KINETICS</div>
+      <div class="hero-split">
+        <div class="hero-left">
+          <p class="hud-kicker mono">[ ROPPONGI SPORTS ORTHOPEDICS ]</p>
           <h1>痛みの原因を見極め、<br />動ける身体をつくる。</h1>
-          <p class="hero-lead">高精細エコーによるリアルタイム評価と、専門理学療法士による1対1の運動療法を統合。ランナー・ビジネスアスリート・術後リカバリーまで最短ルートでサポートします。</p>
+          <p class="hero-lead">高精細エコーによるリアルタイム動態評価と、専門理学療法士によるマンツーマン運動療法を統合。ランナー・ビジネスアスリート・術後リカバリーまで最短ルートで設計します。</p>
           <div class="hero-cta">
-            <a href="#reserve" class="btn btn-primary">当日・初診WEB予約</a>
-            <a href="#rehab" class="btn btn-outline">リハビリプログラムを見る</a>
+            <a href="#reserve" class="btn-tech btn-cobalt">当日・初診WEB予約 →</a>
+            <a href="#rehab" class="btn-tech btn-ghost">REHAB CONSOLE</a>
           </div>
-          <div class="hero-metrics">
-            <div><strong>当日MRI連携</strong><span>提携画像センター即日予約</span></div>
-            <div><strong>40分個別枠</strong><span>理学療法士専任リハビリ</span></div>
-            <div><strong>夜間20時まで</strong><span>火・木は仕事帰りに受診可</span></div>
+          <div class="telemetry-strip mono">
+            <div><span>MRI LINK</span><strong>SAME-DAY</strong></div>
+            <div><span>PT SESSION</span><strong>40 MIN 1:1</strong></div>
+            <div><span>NIGHT CLINIC</span><strong>TUE/THU 20:00</strong></div>
           </div>
         </div>
-        <div class="hero-visual">
-          <div class="hero-frame">
-            <img src="assets/hero.jpg" alt="六本木のKINETICS ORTHO診療評価・問診シーン" />
-            <div class="hero-status">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span>ECHOSONIC + BIOMECHANICS ASSESSMENT</span>
+
+        <div class="hero-right">
+          <div class="diag-photo">
+            <img src="assets/hero.jpg" alt="KINETICS ORTHOの運動器診療評価シーン" />
+            <div class="diag-vignette" aria-hidden="true"></div>
+          </div>
+          <div class="hud-float">
+            <span class="hud-dot" aria-hidden="true"></span>
+            <div>
+              <small class="mono">ECHOSONIC 4D + BIOMECHANICS</small>
+              <strong>競技復帰率 94.2%（院内追跡データ）</strong>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="specialties" class="section section-white">
+    <section id="specialties" class="section bg-light">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">SPECIALTIES BENTO</p>
-          <h2>科学的アプローチによる4つの専門領域</h2>
+        <div class="sec-head">
+          <p class="sec-tag mono">01 // DIAGNOSTIC DASHBOARD</p>
+          <h2>画像診断と運動解析を統合した4つの専門領域</h2>
         </div>
-        <div class="bento-grid">
-          <article class="bento-card bento-wide">
-            <div class="bento-top">
-              <span class="tag">01 / SPORTS INJURY</span>
-              <span class="bento-stat">競技復帰率 94%</span>
-            </div>
+        <div class="bento-dashboard">
+          <article class="dash-hero">
+            <span class="mono tag-teal">CORE-01 // SPORTS TRAUMA</span>
             <h3>スポーツ外傷・ランニング障害外来</h3>
-            <p>半月板・靭帯損傷・シンスプリント・テニス肘・肩のインピンジメントなどに対し、患部だけでなく全身の連動性から再発を防ぎます。</p>
+            <p>半月板・靭帯損傷・シンスプリント・肩のインピンジメントに対し、痛みのある患部だけでなく股関節・体幹の連動性から再発リスクを根本排除します。</p>
+            <div class="dash-metric">
+              <strong class="mono">94.2%</strong>
+              <span>目標レベル復帰達成率</span>
+            </div>
           </article>
-          <article class="bento-card">
-            <span class="tag">02 / ULTRASOUND</span>
-            <h3>運動器エコー精密診断</h3>
-            <p>レントゲンに映らない筋・腱・靭帯の炎症や微細損傷を動かしながらリアルタイム観察。</p>
+          <article class="dash-tile">
+            <span class="mono tag-cobalt">SCAN-02 // ULTRASOUND</span>
+            <h3>運動器エコー精密評価</h3>
+            <p>レントゲンに映らない筋・腱・靭帯の微細損傷を関節運動させながらリアルタイム観察。</p>
           </article>
-          <article class="bento-card">
-            <span class="tag">03 / SPINE &amp; POSTURE</span>
-            <h3>デスクワーク首肩・腰痛</h3>
-            <p>慢性的な頚椎・腰椎負担をハイドロリリースと体幹安定化トレーニングで根本改善。</p>
+          <article class="dash-tile">
+            <span class="mono tag-cobalt">SPINE-03 // DESK POSTURE</span>
+            <h3>首・肩・腰痛ハイドロリリース</h3>
+            <p>エコーガイド下の筋膜リリースと体幹安定化トレーニングを組み合わせた慢性疼痛改善。</p>
           </article>
-          <article class="bento-card bento-accent">
-            <span class="tag">04 / REGENERATIVE</span>
-            <h3>PRP / 体外衝撃波治療</h3>
-            <p>慢性腱炎や足底腱膜炎に対する自由診療オプション（適応診断のうえご案内）。</p>
+          <article class="dash-tile dash-span-2">
+            <span class="mono tag-teal">ADVANCE-04 // REGENERATIVE &amp; ESWT</span>
+            <h3>PRP再生療法・体外衝撃波（自由診療オプション）</h3>
+            <p>難治性の足底腱膜炎・アキレス腱炎・テニス肘に対し、医師の適応診断のもと先進的な非手術アプローチをご案内します。</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="rehab" class="section">
+    <section id="rehab" class="section bg-dark">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">REHABILITATION PROGRAMS</p>
-          <h2>目標に合わせたマンツーマン・リハビリ</h2>
+        <div class="sec-head dark-head">
+          <p class="sec-tag mono">02 // REHAB PROTOCOL CONSOLE</p>
+          <h2>3フェーズで管理するマンツーマン運動療法</h2>
         </div>
-        <div class="tab-controls" role="tablist" aria-label="リハビリプログラム選択">
+
+        <div class="phase-gauge" aria-label="リハビリ進行フェーズ">
+          <div class="gauge-step"><span class="mono">PHASE 01</span><strong>除痛・炎症コントロール</strong></div>
+          <div class="gauge-step"><span class="mono">PHASE 02</span><strong>可動域＆動作再学習</strong></div>
+          <div class="gauge-step"><span class="mono">PHASE 03</span><strong>高強度出力・競技復帰</strong></div>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="対象別プログラム">
           <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="athlete">アスリート復帰</button>
           <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="desk">デスクワーク肩腰</button>
           <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="postop">術後リカバリー</button>
         </div>
 
         <div id="tab-athlete" class="tab-panel is-active" role="tabpanel">
-          <div class="program-panel">
+          <div class="console-box">
             <div>
-              <h3>競技特性を踏まえたフォーム解析＆段階的負荷プログラム</h3>
-              <p>疼痛消失をゴールにせず、接地バランス・股関節モビリティ・減速動作まで評価し、受傷前以上のパフォーマンス復帰を目指します。</p>
-              <ul class="check-list">
-                <li>ランニングフォーム / ジャンプ着地動作評価</li>
-                <li>復帰基準テスト（LSI 90%以上目標）</li>
-                <li>チームトレーナー・コーチ宛レポート連携可</li>
-              </ul>
+              <h3>フォーム解析＆段階的復帰プロトコル</h3>
+              <p>着地バランス・股関節モビリティ・減速切返し動作まで動画と数値で評価し、受傷前以上のパフォーマンス復帰を支援します。</p>
             </div>
-            <div class="program-meta">
-              <div class="meta-box"><span>標準セッション</span><strong>1回 40分（週1〜2回）</strong></div>
-              <div class="meta-box"><span>保険適用</span><strong>運動器リハビリテーション料（I）</strong></div>
+            <div class="console-specs mono">
+              <div><span>DURATION</span><strong>40 MIN / 週1〜2回</strong></div>
+              <div><span>CRITERIA</span><strong>LSI 90%以上目標</strong></div>
             </div>
           </div>
         </div>
-
         <div id="tab-desk" class="tab-panel" role="tabpanel" hidden>
-          <div class="program-panel">
+          <div class="console-box">
             <div>
-              <h3>胸椎・肩甲帯の可動域回復と再発しない姿勢習慣化</h3>
-              <p>長時間のPC作業で固まった深層筋への徒手アプローチと、1日5分で続けられるオフィスストレッチメニューを処方します。</p>
-              <ul class="check-list">
-                <li>エコーガイド下筋膜リリースとの併用可</li>
-                <li>ストレートネック・反り腰バランス評価</li>
-                <li>デスク環境（モニター高・チェア）アドバイス</li>
-              </ul>
+              <h3>胸椎・肩甲帯モビリティ再獲得プログラム</h3>
+              <p>長時間PC作業で硬直した深層筋へのアプローチと、毎日5分で継続できるセルフモビリティ処方を組み合わせます。</p>
             </div>
-            <div class="program-meta">
-              <div class="meta-box"><span>標準セッション</span><strong>1回 20〜40分</strong></div>
-              <div class="meta-box"><span>夜間対応</span><strong>火・木 20:00まで実施</strong></div>
+            <div class="console-specs mono">
+              <div><span>DURATION</span><strong>20〜40 MIN</strong></div>
+              <div><span>NIGHT</span><strong>火・木 20:00まで</strong></div>
             </div>
           </div>
         </div>
-
         <div id="tab-postop" class="tab-panel" role="tabpanel" hidden>
-          <div class="program-panel">
+          <div class="console-box">
             <div>
-              <h3>ACL再建・腱板修復・骨折後の専門プロトコル管理</h3>
-              <p>執刀医からの手術サマリーに基づき、時期別の関節保護と筋力・神経筋コントロールの再獲得を安全に進めます。</p>
-              <ul class="check-list">
-                <li>大学病院・専門手術施設との紹介連携</li>
-                <li>関節可動域（ROM）定期トラッキング</li>
-                <li>装具調整・日常生活動作指導</li>
-              </ul>
+              <h3>ACL再建・腱板修復・骨折後の専門管理</h3>
+              <p>執刀医の手術サマリーに基づき、時期別の関節保護と筋出力・神経筋コントロールの再獲得を安全に進めます。</p>
             </div>
-            <div class="program-meta">
-              <div class="meta-box"><span>標準セッション</span><strong>1回 40分（週2回目安）</strong></div>
-              <div class="meta-box"><span>連携体制</span><strong>医師＋担当PT定例カンファレンス</strong></div>
+            <div class="console-specs mono">
+              <div><span>INSURANCE</span><strong>運動器リハビリ(I)</strong></div>
+              <div><span>SYNC</span><strong>医師×専任PT連携</strong></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="team" class="section section-white">
+    <section id="team" class="section bg-light">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">MEDICAL TEAM</p>
-          <h2>医師と理学療法士が密に連携する専門チーム</h2>
+        <div class="sec-head">
+          <p class="sec-tag mono">03 // SPECIALIST UNIT</p>
+          <h2>医師と理学療法士が密に連携する専門ユニット</h2>
         </div>
-        <div class="team-grid">
+        <div class="team-duo">
           <article class="team-card">
-            <span class="role-badge">院長 / 整形外科専門医</span>
-            <h3>藤崎 健一郎（ふじさき けんいちろう）</h3>
-            <p>日本整形外科学会専門医・認定スポーツ医。プロラグビー・陸上選手のチームドクター帯同経験を持ち、「画像と動作の両輪で見抜く診察」を信条としています。</p>
+            <span class="mono tag-cobalt">DIRECTOR / ORTHOPEDIC SURGEON</span>
+            <h3>藤崎 健一郎（院長）</h3>
+            <p>日本整形外科学会専門医・認定スポーツ医。プロラグビー・陸上選手のチームドクター帯同経験を活かし、画像と動作の両輪から最適治療を判断します。</p>
           </article>
           <article class="team-card">
-            <span class="role-badge role-teal">主任理学療法士 / CSCS</span>
-            <h3>神谷 遼（かみや りょう）</h3>
-            <p>認定理学療法士（スポーツ・運動器）。病院リハビリ室とコンディショニングジム双方での実務経験を活かし、痛みの軽減から競技・日常動作改善まで伴走します。</p>
+            <span class="mono tag-teal">CHIEF PT / CSCS</span>
+            <h3>神谷 遼（主任理学療法士）</h3>
+            <p>認定理学療法士（スポーツ・運動器）。病院リハビリ室とコンディショニング現場双方の知見により、除痛から競技力向上まで伴走します。</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="access" class="section">
+    <section id="access" class="section bg-dark">
       <div class="container access-grid">
         <div>
-          <p class="eyebrow">HOURS &amp; ACCESS</p>
+          <p class="sec-tag mono">04 // ACCESS &amp; HOURS</p>
           <h2>診療時間・アクセス</h2>
-          <p class="address">〒106-0032 東京都港区六本木7-14-10 KINETICSビル 3F<br />東京メトロ日比谷線・都営大江戸線「六本木駅」7番出口 徒歩2分</p>
-          <table class="hours-table">
+          <p class="addr-dark">〒106-0032 東京都港区六本木7-14-10 KINETICSビル 3F<br />東京メトロ日比谷線・都営大江戸線「六本木駅」7番出口 徒歩2分</p>
+          <table class="dark-table">
             <thead>
-              <tr><th>曜日</th><th>午前 9:30-13:30</th><th>午後 15:00-19:00 / 20:00</th></tr>
+              <tr><th>DAY</th><th>AM 9:30–13:30</th><th>PM 15:00–19:00 / 20:00</th></tr>
             </thead>
             <tbody>
-              <tr><td>月・水・金</td><td>診療</td><td>15:00-19:00</td></tr>
-              <tr><td>火・木（夜間）</td><td>診療</td><td>15:00-20:00</td></tr>
-              <tr><td>土</td><td>9:30-14:00</td><td>休診</td></tr>
+              <tr><td>月・水・金</td><td>診療</td><td>15:00–19:00</td></tr>
+              <tr><td>火・木（夜間）</td><td>診療</td><td>15:00–20:00</td></tr>
+              <tr><td>土</td><td>9:30–14:00</td><td>休診</td></tr>
               <tr><td>日・祝</td><td colspan="2">休診日</td></tr>
             </tbody>
           </table>
         </div>
         <div>
-          <svg viewBox="0 0 420 260" class="access-svg" role="img" aria-label="六本木駅7番出口からKINETICS ORTHOへのアクセスマップ">
-            <rect width="420" height="260" rx="14" fill="#E8EEF5" />
-            <line x1="20" y1="190" x2="400" y2="190" stroke="#CBD5E1" stroke-width="18" />
-            <line x1="160" y1="20" x2="160" y2="245" stroke="#CBD5E1" stroke-width="14" />
-            <text x="315" y="194" fill="#475569" font-size="11" font-weight="600">外苑東通り</text>
-            <rect x="120" y="176" width="80" height="28" rx="6" fill="#0B1324" />
-            <text x="160" y="194" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">六本木駅 7番</text>
-            <path d="M160 176 V92 H285" fill="none" stroke="#1D4ED8" stroke-width="3.5" stroke-dasharray="6 4" />
-            <circle cx="295" cy="92" r="14" fill="#1D4ED8" />
-            <circle cx="295" cy="92" r="5" fill="#FFFFFF" />
-            <rect x="210" y="46" width="175" height="32" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5" />
-            <text x="297" y="66" text-anchor="middle" fill="#0B1324" font-size="11" font-weight="700">KINETICS ORTHO（3F）</text>
+          <svg viewBox="0 0 420 250" class="radar-svg" role="img" aria-label="六本木駅7番出口からKINETICS ORTHOへのアクセスマップ">
+            <rect width="420" height="250" fill="#0D1628" stroke="#1E3A5F" />
+            <line x1="20" y1="185" x2="400" y2="185" stroke="#1E293B" stroke-width="16" />
+            <line x1="160" y1="20" x2="160" y2="235" stroke="#1E293B" stroke-width="12" />
+            <text x="315" y="189" fill="#94A3B8" font-size="11" font-family="JetBrains Mono, Noto Sans JP, sans-serif">外苑東通り</text>
+            <rect x="112" y="172" width="96" height="26" fill="#2563EB" />
+            <text x="160" y="189" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">六本木駅 7番</text>
+            <path d="M160 172 V88 H288" fill="none" stroke="#14B8A6" stroke-width="3" stroke-dasharray="6 4" />
+            <circle cx="298" cy="88" r="14" fill="rgba(20,184,166,0.22)" stroke="#14B8A6" stroke-width="2" />
+            <circle cx="298" cy="88" r="5" fill="#14B8A6" />
+            <rect x="206" y="42" width="182" height="30" fill="#070D19" stroke="#14B8A6" />
+            <text x="297" y="61" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">KINETICS ORTHO // 3F</text>
           </svg>
         </div>
       </div>
     </section>
 
-    <section id="faq" class="section section-white">
-      <div class="container faq-wrap">
-        <div class="section-head">
-          <p class="eyebrow">FAQ</p>
+    <section id="faq" class="section bg-light">
+      <div class="container faq-narrow">
+        <div class="sec-head">
+          <p class="sec-tag mono">05 // FAQ</p>
           <h2>よくあるご質問</h2>
         </div>
         <div class="faq-list">
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>予約なしで当日の急なケガも診てもらえますか？</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              <span>当日の急なケガでも予約・受診できますか？</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-panel" hidden>
-              <p>はい。捻挫・ぎっくり腰・肉離れなどの急性外傷は当日枠を設けておりますので、WEBまたはお電話でお知らせください。</p>
+              <p>はい。捻挫・肉離れ・ぎっくり腰などの急性外傷向け当日優先枠をご用意しています。</p>
             </div>
           </div>
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>リハビリを受ける際の服装に指定はありますか？</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              <span>リハビリ用のウェアやシューズは必要ですか？</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-panel" hidden>
-              <p>動きやすいウェアをお持ちいただくか、院内更衣室にて無料レンタルのTシャツ・ハーフパンツをご利用いただけます。</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>他院の手術後リハビリのみ転院して受けられますか？</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-panel" hidden>
-              <p>可能です。手術を受けられた病院からの紹介状（診療情報提供書）をご持参いただくとスムーズに治療を引き継げます。</p>
+              <p>院内更衣室にて無料レンタルウェアをご用意しておりますので、仕事帰りにもそのままお立ち寄りいただけます。</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="reserve" class="section">
-      <div class="container reserve-box">
-        <div class="section-head">
-          <p class="eyebrow">RESERVATION</p>
+    <section id="reserve" class="section bg-dark">
+      <div class="container reserve-console">
+        <div class="sec-head dark-head">
+          <p class="sec-tag mono">06 // APPOINTMENT CONSOLE</p>
           <h2>整形外科・リハビリ WEB予約</h2>
-          <p>初診・再診ともにこちらから予約できます。</p>
         </div>
-        <form id="reserve-form" class="reserve-form" novalidate>
+        <form id="reserve-form" class="console-form" novalidate>
           <div class="form-row">
             <div class="form-group">
-              <label for="res-name">お名前 <span class="req">必須</span></label>
-              <input id="res-name" name="name" type="text" placeholder="例：六本木 翔" required />
+              <label for="res-name">お名前 <span class="req">*</span></label>
+              <input id="res-name" name="name" type="text" placeholder="六本木 翔" required />
             </div>
             <div class="form-group">
-              <label for="res-email">メールアドレス <span class="req">必須</span></label>
+              <label for="res-email">メールアドレス <span class="req">*</span></label>
               <input id="res-email" name="email" type="email" placeholder="example@domain.jp" required />
             </div>
           </div>
           <div class="form-row">
             <div class="form-group">
-              <label for="res-part">気になる部位・プログラム</label>
+              <label for="res-part">部位・プログラム</label>
               <select id="res-part" name="part">
                 <option value="膝・足首・スポーツ障害">膝・足首・スポーツ障害</option>
                 <option value="首・肩・腰（デスクワーク不調）">首・肩・腰（デスクワーク不調）</option>
                 <option value="術後リハビリ相談">術後リハビリ相談</option>
-                <option value="自由診療（PRP・体外衝撃波）相談">自由診療（PRP・体外衝撃波）相談</option>
+                <option value="PRP・体外衝撃波相談">PRP・体外衝撃波相談</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="res-date">ご希望日 <span class="req">必須</span></label>
+              <label for="res-date">ご希望日 <span class="req">*</span></label>
               <input id="res-date" name="date" type="date" required />
             </div>
           </div>
           <div class="form-group">
-            <label for="res-note">症状の経過・スポーツ種目など</label>
-            <textarea id="res-note" name="note" rows="3" placeholder="例：2週間前のハーフマラソン後から右膝外側に痛みがあります。"></textarea>
+            <label for="res-note">症状メモ・競技種目</label>
+            <textarea id="res-note" name="note" rows="3" placeholder="例：ハーフマラソン後に右膝外側が痛む"></textarea>
           </div>
           <p id="form-error" class="form-error" role="alert" hidden></p>
-          <button type="submit" class="btn btn-primary btn-lg">予約内容を確認する</button>
-          <p class="sample-note">※本フォームはデモサイト用のため実際の予約確定は行われません。</p>
+          <button type="submit" class="btn-tech btn-cobalt btn-full">予約内容を確認する →</button>
+          <p class="sample-note">※デモサイトのため実データ送信・予約確定は行われません。</p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>KINETICS ORTHO ROPPONGI</strong>
-        <p>〒106-0032 東京都港区六本木7-14-10 KINETICSビル 3F</p>
-      </div>
-      <p>&copy; KINETICS ORTHO ROPPONGI (Sample Demo)</p>
+    <div class="container footer-row">
+      <span>KINETICS ORTHO ROPPONGI — 7-14-10 ROPPONGI, MINATO-KU, TOKYO</span>
+      <span>&copy; KINETICS ORTHO (Sample Demo)</span>
     </div>
   </footer>
 
   <div id="confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="modal-card">
-      <h3 id="modal-title">予約内容確認（デモ）</h3>
+      <h3 id="modal-title">予約受付確認（デモ）</h3>
       <dl id="modal-summary" class="modal-summary"></dl>
-      <p class="modal-note">デモ用ページのため送信はシミュレーションのみとなります。</p>
-      <button type="button" id="modal-close" class="btn btn-primary">閉じる</button>
+      <p class="modal-note">デモ表示のため実送信は行われておりません。</p>
+      <button type="button" id="modal-close" class="btn-tech btn-cobalt">閉じる</button>
     </div>
   </div>
 

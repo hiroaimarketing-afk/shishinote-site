@@ -16,12 +16,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  const tabBtns = document.querySelectorAll('.tab-btn');
+  const vTabs = document.querySelectorAll('.v-tab');
   const tabPanels = document.querySelectorAll('.tab-panel');
-  tabBtns.forEach((btn) => {
+  vTabs.forEach((btn) => {
     btn.addEventListener('click', () => {
       const target = btn.dataset.tab;
-      tabBtns.forEach((b) => {
+      vTabs.forEach((b) => {
         b.classList.toggle('is-active', b === btn);
         b.setAttribute('aria-selected', String(b === btn));
       });
@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalSummary = document.getElementById('modal-summary');
   const modalClose = document.getElementById('modal-close');
 
-  const appendSummaryRow = (label, value) => {
+  const appendRow = (label, value) => {
     const dt = document.createElement('dt');
     dt.textContent = label;
     const dd = document.createElement('dd');
@@ -78,11 +78,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       errorEl.hidden = true;
       modalSummary.textContent = '';
-      appendSummaryRow('お名前', name);
-      appendSummaryRow('メール', email);
-      appendSummaryRow('メニュー', menu);
-      appendSummaryRow('ご希望日', date);
-      appendSummaryRow('ご要望', note);
+      appendRow('お名前', name);
+      appendRow('メール', email);
+      appendRow('メニュー', menu);
+      appendRow('ご希望日', date);
+      appendRow('ご要望', note);
       modal.hidden = false;
     });
   }

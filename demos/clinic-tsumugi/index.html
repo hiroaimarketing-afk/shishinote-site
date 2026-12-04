@@ -7,199 +7,207 @@
   <meta name="description" content="吉祥寺駅南口徒歩4分。対話・東洋医学（漢方）・生活リズム調整を丁寧に組み合わせ、こころと身体のこわばりをほどく心療内科・漢方内科。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container header-centered">
       <a href="#top" class="brand" aria-label="つむぎ心療・漢方クリニック トップへ">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4.5-3 7-7 7-11.5C19 5.9 15.9 3 12 3S5 5.9 5 9.5C5 14 7.5 18 12 21z"/><path d="M12 8v7"/><path d="M9.5 11.5L12 14l2.5-2.5"/></svg>
+        <span class="brand-crest" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c4.5-3 7-7 7-11.5C19 5.9 15.9 3 12 3S5 5.9 5 9.5C5 14 7.5 18 12 21z"/><path d="M12 8v7"/><path d="M9.5 11.5L12 14l2.5-2.5"/></svg>
         </span>
-        <span class="brand-text">
-          <strong>つむぎ心療・漢方クリニック</strong>
-          <small>TSUMUGI PSYCHOSOMATIC &amp; KAMPO</small>
-        </span>
+        <span class="brand-name">つむぎ心療・漢方クリニック</span>
       </a>
       <nav class="desktop-nav" aria-label="メインナビゲーション">
-        <a href="#concerns">こんなお悩みに</a>
-        <a href="#approach">3つのケア</a>
+        <a href="#concerns">お悩み</a>
+        <a href="#approach">三つの寄り添い</a>
         <a href="#flow">初診の流れ</a>
-        <a href="#doctor">院長ご挨拶</a>
-        <a href="#access">アクセス</a>
-        <a href="#faq">よくある質問</a>
+        <a href="#doctor">院長より</a>
+        <a href="#access">ご案内</a>
+        <a href="#reserve" class="nav-pill">初診ご予約</a>
       </nav>
-      <div class="header-actions">
-        <a href="#reserve" class="btn btn-primary btn-sm">初診・再診予約</a>
-        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
-        </button>
-      </div>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+      </button>
     </div>
     <div id="mobile-drawer" class="mobile-drawer" hidden>
       <nav aria-label="モバイルナビゲーション">
-        <a href="#concerns">こんなお悩みに</a>
-        <a href="#approach">3つのケア</a>
-        <a href="#flow">初診の流れ</a>
-        <a href="#doctor">院長ご挨拶</a>
-        <a href="#access">アクセス</a>
-        <a href="#faq">よくある質問</a>
-        <a href="#reserve" class="btn btn-primary btn-block">初診・再診予約</a>
+        <a href="#concerns">このようなお悩みに</a>
+        <a href="#approach">三つの寄り添うケア</a>
+        <a href="#flow">初診ご来院の流れ</a>
+        <a href="#doctor">院長よりご挨拶</a>
+        <a href="#access">診療時間・アクセス</a>
+        <a href="#reserve" class="btn-oval btn-sage">WEBから初診予約をする</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">KICHIJOJI MIND &amp; KAMPO CLINIC</p>
+    <section class="hero-sanctuary">
+      <div class="container hero-stage">
+        <div class="hero-arch-cluster">
+          <p class="vertical-poem left-poem" aria-hidden="true">吉祥寺・井の頭のほとり、静かな対話と漢方の時間</p>
+          <div class="arch-window">
+            <img src="assets/hero.jpg" alt="緑と木漏れ日に包まれたつむぎ心療・漢方クリニックの穏やかな建物" />
+          </div>
+          <p class="vertical-poem right-meta">完全予約制・保険診療対応</p>
+        </div>
+
+        <div class="hero-centered-copy">
+          <p class="kicker">KICHIJOJI MIND &amp; KAMPO CLINIC</p>
           <h1>こころの呼吸を整え、<br />穏やかなリズムをつむぐ。</h1>
           <p class="hero-lead">井の頭公園にほど近い静かな空間で、丁寧な対話と保険適用の漢方処方・生活リズムの調整を行っています。「少しつらい」の段階から気兼ねなくお話しください。</p>
-          <div class="hero-cta">
-            <a href="#reserve" class="btn btn-primary">WEBから初診予約をする</a>
-            <a href="#approach" class="btn btn-outline">治療方針を見る</a>
-          </div>
-          <div class="hero-pills">
-            <span>完全予約制・待ち時間配慮</span>
-            <span>保険診療・漢方処方対応</span>
-            <span>土曜午前診療あり</span>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="hero-frame">
-            <img src="assets/hero.jpg" alt="緑と木漏れ日に包まれたつむぎ心療・漢方クリニックの穏やかな外観とラウンジ" />
-            <div class="hero-note">
-              <strong>吉祥寺駅南口より徒歩4分</strong>
-              <span>落ち着きある木造テイストの待合スペース</span>
-            </div>
+          <div class="hero-actions">
+            <a href="#reserve" class="btn-oval btn-sage">WEBから初診予約をする</a>
+            <a href="#approach" class="text-link">治療方針を読む</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="concerns" class="section section-soft">
-      <div class="container">
+    <section id="concerns" class="section">
+      <div class="container narrow-wide">
         <div class="section-head">
-          <p class="eyebrow">CONCERNS</p>
-          <h2>このようなサインはありませんか</h2>
-          <p>心の不調は、眠りやお腹の調子・肩の張りなど身体の症状として現れることが多くあります。</p>
+          <p class="kicker">SIGNALS</p>
+          <h2>このようなお悩みはありませんか</h2>
+          <p>こころの疲れは、眠りや胃腸の違和感・肩のこわばりとして先に現れることがあります。</p>
         </div>
-        <div class="checklist-grid">
-          <article class="check-card">
-            <span class="check-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <div class="cloud-grid">
+          <article class="cloud-card">
+            <span class="cloud-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             </span>
             <div>
               <h3>眠りが浅い・朝起きづらい</h3>
-              <p>寝つきが悪い、夜中に何度も目が覚める、休日も疲れが抜けない。</p>
+              <p>寝つきが悪い、夜中に目が覚める、休んでも疲れが抜けない。</p>
             </div>
           </article>
-          <article class="check-card">
-            <span class="check-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          <article class="cloud-card">
+            <span class="cloud-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg>
             </span>
             <div>
               <h3>理由のない不安・気分の波</h3>
               <p>仕事や家事に集中できない、急に涙が出る、人混みで動悸がする。</p>
             </div>
           </article>
-          <article class="check-card">
-            <span class="check-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-4 6-8 6-12a6 6 0 1 0-12 0c0 4 2 8 6 12z"/></svg>
+          <article class="cloud-card">
+            <span class="cloud-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c4-4 6-8 6-12a6 6 0 1 0-12 0c0 4 2 8 6 12z"/></svg>
             </span>
             <div>
               <h3>検査で異常のない身体症状</h3>
-              <p>胃の張り・めまい・息苦しさ・微熱や冷えなど、自律神経の乱れ。</p>
+              <p>胃の張り・めまい・息苦しさ・冷えなど、自律神経のゆらぎ。</p>
             </div>
           </article>
-          <article class="check-card">
-            <span class="check-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <article class="cloud-card">
+            <span class="cloud-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="5" width="16" height="15" rx="3"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>
             </span>
             <div>
-              <h3>休職・復職への不安</h3>
-              <p>職場環境のストレス、復職に向けた段階的な体調管理や診断書相談。</p>
+              <h3>休職・復職への戸惑い</h3>
+              <p>職場の人間関係や環境ストレス、復職に向けた段階的な体調管理。</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="approach" class="section">
-      <div class="container">
+    <section id="approach" class="section section-tint">
+      <div class="container medium">
         <div class="section-head">
-          <p class="eyebrow">CARE APPROACH</p>
-          <h2>薬だけに頼りすぎない、3つの寄り添うケア</h2>
+          <p class="kicker">APPROACH</p>
+          <h2>薬だけに頼りすぎない、三つの寄り添い</h2>
         </div>
-        <div class="approach-grid">
-          <article class="approach-card">
-            <span class="card-num">01</span>
-            <h3>30分の丁寧な初診対話</h3>
-            <p>現在の症状だけでなく、これまでの生活環境やご性格・大切にされている価値観までじっくり伺い、原因を一緒に整理します。</p>
+        <div class="staggered-rows">
+          <article class="stagger-row">
+            <span class="kanji-num">壱</span>
+            <div>
+              <h3>三十分の丁寧な初診対話</h3>
+              <p>症状だけでなく生活環境やご性格・大切にされている価値観までじっくり伺い、絡まった糸を一緒にほどきます。</p>
+            </div>
           </article>
-          <article class="approach-card">
-            <span class="card-num">02</span>
-            <h3>東洋医学（保険適用漢方）</h3>
-            <p>西洋薬の処方に加え、体質（証）を見立てた漢方薬をご提案。「強い薬には抵抗がある」という方も安心して始められます。</p>
+          <article class="stagger-row stagger-indent">
+            <span class="kanji-num">弐</span>
+            <div>
+              <h3>東洋医学（保険適用の漢方）</h3>
+              <p>西洋薬の処方に加え、お一人おひとりの体質（証）を見立てた漢方薬をご提案。「強い薬には抵抗がある」方も安心です。</p>
+            </div>
           </article>
-          <article class="approach-card">
-            <span class="card-num">03</span>
-            <h3>睡眠・栄養・復職リズム支援</h3>
-            <p>起床時間や光・呼吸法など日常に無理なく取り入れられるセルフケアと、産業医・職場との連携書面作成に対応します。</p>
+          <article class="stagger-row">
+            <span class="kanji-num">参</span>
+            <div>
+              <h3>睡眠・食事・復職のリズム支援</h3>
+              <p>朝日や呼吸法など日常に無理なく取り入れられるセルフケアと、産業医・職場との連携書面作成に対応します。</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="flow" class="section section-soft">
-      <div class="container">
+    <section id="flow" class="section">
+      <div class="container narrow">
         <div class="section-head">
-          <p class="eyebrow">FIRST VISIT</p>
+          <p class="kicker">FIRST VISIT TIMELINE</p>
           <h2>初診ご来院の流れ</h2>
         </div>
-        <div class="steps-row">
-          <div class="step-box">
-            <strong>STEP 1｜WEB予約・事前問診</strong>
-            <p>ご希望日時をお選びいただき、ご来院前にスマホから簡易問診票にご回答いただきます。</p>
-          </div>
-          <div class="step-box">
-            <strong>STEP 2｜受付・落ち着いた待合</strong>
-            <p>お呼び出しはプライバシーに配慮した番号制を採用。ハーブティーをご用意しています。</p>
-          </div>
-          <div class="step-box">
-            <strong>STEP 3｜医師による診察（約30分）</strong>
-            <p>無理にすべてをお話しいただく必要はありません。ご自身のペースで今のお気持ちをお伝えください。</p>
-          </div>
-          <div class="step-box">
-            <strong>STEP 4｜方針決定・処方・次回予約</strong>
-            <p>治療計画をすり合わせ、必要に応じたお薬（漢方・西洋薬）の調整と次回診察をご案内します。</p>
-          </div>
+        <ol class="v-timeline">
+          <li>
+            <span class="tl-dot" aria-hidden="true">01</span>
+            <div class="tl-body">
+              <h3>WEB予約・事前問診</h3>
+              <p>ご希望日時を選び、ご来院前にスマートフォンから簡易問診票をご入力いただきます。</p>
+            </div>
+          </li>
+          <li>
+            <span class="tl-dot" aria-hidden="true">02</span>
+            <div class="tl-body">
+              <h3>受付・番号呼び出し</h3>
+              <p>プライバシーに配慮しお名前ではなく番号でお呼びします。待合では温かいハーブティーをご用意。</p>
+            </div>
+          </li>
+          <li>
+            <span class="tl-dot" aria-hidden="true">03</span>
+            <div class="tl-body">
+              <h3>医師による診察（約30分）</h3>
+              <p>すべてをうまく話そうとしなくて大丈夫です。今のお気持ちをそのままの言葉でお伝えください。</p>
+            </div>
+          </li>
+          <li>
+            <span class="tl-dot" aria-hidden="true">04</span>
+            <div class="tl-body">
+              <h3>方針共有・お薬調整</h3>
+              <p>今後の見通しを共有し、必要に応じて漢方や少量の西洋薬をご案内します。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="doctor" class="section section-tint">
+      <div class="container letter-frame">
+        <p class="kicker">LETTER FROM DIRECTOR</p>
+        <h2>「弱音をこぼせる場所があるだけで、心は少し軽くなります」</h2>
+        <p class="letter-body">都内総合病院の精神科・心療内科および漢方外来で十二年間診療を重ねる中で、「まだ病院に行くほどではないかも」と一人で抱え込み、限界まで頑張りすぎてしまう方に多く出会いました。当院は、木のぬくもりと静かな対話を通じて、本来のあなたの呼吸を取り戻すための小さな寄り道のような場所でありたいと願っています。</p>
+        <div class="letter-sign">
+          <span>日本精神神経学会 専門医 / 日本東洋医学会 漢方専門医</span>
+          <strong>院長　高橋 紬</strong>
         </div>
       </div>
     </section>
 
-    <section id="doctor" class="section">
-      <div class="container doctor-card">
-        <div class="doctor-profile">
-          <p class="eyebrow">DIRECTOR</p>
-          <h2>「弱音を吐ける場所があるだけで、心は少し軽くなります」</h2>
-          <p class="doctor-name">院長　高橋 紬（たかはし つむぎ）<span>日本精神神経学会 専門医 / 日本東洋医学会 漢方専門医</span></p>
-          <p>都内総合病院の精神科・心療内科および漢方外来で12年間診療に従事。働く世代や子育て世代の「まだ病院に行くほどではないかも」と抱え込みがちな不調に寄り添うため、穏やかな対話と体質改善を大切にする当院を開設しました。</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="access" class="section section-soft">
-      <div class="container access-grid">
-        <div>
-          <p class="eyebrow">HOURS &amp; ACCESS</p>
+    <section id="access" class="section">
+      <div class="container access-stack">
+        <div class="section-head">
+          <p class="kicker">HOURS &amp; ACCESS</p>
           <h2>診療時間・アクセス</h2>
-          <p class="address">〒180-0003 東京都武蔵野市吉祥寺南町2-9-11 2F<br />JR中央線・京王井の頭線「吉祥寺駅」南口より徒歩4分</p>
-          <table class="hours-table">
+          <p class="addr">〒180-0003 東京都武蔵野市吉祥寺南町2-9-11 2F（吉祥寺駅南口 徒歩4分）</p>
+        </div>
+        <div class="access-duo">
+          <table class="calm-table">
             <thead>
-              <tr><th>曜日</th><th>午前 9:30-13:00</th><th>午後 14:30-18:30</th></tr>
+              <tr><th>曜日</th><th>午前 9:30–13:00</th><th>午後 14:30–18:30</th></tr>
             </thead>
             <tbody>
               <tr><td>月・火・木・金</td><td>診療</td><td>診療</td></tr>
@@ -207,70 +215,57 @@
               <tr><td>水・日・祝</td><td colspan="2">休診日</td></tr>
             </tbody>
           </table>
-        </div>
-        <div>
-          <svg viewBox="0 0 420 250" class="access-svg" role="img" aria-label="吉祥寺駅南口からつむぎ心療・漢方クリニックへの地図">
-            <rect width="420" height="250" rx="16" fill="#EDE9F6" />
-            <rect x="20" y="34" width="380" height="22" rx="4" fill="#D8D2EA" />
-            <text x="65" y="49" fill="#463E5B" font-size="11" font-weight="600">JR・井の頭線 吉祥寺駅（公園口）</text>
-            <line x1="90" y1="56" x2="90" y2="230" stroke="#D8D2EA" stroke-width="14" />
-            <line x1="90" y1="150" x2="360" y2="150" stroke="#FFFFFF" stroke-width="10" />
-            <path d="M90 56 V150 H260" fill="none" stroke="#5C8D76" stroke-width="3" stroke-dasharray="6 4" />
-            <circle cx="275" cy="150" r="14" fill="#6B5B95" />
-            <circle cx="275" cy="150" r="5" fill="#FFFFFF" />
-            <rect x="205" y="102" width="165" height="32" rx="8" fill="#FFFFFF" stroke="#6B5B95" stroke-width="1.5" />
-            <text x="287" y="122" text-anchor="middle" fill="#262135" font-size="11" font-weight="700">つむぎ心療・漢方クリニック</text>
+          <svg viewBox="0 0 420 220" class="washi-svg" role="img" aria-label="吉祥寺駅南口からつむぎ心療・漢方クリニックへの地図">
+            <rect width="420" height="220" rx="18" fill="#F3EFE6" stroke="#DDD6C7" />
+            <rect x="24" y="28" width="372" height="22" rx="11" fill="#E3DDD0" />
+            <text x="64" y="43" fill="#4E464D" font-size="11" font-weight="600">JR・井の頭線 吉祥寺駅（南口）</text>
+            <line x1="95" y1="50" x2="95" y2="195" stroke="#E3DDD0" stroke-width="12" />
+            <line x1="95" y1="138" x2="360" y2="138" stroke="#FFFDF9" stroke-width="10" />
+            <path d="M95 50 V138 H265" fill="none" stroke="#5A7D6C" stroke-width="2.5" stroke-dasharray="5 4" />
+            <circle cx="275" cy="138" r="12" fill="#74638E" />
+            <rect x="200" y="92" width="168" height="30" rx="15" fill="#FFFDF9" stroke="#74638E" stroke-width="1.2" />
+            <text x="284" y="111" text-anchor="middle" fill="#2B252C" font-size="11" font-weight="600">つむぎ心療・漢方クリニック</text>
           </svg>
         </div>
       </div>
     </section>
 
-    <section id="faq" class="section">
-      <div class="container faq-wrap">
+    <section id="faq" class="section section-tint">
+      <div class="container narrow">
         <div class="section-head">
-          <p class="eyebrow">FAQ</p>
+          <p class="kicker">FAQ</p>
           <h2>よくあるご質問</h2>
         </div>
-        <div class="faq-list">
+        <div class="quiet-faq">
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
               <span>漢方薬のみでの治療も希望できますか？</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-panel" hidden>
-              <p>はい、可能です。症状の強さやご希望に応じて、保険適用のエキス顆粒漢方薬を中心とした処方計画を立ててまいります。</p>
+              <p>はい、可能です。症状の強さやご希望に合わせて、保険適用のエキス顆粒漢方薬を中心とした処方計画をご提案します。</p>
             </div>
           </div>
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>家族の付き添いや紹介状は必要ですか？</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              <span>紹介状がなくても受診できますか？</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-panel" hidden>
-              <p>紹介状がなくても受診いただけます（他院からの転院の場合はお薬手帳や診療情報提供書があるとスムーズです）。ご家族の同伴も可能です。</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>健康保険証や自立支援医療は使えますか？</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-panel" hidden>
-              <p>各種健康保険および自立支援医療制度に対応しています。初診時は保険証（またはマイナンバーカード）をご持参ください。</p>
+              <p>紹介状がなくても受診いただけます（他院からの転院の場合はお薬手帳があるとスムーズです）。ご家族の同伴も可能です。</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="reserve" class="section section-soft">
-      <div class="container reserve-box">
+    <section id="reserve" class="section">
+      <div class="container reserve-paper">
         <div class="section-head">
-          <p class="eyebrow">RESERVATION</p>
+          <p class="kicker">RESERVATION</p>
           <h2>初診・再診 WEB予約</h2>
-          <p>無理のない時間帯をお選びください。</p>
         </div>
-        <form id="reserve-form" class="reserve-form" novalidate>
+        <form id="reserve-form" class="soft-form" novalidate>
           <div class="form-row">
             <div class="form-group">
               <label for="res-name">お名前 <span class="req">必須</span></label>
@@ -300,20 +295,17 @@
             <textarea id="res-note" name="note" rows="3" placeholder="お悩みの内容や希望時間帯があればご記入ください。"></textarea>
           </div>
           <p id="form-error" class="form-error" role="alert" hidden></p>
-          <button type="submit" class="btn btn-primary btn-lg">予約内容を送信する</button>
-          <p class="sample-note">※本フォームはデモサイト用のため実際の診療予約は登録されません。</p>
+          <button type="submit" class="btn-oval btn-sage btn-full">予約内容を送信する</button>
+          <p class="sample-note">※デモサイトのため実際の医療機関への送信は行われません。</p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>つむぎ心療・漢方クリニック</strong>
-        <p>〒180-0003 東京都武蔵野市吉祥寺南町2-9-11 2F</p>
-      </div>
-      <p>&copy; つむぎ心療・漢方クリニック (Sample Demo)</p>
+    <div class="container footer-center">
+      <strong>つむぎ心療・漢方クリニック</strong>
+      <p>〒180-0003 東京都武蔵野市吉祥寺南町2-9-11 2F ／ &copy; TSUMUGI CLINIC (Sample Demo)</p>
     </div>
   </footer>
 
@@ -321,8 +313,8 @@
     <div class="modal-card">
       <h3 id="modal-title">仮予約内容の確認（デモ）</h3>
       <dl id="modal-summary" class="modal-summary"></dl>
-      <p class="modal-note">デモ表示のため、実際の医療機関への送信は行われておりません。</p>
-      <button type="button" id="modal-close" class="btn btn-primary">閉じる</button>
+      <p class="modal-note">デモ表示のため実データ送信は行われておりません。</p>
+      <button type="button" id="modal-close" class="btn-oval btn-sage">閉じる</button>
     </div>
   </div>
 
