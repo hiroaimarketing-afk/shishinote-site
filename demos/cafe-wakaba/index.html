@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>茶寮 若葉 | 神楽坂の日本茶・抹茶甘味処</title>
+  <meta name="description" content="神楽坂の裏路地に佇む日本茶専門茶寮。石臼挽き宇治抹茶・単一茶園煎茶と季節の和菓子をお届けする茶寮 若葉。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="茶寮 若葉 トップへ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 17c7 0 13-5 14-12-7 1-12 7-14 12z"/><path d="M5 17l-2 3"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>茶寮 若葉</strong>
+          <small>SARYO WAKABA KAGURAZAKA</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="#philosophy">お茶への想い</a>
+        <a href="#menu">お品書き</a>
+        <a href="#space">空間と季節</a>
+        <a href="#access">店舗案内</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#reserve" class="btn btn-primary btn-sm">お席・贈答予約</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav aria-label="モバイルナビゲーション">
+        <a href="#philosophy">お茶への想い</a>
+        <a href="#menu">お品書き</a>
+        <a href="#space">空間と季節</a>
+        <a href="#access">店舗案内</a>
+        <a href="#reserve" class="btn btn-primary btn-block">お席・贈答予約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">KAGURAZAKA JAPANESE TEA HOUSE</p>
+          <h1>一椀の余白が、<br />季節の香りをひらく。</h1>
+          <p class="hero-lead">京都・宇治と静岡の単一茶園から届く新茶や手摘み碾茶を、神楽坂の石畳を離れた静かな町家で。一煎ごとの温度と湯量を測り、丁寧にお淹れします。</p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">季節のお品書きを見る</a>
+            <a href="#reserve" class="btn btn-outline">お席のご予約</a>
+          </div>
+          <p class="hero-meta">営業時間 11:00 - 19:00（L.O. 18:30）／ 火曜定休</p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/hero.jpg" alt="美しい抹茶ラテアートと和モダンの茶器" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="philosophy" class="section section-surface">
+      <div class="container philosophy-grid">
+        <div>
+          <p class="eyebrow">TEA PHILOSOPHY</p>
+          <h2>茶葉の呼吸に耳を澄ます三つのこだわり</h2>
+        </div>
+        <div class="phil-cards">
+          <article class="phil-card">
+            <span class="phil-num">一</span>
+            <h3>石臼挽きの新鮮な抹茶</h3>
+            <p>毎週少量を店内で挽き上げ、香り高い宇治一番茶の旨みとほのかな渋みを損なわずご提供します。</p>
+          </article>
+          <article class="phil-card">
+            <span class="phil-num">二</span>
+            <h3>軟水と湯冷ましの温度設計</h3>
+            <p>玉露は50℃、煎茶は70℃、焙じ茶は熱湯と、茶葉それぞれの甘みと香気が開く最適温度でお出しします。</p>
+          </article>
+          <article class="phil-card">
+            <span class="phil-num">三</span>
+            <h3>自家製の甘味との取り合わせ</h3>
+            <p>北海道産小豆を炊き上げた餡や本蕨粉を使った生菓子など、お茶の味を引き立てる控えめな甘さです。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">SEASONAL MENU</p>
+          <h2>お品書き</h2>
+          <p>茶葉・季節により一部内容が変わります。</p>
+        </div>
+        <div class="tab-controls" role="tablist" aria-label="お品書きカテゴリ">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="tea">抹茶・日本茶</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sweets">季節の甘味</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="gift">茶葉・贈答</button>
+        </div>
+
+        <div id="tab-tea" class="tab-panel is-active" role="tabpanel">
+          <div class="menu-list">
+            <article class="menu-item">
+              <div><h3>お薄「若葉の雫」（宇治抹茶・季節の上生菓子付）</h3><p>石臼挽きのまろやかな旨み。一服ずつ茶筅でお点てします。</p></div>
+              <span class="menu-price">¥1,450</span>
+            </article>
+            <article class="menu-item">
+              <div><h3>濃厚抹茶ラテ（和三盆シロップ添え）</h3><p>牛乳またはオーツミルクからお選びいただけます（Hot / Ice）。</p></div>
+              <span class="menu-price">¥980</span>
+            </article>
+            <article class="menu-item">
+              <div><h3>静岡・本山 特上煎茶（三煎目まで）</h3><p>急須とともにご提供。一煎目から三煎目までの味わいの変化をどうぞ。</p></div>
+              <span class="menu-price">¥1,100</span>
+            </article>
+            <article class="menu-item">
+              <div><h3>京番茶と黒豆の焙じ茶</h3><p>香ばしい香りと穏やかな後味。カフェイン控えめで夕方にも人気です。</p></div>
+              <span class="menu-price">¥900</span>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-sweets" class="tab-panel" role="tabpanel" hidden>
+          <div class="menu-list">
+            <article class="menu-item">
+              <div><h3>できたて本わらび餅（宇治抹茶きな粉）</h3><p>ご注文ごとに練り上げる温かく瑞々しい食感のわらび餅。</p></div>
+              <span class="menu-price">¥1,280</span>
+            </article>
+            <article class="menu-item">
+              <div><h3>抹茶テリーヌと焙じ茶ジェラート</h3><p>ホワイトチョコレートと特濃抹茶の口どけ豊かな一皿。</p></div>
+              <span class="menu-price">¥1,350</span>
+            </article>
+            <article class="menu-item">
+              <div><h3>神楽坂 ぜんざい（焼き白玉・塩昆布添え）</h3><p>十勝産大納言小豆をじっくり炊いた優しい甘さ。</p></div>
+              <span class="menu-price">¥1,150</span>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-gift" class="tab-panel" role="tabpanel" hidden>
+          <div class="menu-list">
+            <article class="menu-item">
+              <div><h3>若葉 オリジナル宇治抹茶缶（30g）</h3><p>ご自宅でも手軽にお点ていただける茶缶入りギフト。</p></div>
+              <span class="menu-price">¥2,400</span>
+            </article>
+            <article class="menu-item">
+              <div><h3>季節の煎茶・焙じ茶 二種木箱詰合せ</h3><p>熨斗・手提げ袋無料対応。手土産や御礼におすすめです。</p></div>
+              <span class="menu-price">¥3,800</span>
+            </article>
+            <article class="menu-item">
+              <div><h3>和三盆と抹茶の干菓子折</h3><p>日持ち14日間。日本茶とのペアリングに最適なひと箱。</p></div>
+              <span class="menu-price">¥1,650</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="space" class="section section-surface">
+      <div class="container space-grid">
+        <article class="space-card">
+          <p class="eyebrow">SPACE &amp; CRAFT</p>
+          <h3>カウンター6席と中庭を望む小上がり</h3>
+          <p>茶釜の湯音と微かなお香が漂う落ち着いた店内。お一人様での読書や、大切な方との語らいの場として、静かな時間をお過ごしいただけます。</p>
+        </article>
+        <article class="space-card">
+          <p class="eyebrow">SEASONAL NOTE</p>
+          <h3>月替わりの和菓子と茶器のしつらえ</h3>
+          <p>二十四節気に合わせて店内の花と茶碗を替え、同じ一服でも季節ごとの表情をお届けしています。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="access" class="section">
+      <div class="container access-grid">
+        <div>
+          <p class="eyebrow">ACCESS</p>
+          <h2>店舗案内・アクセス</h2>
+          <p class="address">〒162-0825 東京都新宿区神楽坂4-8-2 若葉小路1F<br />東京メトロ東西線「神楽坂駅」1a出口 徒歩5分 / 大江戸線「牛込神楽坂駅」A3出口 徒歩4分</p>
+          <dl class="info-dl">
+            <dt>営業時間</dt><dd>11:00 - 19:00（L.O. 18:30）</dd>
+            <dt>定休日</dt><dd>毎週火曜日（祝日の場合は翌水曜）</dd>
+            <dt>お席</dt><dd>全18席（全席禁煙・予約枠あり）</dd>
+          </dl>
+        </div>
+        <div>
+          <svg viewBox="0 0 420 250" class="access-svg" role="img" aria-label="神楽坂駅・牛込神楽坂駅から茶寮若葉への地図">
+            <rect width="420" height="250" rx="12" fill="#EFECE2" />
+            <line x1="30" y1="60" x2="390" y2="200" stroke="#D7D0C0" stroke-width="14" />
+            <line x1="210" y1="20" x2="210" y2="230" stroke="#FAF8F2" stroke-width="8" />
+            <text x="80" y="72" fill="#57534E" font-size="11" font-weight="600">神楽坂通り（早稲田通り）</text>
+            <rect x="35" y="34" width="110" height="26" rx="4" fill="#171717" />
+            <text x="90" y="51" text-anchor="middle" fill="#FFFFFF" font-size="11">神楽坂駅 1a出口</text>
+            <path d="M90 60 L210 130 V185" fill="none" stroke="#2D4F38" stroke-width="2.5" stroke-dasharray="5 4" />
+            <circle cx="210" cy="185" r="12" fill="#2D4F38" />
+            <rect x="235" y="168" width="120" height="30" rx="6" fill="#FFFFFF" stroke="#2D4F38" stroke-width="1.5" />
+            <text x="295" y="187" text-anchor="middle" fill="#171717" font-size="12" font-weight="700">茶寮 若葉</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="section section-surface">
+      <div class="container reserve-box">
+        <div class="section-head">
+          <p class="eyebrow">SEAT &amp; GIFT RESERVATION</p>
+          <h2>お席予約・贈答品お取り置き</h2>
+        </div>
+        <form id="reserve-form" class="reserve-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">お名前 <span class="req">必須</span></label>
+              <input id="res-name" name="name" type="text" placeholder="例：神楽 栞" required />
+            </div>
+            <div class="form-group">
+              <label for="res-email">メールアドレス <span class="req">必須</span></label>
+              <input id="res-email" name="email" type="email" placeholder="example@domain.jp" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-kind">ご予約内容</label>
+              <select id="res-kind" name="kind">
+                <option value="お席のご予約（1〜2名様）">お席のご予約（1〜2名様）</option>
+                <option value="お席のご予約（3〜4名様）">お席のご予約（3〜4名様）</option>
+                <option value="贈答用茶葉・菓子折お取り置き">贈答用茶葉・菓子折お取り置き</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-date">ご希望日 <span class="req">必須</span></label>
+              <input id="res-date" name="date" type="date" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="res-note">ご要望（アレルギー等）</label>
+            <textarea id="res-note" name="note" rows="3" placeholder="例：14時頃のカウンター席を希望します。"></textarea>
+          </div>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-lg">予約内容を確認する</button>
+          <p class="sample-note">※本フォームはデモサイト用のため実際の予約送信は行われません。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>茶寮 若葉（SARYO WAKABA）</strong>
+        <p>〒162-0825 東京都新宿区神楽坂4-8-2 若葉小路1F</p>
+      </div>
+      <p>&copy; SARYO WAKABA (Sample Demo)</p>
+    </div>
+  </footer>
+
+  <div id="confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <h3 id="modal-title">ご予約受付内容（デモ確認）</h3>
+      <dl id="modal-summary" class="modal-summary"></dl>
+      <p class="modal-note">デモ表示のため実店舗への送信は行われておりません。</p>
+      <button type="button" id="modal-close" class="btn btn-primary">閉じる</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

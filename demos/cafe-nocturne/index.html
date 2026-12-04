@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>珈琲館 ノクターン | 神保町の純喫茶・自家焙煎ネルドリップ</title>
+  <meta name="description" content="神保町の路地裏、1978年から続く自家焙煎純喫茶。深煎りネルドリップとクラシックレコードが流れる珈琲館 ノクターン。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="珈琲館 ノクターン トップへ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>珈琲館 ノクターン</strong>
+          <small>JIMBOCHO ROASTERY 1978</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="#story">焙煎物語</a>
+        <a href="#menu">メニュー</a>
+        <a href="#vinyl">夜のレコード</a>
+        <a href="#access">アクセス</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#reserve" class="btn btn-primary btn-sm">席予約・珈琲豆注文</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav aria-label="モバイルナビゲーション">
+        <a href="#story">焙煎物語</a>
+        <a href="#menu">メニュー</a>
+        <a href="#vinyl">夜のレコード</a>
+        <a href="#access">アクセス</a>
+        <a href="#reserve" class="btn btn-primary btn-block">席予約・珈琲豆注文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-panel">
+          <p class="eyebrow">SINCE 1978 — JIMBOCHO KISSATEN</p>
+          <h1>琥珀色の夜と、<br />一滴に宿る深い静寂。</h1>
+          <p class="hero-lead">古書店街の路地裏、地下へ降りる木扉の向こう側。直火式焙煎機でじっくり煎り上げた深煎り豆を、布フィルター（ネル）でとろりと抽出します。</p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">珈琲・喫茶メニュー</a>
+            <a href="#reserve" class="btn btn-outline">お席・焙煎豆の予約</a>
+          </div>
+          <p class="hero-hours">OPEN 10:30 - 23:00（金曜・土曜は24:00まで）</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section">
+      <div class="container story-grid">
+        <div>
+          <p class="eyebrow">ROASTER CRAFT</p>
+          <h2>時間を急がない、<br />直火焙煎とネルドリップ</h2>
+        </div>
+        <div class="story-body">
+          <p>珈琲館 ノクターンでは、毎朝8時に10kg釜の直火式ロースターに火を入れます。深煎りでも焦げ味を残さず、黒糖やダークチョコレートのような甘みと余韻を引き出すのが当店の流儀です。</p>
+          <p>84℃のお湯を細い注ぎ口から数滴ずつ落とすネルドリップによって、角のない滑らかな舌触りの一杯に仕上がります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">GRAND MENU</p>
+          <h2>お品書き</h2>
+        </div>
+        <div class="tab-controls" role="tablist" aria-label="メニュー切替">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="coffee">ネルドリップ珈琲</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sweets">喫茶スイーツ</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="food">軽食</button>
+        </div>
+
+        <div id="tab-coffee" class="tab-panel is-active" role="tabpanel">
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div class="menu-head"><h3>ノクターン・ブレンド</h3><span>¥750</span></div>
+              <p>ブラジル・マンデリン・コロンビアを深煎りで調和させた看板の一杯。</p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-head"><h3>デミタス（極深煎り・50ml）</h3><span>¥880</span></div>
+              <p>20gの豆から僅か50mlだけを抽出。濃い甘みと重厚な香り。</p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-head"><h3>ブランデー・カフェ・ロワイヤル</h3><span>¥1,100</span></div>
+              <p>角砂糖に灯す青い炎とコニャックが香る、19時以降限定の一杯。</p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-head"><h3>水出しダッチアイス珈琲</h3><span>¥820</span></div>
+              <p>12時間かけて氷水で一滴ずつ落とした、澄んだコクと甘み。</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-sweets" class="tab-panel" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div class="menu-head"><h3>固めカスタードプリン</h3><span>¥700</span></div>
+              <p>ほろ苦いビターカラメルをたっぷりかけた昔ながらの純喫茶プリン。</p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-head"><h3>無花果とラム酒のガトーショコラ</h3><span>¥800</span></div>
+              <p>深煎り珈琲と相性を突き詰めた濃厚でしっとりとした自家製ケーキ。</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-food" class="tab-panel" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div class="menu-head"><h3>厚切りハムとグリュイエールトースト</h3><span>¥920</span></div>
+              <p>特注山型食パンをこんがり焼き上げた定番クロックムッシュ風。</p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-head"><h3>喫茶店の特製ビーフハヤシ</h3><span>¥1,250</span></div>
+              <p>赤ワインと香味野菜で二日間煮込んだコク深い一皿（珈琲セット可）。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vinyl" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">EVENING VINYL</p>
+          <h2>夜のレコード鑑賞タイム（19:00〜23:00）</h2>
+          <p>真空管アンプから流れるピアノトリオや弦楽四重奏とともに、一日を静かに締めくくる夜喫茶。</p>
+        </div>
+        <div class="vinyl-grid">
+          <div class="vinyl-card"><span>MON - WED</span><h3>Jazz Piano Trio</h3><p>Bill Evans / Keith Jarrett ほか名盤をアナログ盤で</p></div>
+          <div class="vinyl-card"><span>THU - FRI</span><h3>Chamber &amp; Nocturne</h3><p>Chopin / Debussy / Ravel 静謐な夜のクラシック</p></div>
+          <div class="vinyl-card"><span>SAT - SUN</span><h3>Master's Selection</h3><p>1960s 仏シャンソン＆ヨーロッパジャズ特集</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="access" class="section section-dark">
+      <div class="container access-grid">
+        <div>
+          <p class="eyebrow">ACCESS</p>
+          <h2>店舗案内・アクセス</h2>
+          <p class="address">〒101-0051 東京都千代田区神田神保町1-19-4 ノクターンB1F<br />都営三田線・新宿線・半蔵門線「神保町駅」A7出口より徒歩3分</p>
+          <p class="hours-note">営業時間：10:30 - 23:00（金・土 - 24:00）／ 定休日：第2・第4火曜日<br />※全席喫煙可（20歳未満入店不可）</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 420 240" class="access-svg" role="img" aria-label="神保町駅A7出口から珈琲館ノクターンへの地図">
+            <rect width="420" height="240" rx="8" fill="#1B110D" />
+            <line x1="20" y1="60" x2="400" y2="60" stroke="#4D372C" stroke-width="14" />
+            <line x1="170" y1="60" x2="170" y2="220" stroke="#4D372C" stroke-width="10" />
+            <text x="275" y="64" fill="#C8B9A6" font-size="11">靖国通り</text>
+            <rect x="65" y="46" width="90" height="26" rx="4" fill="#D4A373" />
+            <text x="110" y="63" text-anchor="middle" fill="#241712" font-size="11" font-weight="700">神保町駅 A7</text>
+            <path d="M110 72 H170 V165 H275" fill="none" stroke="#D4A373" stroke-width="2.5" stroke-dasharray="5 4" />
+            <circle cx="285" cy="165" r="12" fill="#8B2635" stroke="#D4A373" stroke-width="2" />
+            <rect x="215" y="122" width="145" height="28" rx="4" fill="#2F1F18" stroke="#D4A373" />
+            <text x="287" y="140" text-anchor="middle" fill="#F3EAD8" font-size="11" font-weight="600">珈琲館 ノクターン</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="section">
+      <div class="container reserve-box">
+        <div class="section-head">
+          <p class="eyebrow">RESERVE &amp; BEANS ORDER</p>
+          <h2>お席予約・自家焙煎豆お取り置き</h2>
+        </div>
+        <form id="reserve-form" class="reserve-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">お名前 <span class="req">必須</span></label>
+              <input id="res-name" name="name" type="text" placeholder="例：神田 律子" required />
+            </div>
+            <div class="form-group">
+              <label for="res-email">メールアドレス <span class="req">必須</span></label>
+              <input id="res-email" name="email" type="email" placeholder="example@domain.jp" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-order">ご用件</label>
+              <select id="res-order" name="order">
+                <option value="お席のご予約（夜喫茶・レコード席）">お席のご予約（夜喫茶・レコード席）</option>
+                <option value="自家焙煎豆 200g（ノクターンブレンド）">自家焙煎豆 200g（ノクターンブレンド）</option>
+                <option value="自家焙煎豆 200g（マンデリン深煎り）">自家焙煎豆 200g（マンデリン深煎り）</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-date">ご希望日 <span class="req">必須</span></label>
+              <input id="res-date" name="date" type="date" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="res-note">挽き方・ご要望など</label>
+            <textarea id="res-note" name="note" rows="3" placeholder="例：豆のまま希望。20時頃伺います。"></textarea>
+          </div>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-lg">内容を確認する</button>
+          <p class="sample-note">※本フォームはデモサイト用のため実際の注文・予約送信は行われません。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>珈琲館 ノクターン</strong>
+        <p>〒101-0051 東京都千代田区神田神保町1-19-4 B1F</p>
+      </div>
+      <p>&copy; COFFEE HOUSE NOCTURNE (Sample Demo)</p>
+    </div>
+  </footer>
+
+  <div id="confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <h3 id="modal-title">受付内容のご確認（デモ）</h3>
+      <dl id="modal-summary" class="modal-summary"></dl>
+      <p class="modal-note">デモ表示のため実店舗への送信は行われておりません。</p>
+      <button type="button" id="modal-close" class="btn btn-primary">閉じる</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
