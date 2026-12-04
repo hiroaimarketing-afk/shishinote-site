@@ -40,7 +40,7 @@ const Portfolio = () => {
             </button>
           ))}
         </div>
-        <div className="portfolio-grid">
+        <div className="portfolio-grid" data-reveal="">
           {items.map((it, i) => (
             <a key={i} className="portfolio-item" href={it.url} aria-label={`${it.name}のデモページを見る`}>
               <div className="portfolio-img"><img loading="lazy" src={it.img} alt={it.name} /></div>
@@ -68,7 +68,7 @@ const Reasons = () => (
           ["公開まで2〜3週間のスピード感", "ヒアリング後は構成と完成時の2回をご確認いただき、公開に向けて進めます。"],
           ["契約縛りなし・ドメインもサイトもお店名義", "公開後はご自身で編集できるWixサイトをお渡しします。保守は任意で、最低契約期間・解約金はありません。"],
         ].map(([title, description], index) => (
-          <li className="value-card" key={title}>
+          <li className="value-card" data-reveal="" key={title}>
             <span className="reason-number" aria-hidden="true">0{index + 1}</span>
             <h3>{title}</h3>
             <p>{description}</p>
@@ -87,7 +87,7 @@ const PricingSummary = () => (
         { title: "ライトプラン", amount: "59,800円", unit: "（税込・買い切り）", lead: "まずはお店の基本情報を1ページで", features: ["原稿作成＋スマホ写真補正5枚", "既存予約サイト／LINE連携", "公開目安 2〜3週間"] },
         { title: "集客・MEOスタンダード", amount: "98,000円", unit: "（税込・買い切り）", badge: "★ おすすめ", lead: "Googleマップ・SNSから予約を増やす", features: ["ライトの全内容＋写真補正10枚", "Googleマップ(MEO)初期整備", "SNS/LINE予約導線・計測設定"] },
       ]} />
-      <div className="summary-bar">
+      <div className="summary-bar" data-reveal="">
         <p>公開後の保守（任意・縛りなし）：シシノテ月額 <strong>0円</strong>（自社管理）／ <strong>4,980円</strong>（おまかせ）／ <strong>14,800円</strong>（集客改善）</p>
         <p>カスタム制作（複数ページ・撮影・bescode連携等）：<strong>120,000円〜</strong>（事前見積もり）</p>
       </div>
@@ -105,7 +105,7 @@ const Flow = () => (
     <Container>
       <SectionHead center eyebrow="FLOW" title="制作の流れ" />
       <p className="flow-total"><span className="price-badge">合計2〜3週間</span></p>
-      <ol className="flow-list">
+      <ol className="flow-list" data-reveal="">
         {[
           ["30分無料相談", "業種や必要なページ、素材の状況をお伺いし、進め方をお伝えします。"],
           ["構成・原稿確認", "誰に何を伝えるかを整理し、ページ構成と原稿のたたき台をご確認いただきます。"],

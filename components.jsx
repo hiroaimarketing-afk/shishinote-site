@@ -224,7 +224,7 @@ const StickyCTA = ({ pricing }) => {
   const [showPricingLink, setShowPricingLink] = React.useState(pricing);
 
   React.useEffect(() => {
-    if (pricing) return;
+    if (pricing || !("IntersectionObserver" in window)) return;
     const hero = document.getElementById("top");
     const observer = new IntersectionObserver(([entry]) => setShowPricingLink(!entry.isIntersecting));
     observer.observe(hero);
