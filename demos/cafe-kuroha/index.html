@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KUROHA ROASTERY | 黒葉焙煎所 — 清澄白河の自家焙煎珈琲</title>
+  <meta name="description" content="清澄白河駅徒歩4分。毎朝少量を丁寧に焙煎するシングルオリジン専門の珈琲焙煎所「黒葉焙煎所（KUROHA ROASTERY）」。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="fv-shell">
+    <!-- Background Photo & Atmospheric Veil -->
+    <div class="hero-bg">
+      <img src="./assets/hero.jpg" alt="黒葉焙煎所（KUROHA ROASTERY）の静謐なハンドドリップ風景">
+      <div class="hero-veil"></div>
+    </div>
+
+    <!-- Transparent Craft Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="黒葉焙煎所 KUROHA ROASTERY ホーム">
+          <span class="stamp" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect x="1" y="1" width="34" height="34" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M18 8V28M11 14H25M12 22H24" stroke="currentColor" stroke-width="1.3"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-jp">黒葉焙煎所</span>
+            <span class="brand-en">KUROHA ROASTERY</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="主要メニュー">
+          <a href="#roastery">焙煎の哲学</a>
+          <a href="#beans">本日の珈琲豆</a>
+          <a href="#space">喫茶室</a>
+          <a href="#access">アクセス</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#beans" class="btn-header">ONLINE BEANS</a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="#roastery">焙煎の哲学</a>
+        <a href="#beans">本日の珈琲豆</a>
+        <a href="#space">喫茶室お品書き</a>
+        <a href="#access">アクセス・豆のお取り置き</a>
+      </div>
+    </header>
+
+    <!-- Main Hero Typography -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">SINGLE ORIGIN ROASTERY — KIYOSUMI-SHIRAKAWA</p>
+          <h1 class="hero-title">
+            一滴に、<br>
+            焙煎の静寂を。
+          </h1>
+          <p class="hero-lead">
+            東京・清澄白河の路地に佇む、少量直火焙煎の珈琲所。<br>
+            産地の風土を映す浅煎りから深煎りまで、挽きたての余韻を静かなカウンターでお愉しみいただけます。
+          </p>
+          <div class="hero-actions">
+            <a href="#beans" class="btn btn-amber">本日の珈琲豆を見る</a>
+            <a href="#roastery" class="btn btn-ghost">喫茶室のご案内</a>
+          </div>
+        </div>
+
+        <aside class="hero-vertical" aria-label="和のコピー">
+          <p class="vertical-copy">朝八時、挽きたての香りから。</p>
+          <span class="vertical-seal" aria-hidden="true">清澄白河</span>
+        </aside>
+      </div>
+
+      <!-- Bottom Minimal Status Bar -->
+      <div class="status-bar">
+        <div class="container status-inner">
+          <div class="status-items">
+            <span><strong>OPEN</strong> 08:00 – 18:00（火曜定休）</span>
+            <span><strong>ROAST</strong> 毎朝自家焙煎・シングルオリジン7種</span>
+            <span><strong>ACCESS</strong> 清澄白河駅 A3出口 徒歩4分</span>
+          </div>
+          <a href="#roastery" class="scroll-cue">
+            <span>SCROLL</span>
+            <span class="scroll-bar" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <!-- Philosophy -->
+    <section class="section" id="roastery">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">ROASTERY PHILOSOPHY</p>
+          <h2 class="section-title">焙煎の哲学</h2>
+          <p class="section-desc">豆が本来持つ果実味や甘さを損なわず、雑味だけをそぎ落とすための3つの約束。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="craft-card">
+            <span class="craft-num">壱</span>
+            <h3>少量直火釜による毎朝の焙煎</h3>
+            <p>1釜3kgの小型直火式焙煎機を用い、その日の気温と湿度を見極めながら毎朝少量ずつ焙煎。常に焼き上がりから72時間以内の新鮮な豆を提供します。</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-num">弐</span>
+            <h3>産地とのダイレクトトレード</h3>
+            <p>エチオピア、グアテマラ、ケニアなどの小規模生産農園と直接取引。収穫年と精製方法（ウォッシュド／ナチュラル）ごとの個性を大切に引き出します。</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-num">参</span>
+            <h3>湯温と時間を計る抽出の美学</h3>
+            <p>焙煎度に応じて湯温を84℃〜92℃まで1℃単位で調整。和食器作家による有田焼・美濃焼の器で、香りから余韻まで五感でお愉しみいただけます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single Origin Beans -->
+    <section class="section section-alt" id="beans">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">TODAY'S BEANS</p>
+          <h2 class="section-title">本日の珈琲豆</h2>
+          <p class="section-desc">店頭およびオンラインでお求めいただける今週のラインナップ。豆のまま・中挽きなどお好みに合わせてご用意します。</p>
+        </div>
+
+        <div class="beans-grid">
+          <article class="bean-card">
+            <div class="bean-top">
+              <span class="bean-origin">ETHIOPIA / YIRGACHEFFE</span>
+              <span class="roast-pill">浅煎り</span>
+            </div>
+            <h3>エチオピア イルガチェフェ G1</h3>
+            <p class="bean-note">フレーバー：ジャスミン、白桃、ベルガモット</p>
+            <div class="roast-meter" aria-label="焙煎度 2/5">
+              <span>焙煎度</span>
+              <div class="meter-dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+            </div>
+            <p class="bean-desc">紅茶のように澄んだ口当たりと、冷めるほどに広がる華やかな花の余韻。朝の一杯に。</p>
+            <div class="bean-foot">
+              <span class="bean-price">100g ¥1,180 ／ 200g ¥2,240</span>
+              <a href="#reserve-beans" class="btn-mini" data-bean="エチオピア イルガチェフェ G1（200g）">お取り置き</a>
+            </div>
+          </article>
+
+          <article class="bean-card">
+            <div class="bean-top">
+              <span class="bean-origin">GUATEMALA / ANTIGUA</span>
+              <span class="roast-pill">中煎り</span>
+            </div>
+            <h3>グアテマラ アンティグア SHB</h3>
+            <p class="bean-note">フレーバー：ミルクチョコ、ローストナッツ、赤りんご</p>
+            <div class="roast-meter" aria-label="焙煎度 3/5">
+              <span>焙煎度</span>
+              <div class="meter-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            </div>
+            <p class="bean-desc">火山灰土壌が育む豊かな甘みと穏やかな酸味。和菓子やトーストとも調和する王道のバランス。</p>
+            <div class="bean-foot">
+              <span class="bean-price">100g ¥1,080 ／ 200g ¥2,050</span>
+              <a href="#reserve-beans" class="btn-mini" data-bean="グアテマラ アンティグア SHB（200g）">お取り置き</a>
+            </div>
+          </article>
+
+          <article class="bean-card">
+            <div class="bean-top">
+              <span class="bean-origin">KENYA / NYERI</span>
+              <span class="roast-pill">中浅煎り</span>
+            </div>
+            <h3>ケニア ニエリ AA</h3>
+            <p class="bean-note">フレーバー：カシス、ブラッドオレンジ、黒糖</p>
+            <div class="roast-meter" aria-label="焙煎度 2.5/5">
+              <span>焙煎度</span>
+              <div class="meter-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            </div>
+            <p class="bean-desc">ジューシーな果実の質感と黒糖のような長い甘み。アイス珈琲や急冷ドリップにも最適です。</p>
+            <div class="bean-foot">
+              <span class="bean-price">100g ¥1,240 ／ 200g ¥2,360</span>
+              <a href="#reserve-beans" class="btn-mini" data-bean="ケニア ニエリ AA（200g）">お取り置き</a>
+            </div>
+          </article>
+
+          <article class="bean-card">
+            <div class="bean-top">
+              <span class="bean-origin">KUROHA SIGNATURE BLEND</span>
+              <span class="roast-pill">深煎り</span>
+            </div>
+            <h3>特製深煎り「黒葉（くろは）」</h3>
+            <p class="bean-note">フレーバー：ビターカカオ、焦がしキャラメル、スモーキー</p>
+            <div class="roast-meter" aria-label="焙煎度 5/5">
+              <span>焙煎度</span>
+              <div class="meter-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+            </div>
+            <p class="bean-desc">インドネシア産マンデリンをベースにじっくりと深煎りに仕上げた看板ブレンド。重厚で澄んだ苦味。</p>
+            <div class="bean-foot">
+              <span class="bean-price">100g ¥1,050 ／ 200g ¥1,980</span>
+              <a href="#reserve-beans" class="btn-mini" data-bean="特製深煎り「黒葉」（200g）">お取り置き</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cafe Space Menu -->
+    <section class="section" id="space">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">TEA &amp; COFFEE ROOM</p>
+          <h2 class="section-title">喫茶室お品書き</h2>
+          <p class="section-desc">焼き杉のカウンター8席。ハンドドリップの一杯と自家製の和洋菓子をお愉しみください。</p>
+        </div>
+
+        <div class="oshinagaki-grid">
+          <div class="oshinagaki-col">
+            <h3 class="col-title">珈琲・お飲み物</h3>
+            <dl class="menu-dl">
+              <div><dt>本日のハンドドリップ（Hot / Ice）</dt><dd>¥680</dd></div>
+              <div><dt>水出しアイス珈琲（12時間抽出）</dt><dd>¥720</dd></div>
+              <div><dt>黒葉のカフェ・オ・レ（濃口）</dt><dd>¥760</dd></div>
+              <div><dt>エスプレッソ・トニック</dt><dd>¥780</dd></div>
+              <div><dt>焙煎ほうじ茶ラテ</dt><dd>¥740</dd></div>
+            </dl>
+          </div>
+
+          <div class="oshinagaki-col">
+            <h3 class="col-title">自家製甘味・軽食</h3>
+            <dl class="menu-dl">
+              <div><dt>和三盆とエスプレッソのショコラテリーヌ</dt><dd>¥680</dd></div>
+              <div><dt>自家製 黒糖珈琲羊羹（2切）</dt><dd>¥540</dd></div>
+              <div><dt>焦がしバターの厚切りトースト（8:00–11:00）</dt><dd>¥620</dd></div>
+              <div><dt>宇治抹茶のバスクチーズケーキ</dt><dd>¥720</dd></div>
+              <div><dt>珈琲と甘味のペアリングセット</dt><dd>¥1,250</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access & Beans Reserve -->
+    <section class="section section-alt" id="access">
+      <div class="container access-grid">
+        <div>
+          <p class="section-eyebrow left">ACCESS</p>
+          <h2 class="section-title left">店舗案内</h2>
+          <dl class="access-dl">
+            <div><dt>屋号</dt><dd>黒葉焙煎所（KUROHA ROASTERY）</dd></div>
+            <div><dt>所在地</dt><dd>〒135-0021 東京都江東区白河2丁目（サンプル住所）1F</dd></div>
+            <div><dt>最寄駅</dt><dd>都営大江戸線・東京メトロ半蔵門線「清澄白河駅」A3出口 徒歩4分</dd></div>
+            <div><dt>営業時間</dt><dd>08:00 – 18:00（定休日：毎週火曜日）</dd></div>
+            <div><dt>座席数</dt><dd>カウンター8席（全席禁煙・お一人様歓迎）</dd></div>
+          </dl>
+        </div>
+
+        <div class="access-map" aria-label="清澄白河駅からのアクセスマップ（イラスト）">
+          <svg viewBox="0 0 520 340" fill="none" xmlns="http://www.w3.org/2000/svg" class="map-svg">
+            <rect width="520" height="340" fill="#1B1916"/>
+            <path d="M0 115 H520" stroke="#2D2A25" stroke-width="22"/>
+            <path d="M165 0 V340" stroke="#2D2A25" stroke-width="20"/>
+            <path d="M350 115 V340" stroke="#26231F" stroke-width="12"/>
+            <path d="M165 245 H520" stroke="#26231F" stroke-width="12"/>
+            <path d="M125 115 H165 V245 H350" stroke="#C78A52" stroke-width="2.5" stroke-dasharray="5 5"/>
+            <rect x="42" y="98" width="134" height="34" fill="#141311" stroke="#E8E2D8" stroke-opacity="0.35"/>
+            <text x="109" y="119" fill="#E8E2D8" font-size="11" font-family="Shippori Mincho, serif" text-anchor="middle">清澄白河駅 A3</text>
+            <text x="420" y="119" fill="#A9A196" font-size="10.5" font-family="Noto Sans JP, sans-serif" text-anchor="middle">清洲橋通り</text>
+            <text x="148" y="205" fill="#A9A196" font-size="10" font-family="Noto Sans JP, sans-serif" text-anchor="end">三ツ目通り</text>
+            <circle cx="350" cy="245" r="22" fill="#C78A52" opacity="0.2"/>
+            <circle cx="350" cy="245" r="8" fill="#C78A52"/>
+            <rect x="278" y="190" width="144" height="36" fill="#C78A52"/>
+            <text x="350" y="212" fill="#141311" font-size="12" font-weight="600" font-family="Shippori Mincho, serif" text-anchor="middle">黒葉焙煎所</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Beans Reserve Form -->
+      <div class="container form-wrap" id="reserve-beans">
+        <div class="form-head">
+          <p class="section-eyebrow">BEANS RESERVE</p>
+          <h3>珈琲豆のお取り置き・ギフト予約</h3>
+          <p>店頭受け取りの事前お取り置きを承ります。お好みの挽き方もお選びいただけます。</p>
+        </div>
+
+        <form class="kuroha-form" id="reserveForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">お名前 <span class="req">必須</span></label>
+              <input type="text" id="name" name="name" placeholder="例：高橋 誠" required>
+            </div>
+            <div class="form-group">
+              <label for="email">メールアドレス <span class="req">必須</span></label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="beanSelect">ご希望の珈琲豆</label>
+              <select id="beanSelect" name="beanSelect">
+                <option value="エチオピア イルガチェフェ G1（200g）">エチオピア イルガチェフェ G1（200g）</option>
+                <option value="グアテマラ アンティグア SHB（200g）">グアテマラ アンティグア SHB（200g）</option>
+                <option value="ケニア ニエリ AA（200g）">ケニア ニエリ AA（200g）</option>
+                <option value="特製深煎り「黒葉」（200g）">特製深煎り「黒葉」（200g）</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="grind">挽き方</label>
+              <select id="grind" name="grind">
+                <option value="豆のまま（ホールビーン）">豆のまま（ホールビーン）</option>
+                <option value="中挽き（ペーパードリップ用）">中挽き（ペーパードリップ用）</option>
+                <option value="粗挽き（フレンチプレス用）">粗挽き（フレンチプレス用）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pickupDate">お受け取り日 <span class="req">必須</span></label>
+              <input type="date" id="pickupDate" name="pickupDate" required>
+            </div>
+            <div class="form-group">
+              <label for="pickupTime">ご希望時間帯 <span class="req">必須</span></label>
+              <select id="pickupTime" name="pickupTime" required>
+                <option value="">選択してください</option>
+                <option value="08:00 – 11:00">08:00 – 11:00</option>
+                <option value="11:00 – 15:00">11:00 – 15:00</option>
+                <option value="15:00 – 18:00">15:00 – 18:00</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+          <button type="submit" class="btn btn-amber btn-block">豆のお取り置きを申し込む</button>
+          <p class="form-disclaimer">※こちらはサンプルサイトのため、実際の予約・送信処理は行われません。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">黒葉焙煎所 — KUROHA ROASTERY</p>
+        <p class="footer-sub">清澄白河 ／ 08:00 – 18:00（火曜定休）</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="#roastery">焙煎の哲学</a>
+        <a href="#beans">本日の珈琲豆</a>
+        <a href="#space">喫茶室</a>
+        <a href="#access">アクセス</a>
+        <a href="#reserve-beans">豆のお取り置き</a>
+      </nav>
+    </div>
+    <p class="footer-copy">&copy; 2026 KUROHA ROASTERY. Sample Website.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="confirmModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <p class="section-eyebrow">RESERVED</p>
+      <h3 id="modalTitle">お取り置きを受け付けました</h3>
+      <p class="modal-body" id="modalSummary"></p>
+      <p class="modal-note">※こちらはサンプルサイトのため、実際の予約・送信処理は行われません。</p>
+      <button type="button" class="btn btn-amber" id="modalClose">閉じる</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

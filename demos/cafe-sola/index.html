@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLA BAKE &amp; TABLE | 中目黒の焼きたてベーカリー＆オールデイカフェ</title>
+  <meta name="description" content="中目黒駅徒歩3分。毎朝焼き上げるサクサクのクロワッサンと季節のタルト、スペシャルティラテが楽しめる明るいカフェ「SOLA BAKE & TABLE」。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="fv-shell">
+    <!-- Top Ribbon -->
+    <div class="ribbon">
+      <div class="container ribbon-inner">
+        <span>FRESHLY BAKED EVERY MORNING — NAKAMEGURO, TOKYO</span>
+        <span class="ribbon-dot" aria-hidden="true">☀</span>
+        <span>中目黒駅 南改札 徒歩3分 / テイクアウト＆ペット同伴テラスOK</span>
+      </div>
+    </div>
+
+    <!-- Bright Casual Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="SOLA BAKE & TABLE ホーム">
+          <span class="brand-badge" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <circle cx="18" cy="18" r="17" fill="#E86F3A"/>
+              <circle cx="18" cy="18" r="7" fill="#FFFDF7"/>
+              <path d="M18 4V8M18 28V32M4 18H8M28 18H32M8.1 8.1L10.9 10.9M25.1 25.1L27.9 27.9M27.9 8.1L25.1 10.9M10.9 25.1L8.1 27.9" stroke="#FFFDF7" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">SOLA</span>
+            <span class="brand-sub">BAKE &amp; TABLE</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="主要メニュー">
+          <a href="#menu">MENU</a>
+          <a href="#bake">BAKERY</a>
+          <a href="#morning">MORNING</a>
+          <a href="#news">NEWS</a>
+          <a href="#access">ACCESS</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#takeout" class="btn btn-terracotta btn-sm">TAKE OUT 予約</a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="#bake">BAKERY</a>
+        <a href="#menu">MENU</a>
+        <a href="#morning">MORNING</a>
+        <a href="#news">NEWS</a>
+        <a href="#access">ACCESS</a>
+        <a href="#takeout" class="btn btn-terracotta">TAKE OUT 予約</a>
+      </div>
+    </header>
+
+    <!-- Main Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="tag-pill">
+            <span class="tag-highlight">TODAY'S BAKE</span>
+            <span>発酵バタークロワッサン焼き上がりました</span>
+          </div>
+
+          <h1 class="hero-title">
+            朝の焼きたて、<br>
+            <span class="accent-underline">ひとくちの太陽。</span>
+          </h1>
+
+          <p class="hero-lead">
+            北海道産小麦と発酵バターの香りに包まれる、中目黒のオールデイカフェ。淹れたてのカフェラテと焼きたてペイストリーで、心地よい一日のスタートを。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-terracotta btn-lg">
+              <span>シーズナルメニューを見る</span>
+              <svg viewBox="0 0 20 20" fill="none" width="18" height="18" aria-hidden="true">
+                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#takeout" class="btn btn-butter btn-lg">テイクアウト事前注文</a>
+          </div>
+
+          <div class="bake-schedule" aria-label="本日の焼き上がり時間">
+            <p class="bake-label">BAKERY TIME TABLE</p>
+            <div class="bake-chips">
+              <div class="bake-chip">
+                <span class="chip-time">08:00</span>
+                <span class="chip-item">発酵クロワッサン</span>
+              </div>
+              <div class="bake-chip">
+                <span class="chip-time">11:00</span>
+                <span class="chip-item">季節の苺タルト</span>
+              </div>
+              <div class="bake-chip">
+                <span class="chip-time">14:00</span>
+                <span class="chip-item">焦がしカヌレ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="butter-backdrop" aria-hidden="true"></div>
+          <div class="arch-frame">
+            <img src="./assets/hero.jpg" alt="SOLA BAKE & TABLE のラテアートとグリーンに囲まれた明るいカフェテーブル">
+          </div>
+
+          <div class="stamp-badge" aria-label="毎日営業 8:00〜19:00">
+            <span class="stamp-top">OPEN DAILY</span>
+            <strong class="stamp-hours">8:00–19:00</strong>
+            <span class="stamp-loc">NAKAMEGURO</span>
+          </div>
+
+          <div class="bottom-card">
+            <span class="card-emoji" aria-hidden="true">☕</span>
+            <div>
+              <strong>Morning Set ¥980</strong>
+              <p>8:00–11:00 限定 / ラテ＋クロワッサン</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <!-- Bakery Highlights -->
+    <section class="section" id="bake">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">OUR BAKERY</p>
+          <h2 class="section-title">毎朝店内のオーブンから</h2>
+          <p class="section-desc">国産小麦・発酵バター・きび砂糖を使い、保存料を使わずに焼き上げる人気ラインナップです。</p>
+        </div>
+
+        <div class="bake-grid">
+          <article class="bake-card">
+            <span class="bake-time">8:00 BAKED</span>
+            <h3>発酵バタークロワッサン</h3>
+            <p>18層の折り込みが生む軽やかなパリパリ食感と、噛むほどに広がる濃厚な発酵バターの香り。</p>
+            <strong>¥420</strong>
+          </article>
+          <article class="bake-card">
+            <span class="bake-time">11:00 BAKED</span>
+            <h3>苺とピスタチオのタルト</h3>
+            <p>香ばしいアーモンドタルト台にピスタチオカスタードと旬の国産いちごをたっぷり乗せました。</p>
+            <strong>¥680</strong>
+          </article>
+          <article class="bake-card">
+            <span class="bake-time">14:00 BAKED</span>
+            <h3>焦がしバニラカヌレ</h3>
+            <p>外側はカリッと香ばしく、中はマダガスカル産バニラビーンズが香るもっちり食感の定番焼菓子。</p>
+            <strong>¥380</strong>
+          </article>
+          <article class="bake-card">
+            <span class="bake-time">8:00 BAKED</span>
+            <h3>ゲランド塩のブリオッシュ</h3>
+            <p>卵とバターを贅沢に使ったふんわり生地に、フランス産天日塩が甘みを引き立てる朝の定番。</p>
+            <strong>¥390</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabbed Menu -->
+    <section class="section section-white" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">ALL-DAY MENU</p>
+          <h2 class="section-title">メニュー</h2>
+          <p class="section-desc">店内イートイン・テイクアウトどちらも同一ラインナップでご用意しています（税込）。</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="メニューカテゴリー">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="bakery">BAKERY &amp; SWEETS</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="coffee">COFFEE &amp; LATTE</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="plate">MORNING &amp; PLATE</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-bakery" role="tabpanel">
+          <div class="menu-list">
+            <div class="menu-row"><div><strong>発酵バタークロワッサン</strong><p>北海道産小麦「春よ恋」使用</p></div><span>¥420</span></div>
+            <div class="menu-row"><div><strong>パン・オ・ショコラ</strong><p>フランス産クーベルチュール2本包み</p></div><span>¥480</span></div>
+            <div class="menu-row"><div><strong>苺とピスタチオのタルト</strong><p>11:00からの数量限定</p></div><span>¥680</span></div>
+            <div class="menu-row"><div><strong>焦がしバニラカヌレ</strong><p>手土産用の4個入りBOXあり</p></div><span>¥380</span></div>
+            <div class="menu-row"><div><strong>アールグレイのキャロットケーキ</strong><p>クリームチーズフロスティング添え</p></div><span>¥620</span></div>
+            <div class="menu-row"><div><strong>カルダモンロール</strong><p>北欧スタイルの香り高いシナモン＆カルダモン</p></div><span>¥440</span></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-coffee" role="tabpanel">
+          <div class="menu-list">
+            <div class="menu-row"><div><strong>SOLA ハウスラテ（Hot / Iced）</strong><p>中深煎りエスプレッソ＋低温殺菌ミルク</p></div><span>¥620</span></div>
+            <div class="menu-row"><div><strong>オーツミルクラテ</strong><p>動物性不使用・ほんのり香ばしい後味</p></div><span>¥680</span></div>
+            <div class="menu-row"><div><strong>ハニーソルティラテ</strong><p>国産百花蜂蜜と岩塩のまろやかラテ</p></div><span>¥690</span></div>
+            <div class="menu-row"><div><strong>ハンドドリップ（シングルオリジン）</strong><p>エチオピア / コロンビアから選択</p></div><span>¥600</span></div>
+            <div class="menu-row"><div><strong>自家製瀬戸内レモンスカッシュ</strong><p>皮ごと漬け込んだ爽やかな炭酸ドリンク</p></div><span>¥640</span></div>
+            <div class="menu-row"><div><strong>宇治抹茶ラテ</strong><p>茶筅で点てた濃厚抹茶を使用</p></div><span>¥680</span></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-plate" role="tabpanel">
+          <div class="menu-list">
+            <div class="menu-row"><div><strong>SOLA モーニングセット（8:00–11:00）</strong><p>焼きたてクロワッサン＋お好きなラテ</p></div><span>¥980</span></div>
+            <div class="menu-row"><div><strong>アボカド＆ポーチドエッグのサワードゥ</strong><p>ハーブオイルとデュカスパイス仕上げ</p></div><span>¥1,280</span></div>
+            <div class="menu-row"><div><strong>生ハムとルッコラのクロワッサンサンド</strong><p>ランチタイムに人気のボリュームサンド</p></div><span>¥1,180</span></div>
+            <div class="menu-row"><div><strong>季節野菜とひよこ豆のポタージュ</strong><p>ミニカンパーニュ2枚付き</p></div><span>¥920</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Morning & Terrace -->
+    <section class="section" id="morning">
+      <div class="container morning-box">
+        <div class="morning-copy">
+          <p class="section-eyebrow left">MORNING &amp; TERRACE</p>
+          <h2 class="section-title left">目黒川沿いの陽光と、<br>ペット同伴できるテラス席。</h2>
+          <p>朝8:00から11:00までのモーニングタイムは、お散歩の途中や出勤前にも立ち寄りやすい特別セットをご用意。ウッドテラス席（8席）はワンちゃん連れも大歓迎で、リードフックとワンちゃん用のお水も備えています。</p>
+          <div class="morning-pills">
+            <span>Free Wi-Fi / 電源席あり</span>
+            <span>テラス席 ペット同伴OK</span>
+            <span>ベビーカー入店OK</span>
+          </div>
+        </div>
+        <div class="morning-card">
+          <p class="card-tag">MORNING SPECIAL</p>
+          <h3>08:00 – 11:00</h3>
+          <p class="morning-price">¥980 <span>（税込）</span></p>
+          <ul>
+            <li>お好きな焼きたてペイストリー 1点</li>
+            <li>カフェラテ または ハンドドリップコーヒー</li>
+            <li>＋¥220 でゆで卵＆ミニサラダ追加可</li>
+          </ul>
+          <a href="#takeout" class="btn btn-terracotta btn-block" data-pack="Morning Set（ラテ＋クロワッサン ¥980）">テイクアウトで予約する</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section section-white" id="news">
+      <div class="container news-wrap">
+        <div class="section-head">
+          <p class="section-eyebrow">NEWS</p>
+          <h2 class="section-title">お知らせ</h2>
+        </div>
+
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-12-01">2026.12.01</time>
+            <span class="news-cat">SEASONAL</span>
+            <p>冬限定「焦がしキャラメルと林檎のデニッシュ」の販売がスタートしました。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-18">2026.11.18</time>
+            <span class="news-cat">BAKERY</span>
+            <p>クリスマスギフト用・焼菓子6種アソートBOXの事前予約を受け付け中です。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-03">2026.11.03</time>
+            <span class="news-cat">INFO</span>
+            <p>年末年始（12/31–1/2）の営業時間についてのご案内。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section class="section" id="access">
+      <div class="container access-grid">
+        <div>
+          <p class="section-eyebrow left">ACCESS</p>
+          <h2 class="section-title left">店舗アクセス</h2>
+          <dl class="access-dl">
+            <div><dt>店名</dt><dd>SOLA BAKE &amp; TABLE（ソラ ベイク＆テーブル）</dd></div>
+            <div><dt>住所</dt><dd>〒153-0051 東京都目黒区上目黒1丁目（サンプル住所）1F</dd></div>
+            <div><dt>アクセス</dt><dd>東急東横線・東京メトロ日比谷線「中目黒駅」南改札 徒歩3分</dd></div>
+            <div><dt>営業時間</dt><dd>08:00 – 19:00（L.O. 18:30 / 定休日なし）</dd></div>
+            <div><dt>席数</dt><dd>店内22席 ＋ テラス8席（ペット同伴可）</dd></div>
+          </dl>
+        </div>
+
+        <div class="access-map" aria-label="中目黒駅からのアクセスマップ（イラスト）">
+          <svg viewBox="0 0 520 340" fill="none" xmlns="http://www.w3.org/2000/svg" class="map-svg">
+            <rect width="520" height="340" fill="#FDF5DF"/>
+            <path d="M0 190 Q180 140 520 120" stroke="#CFE3EA" stroke-width="24"/>
+            <text x="415" y="130" fill="#6D94A1" font-size="11" font-family="Noto Sans JP, sans-serif">目黒川</text>
+            <path d="M130 0 V340" stroke="#FFFFFF" stroke-width="22"/>
+            <path d="M0 250 H520" stroke="#FFFFFF" stroke-width="18"/>
+            <path d="M330 120 V340" stroke="#FFFFFF" stroke-width="14"/>
+            <path d="M130 250 H330 V175" stroke="#E86F3A" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+            <rect x="64" y="232" width="128" height="34" rx="17" fill="#24211E"/>
+            <text x="128" y="253" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Noto Sans JP, sans-serif" text-anchor="middle">中目黒駅 南改札</text>
+            <circle cx="330" cy="175" r="22" fill="#E86F3A" opacity="0.22"/>
+            <circle cx="330" cy="175" r="10" fill="#E86F3A"/>
+            <rect x="258" y="122" width="144" height="34" rx="17" fill="#E86F3A"/>
+            <text x="330" y="143" fill="#FFFFFF" font-size="11.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle">SOLA BAKE &amp; TABLE</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Takeout Pre-Order Form -->
+    <section class="section section-white" id="takeout">
+      <div class="container form-wrap">
+        <div class="section-head">
+          <p class="section-eyebrow">TAKE OUT ORDER</p>
+          <h2 class="section-title">テイクアウト事前注文</h2>
+          <p class="section-desc">お受け取り時間に合わせて焼きたてをご用意いたします。</p>
+        </div>
+
+        <form class="sola-form" id="takeoutForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">お名前 <span class="req">必須</span></label>
+              <input type="text" id="name" name="name" placeholder="例：小林 ゆり" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">電話番号 <span class="req">必須</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="090-1234-5678" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pack">ご希望の商品・セット</label>
+              <select id="pack" name="pack">
+                <option value="Morning Set（ラテ＋クロワッサン ¥980）">Morning Set（ラテ＋クロワッサン ¥980）</option>
+                <option value="クロワッサン 4個BOX（¥1,600）">クロワッサン 4個BOX（¥1,600）</option>
+                <option value="季節のタルト＆カヌレセット（¥1,980）">季節のタルト＆カヌレセット（¥1,980）</option>
+                <option value="ラテ＋焼菓子ペアセット（¥1,020）">ラテ＋焼菓子ペアセット（¥1,020）</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pickupDate">お受け取り日 <span class="req">必須</span></label>
+              <input type="date" id="pickupDate" name="pickupDate" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="pickupTime">ご希望受取時間 <span class="req">必須</span></label>
+            <select id="pickupTime" name="pickupTime" required>
+              <option value="">選択してください</option>
+              <option value="08:30 – 10:00">08:30 – 10:00</option>
+              <option value="10:00 – 12:00">10:00 – 12:00</option>
+              <option value="12:00 – 15:00">12:00 – 15:00</option>
+              <option value="15:00 – 18:00">15:00 – 18:00</option>
+            </select>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+          <button type="submit" class="btn btn-terracotta btn-lg btn-block">テイクアウトを事前予約する</button>
+          <p class="form-disclaimer">※こちらはサンプルサイトのため、実際の予約・送信処理は行われません。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">SOLA BAKE &amp; TABLE</p>
+        <p class="footer-sub">中目黒駅南改札 徒歩3分 ／ OPEN 8:00–19:00</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="#bake">BAKERY</a>
+        <a href="#menu">MENU</a>
+        <a href="#morning">MORNING</a>
+        <a href="#news">NEWS</a>
+        <a href="#access">ACCESS</a>
+        <a href="#takeout">TAKE OUT</a>
+      </nav>
+    </div>
+    <p class="footer-copy">&copy; 2026 SOLA BAKE &amp; TABLE. Sample Website.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="confirmModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <p class="section-eyebrow">ORDER RECEIVED</p>
+      <h3 id="modalTitle">事前注文を受け付けました</h3>
+      <p class="modal-body" id="modalSummary"></p>
+      <p class="modal-note">※こちらはサンプルサイトのため、実際の予約・送信処理は行われません。</p>
+      <button type="button" class="btn btn-terracotta" id="modalClose">閉じる</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

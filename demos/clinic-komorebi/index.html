@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>こもれびファミリークリニック | 二子玉川の内科・小児科・アレルギー科</title>
+  <meta name="description" content="世田谷区・二子玉川駅徒歩5分の「こもれびファミリークリニック」。お子様からご高齢の方まで、家族みんなが安心して通える地域のかかりつけ医です。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Quicksand:wght@500;600;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="fv-shell">
+    <!-- Top Info Bar -->
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>本日診療中：9:00–12:30 / 14:30–18:30（水曜・日祝休診）</span>
+        </div>
+        <div class="topbar-meta">
+          <span>東急田園都市線・大井町線「二子玉川駅」徒歩5分</span>
+          <a href="tel:03-0000-0123" class="topbar-tel">TEL 03-0000-0123</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="こもれびファミリークリニック ホーム">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="19" fill="#EBF2EE" stroke="#5B7E6A" stroke-width="1.5"/>
+              <path d="M20 10C15.5 14 14 18.5 14 22C14 25.3 16.7 28 20 28C23.3 28 26 25.3 26 22C26 18.5 24.5 14 20 10Z" fill="#5B7E6A" opacity="0.22"/>
+              <path d="M20 11V28M20 19L24.5 15.5M20 22.5L15.5 19" stroke="#5B7E6A" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">こもれびファミリークリニック</span>
+            <span class="brand-en">KOMOREBI FAMILY CLINIC</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="主要メニュー">
+          <a href="#first">初めての方へ</a>
+          <a href="#departments">診療案内</a>
+          <a href="#doctors">医師紹介</a>
+          <a href="#hours">診療時間</a>
+          <a href="#access">アクセス</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#reserve" class="btn btn-primary btn-header">
+            <svg viewBox="0 0 20 20" fill="none" width="16" height="16" aria-hidden="true">
+              <rect x="3" y="4" width="14" height="13" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M7 2.5V5.5M13 2.5V5.5M3 8.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span>WEB診療予約</span>
+          </a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="#first">初めての方へ</a>
+        <a href="#departments">診療案内</a>
+        <a href="#doctors">医師紹介</a>
+        <a href="#hours">診療時間・FAQ</a>
+        <a href="#access">アクセス</a>
+        <a href="#reserve" class="btn btn-primary">WEB診療予約へ</a>
+      </div>
+    </header>
+
+    <!-- First View Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-pill">
+            <span class="pill-tag">世田谷・二子玉川</span>
+            <span>内科 ／ 小児科 ／ アレルギー科</span>
+          </div>
+
+          <h1 class="hero-title">
+            家族の「ちょっと心配」に、<br>
+            いちばん近くで寄り添う。
+          </h1>
+
+          <p class="hero-lead">
+            お子様の急な発熱から、大人の方の生活習慣病・花粉症・予防接種まで。専門医によるわかりやすい説明と木漏れ日のような温かい空間で、ご家族の毎日を支えます。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#reserve" class="btn btn-primary btn-lg">
+              <span>24時間 WEB診療予約</span>
+              <svg viewBox="0 0 20 20" fill="none" width="17" height="17" aria-hidden="true">
+                <path d="M5 10H15M15 10L11 6M15 10L11 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#first" class="btn btn-soft btn-lg">初めて受診される方へ</a>
+          </div>
+
+          <div class="hours-mini-card" aria-label="診療時間早見表">
+            <div class="hours-head">
+              <strong>診療時間のご案内</strong>
+              <span>当日順番待ちWEB受付対応</span>
+            </div>
+            <table class="hours-table">
+              <thead>
+                <tr>
+                  <th>診療時間</th>
+                  <th>月</th>
+                  <th>火</th>
+                  <th>水</th>
+                  <th>木</th>
+                  <th>金</th>
+                  <th>土</th>
+                  <th>日祝</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>9:00 – 12:30</th>
+                  <td>●</td><td>●</td><td>／</td><td>●</td><td>●</td><td>●</td><td>／</td>
+                </tr>
+                <tr>
+                  <th>14:30 – 18:30</th>
+                  <td>●</td><td>●</td><td>／</td><td>●</td><td>●</td><td class="sat">▲</td><td>／</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="hours-note">▲ 土曜午後は 14:00–16:30（予防接種・健診優先枠あり）</p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="./assets/hero.jpg" alt="木の温もりと柔らかな光が差し込むこもれびファミリークリニックの待合室">
+          </div>
+
+          <div class="floating-badge">
+            <div class="floating-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+                <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M12 7.5V12L15 13.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <p class="floating-eyebrow">TODAY'S RECEPTION</p>
+              <p class="floating-title">本日 午前・午後とも受付中</p>
+              <p class="floating-sub">ベビーカーのまま入室可・キッズスペース完備</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <!-- First Visit -->
+    <section class="section" id="first">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">FOR FIRST-TIME VISITORS</p>
+          <h2 class="section-title">初めて受診される方へ</h2>
+          <p class="section-desc">院内での待ち時間をできる限り減らし、安心して診察を受けていただけるよう事前WEB予約・問診をおすすめしています。</p>
+        </div>
+
+        <div class="card-grid cols-3">
+          <article class="info-card">
+            <span class="card-num">01</span>
+            <h3>お持ちいただくもの</h3>
+            <p>マイナンバーカード（または健康保険証）、各種医療証（乳幼児・子ども医療費受給者証）、お薬手帳、他院からの紹介状（お持ちの場合）をご持参ください。</p>
+          </article>
+          <article class="info-card">
+            <span class="card-num">02</span>
+            <h3>WEB問診で待ち時間短縮</h3>
+            <p>ご予約完了後に表示される事前WEB問診をご入力いただくと、来院後すぐにお呼び出ししやすくなります。お子様の症状経過のメモとしても活用できます。</p>
+          </article>
+          <article class="info-card">
+            <span class="card-num">03</span>
+            <h3>発熱・感染症の分離導線</h3>
+            <p>高熱や咳などの感染症が疑われる患者様には、一般待合室とは別入口の専用隔離スペースをご用意。免疫の弱い乳幼児やご高齢の方も安心して受診できます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Departments -->
+    <section class="section section-white" id="departments">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">DEPARTMENTS</p>
+          <h2 class="section-title">診療案内</h2>
+          <p class="section-desc">お子様から大人の方まで、症状に応じて内科・小児科・アレルギー科が連携して診療いたします。</p>
+        </div>
+
+        <div class="card-grid cols-2">
+          <article class="dept-card">
+            <div class="dept-badge">一般内科</div>
+            <h3>風邪・胃腸炎から生活習慣病まで</h3>
+            <p>発熱・喉の痛み・咳・腹痛などの急性症状をはじめ、高血圧・糖尿病・脂質異常症・睡眠時無呼吸症候群などの慢性疾患まで幅広く診療します。</p>
+            <ul>
+              <li>当日結果が出る迅速血液検査・CRP測定</li>
+              <li>世田谷区特定健診・企業健康診断対応</li>
+            </ul>
+          </article>
+
+          <article class="dept-card">
+            <div class="dept-badge">小児科</div>
+            <h3>お子様の急な体調変化に寄り添う</h3>
+            <p>発熱・鼻水・発疹・嘔吐下痢などの診療に加え、成長発達のご相談や夜尿症・スキンケア指導まで、小児科専門医が優しく丁寧に診察します。</p>
+            <ul>
+              <li>おむつ替え台・授乳室・キッズスペース完備</li>
+              <li>きょうだい同時受診・保護者との同席診察OK</li>
+            </ul>
+          </article>
+
+          <article class="dept-card">
+            <div class="dept-badge">アレルギー科</div>
+            <h3>花粉症・喘息・食物アレルギー</h3>
+            <p>スギ・ダニの舌下免疫療法、気管支喘息の長期管理、小児のアトピー性皮膚炎・食物アレルギーまで、生活環境を踏まえた継続治療を行います。</p>
+            <ul>
+              <li>指先からの少量採血（ドロップスクリーン）導入</li>
+              <li>エピペン処方・園や学校向け管理指導表作成</li>
+            </ul>
+          </article>
+
+          <article class="dept-card">
+            <div class="dept-badge">予防接種・乳幼児健診</div>
+            <h3>クリーンタイムで安心の接種</h3>
+            <p>一般診療と時間帯を分けた「クリーンタイム（平日14:00–14:30 / 土曜午後）」を設け、感染症リスクを抑えて安全に接種・健診を受けられます。</p>
+            <ul>
+              <li>定期接種・任意接種・インフルエンザ対応</li>
+              <li>母子手帳をお持ちのうえWEBよりご予約ください</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="section" id="doctors">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">DOCTORS</p>
+          <h2 class="section-title">医師紹介</h2>
+          <p class="section-desc">「なんでも気兼ねなく相談できる街のお医者さん」を目指し、丁寧な対話を大切にしています。</p>
+        </div>
+
+        <div class="card-grid cols-2">
+          <article class="doctor-card">
+            <div class="doctor-header">
+              <div class="doctor-avatar" aria-hidden="true">林</div>
+              <div>
+                <p class="doctor-role">院長 ／ 内科・アレルギー科担当</p>
+                <h3>林 誠一 <small>Seiichi Hayashi</small></h3>
+              </div>
+            </div>
+            <p class="doctor-creds">日本内科学会 総合内科専門医 ／ 日本アレルギー学会 専門医</p>
+            <p class="doctor-bio">大学病院および地域中核病院の内科・アレルギー科で15年間勤務後、二子玉川にて開院。「専門用語を使わず、ご家族が納得できるまでわかりやすく説明すること」を診療の軸としています。</p>
+          </article>
+
+          <article class="doctor-card">
+            <div class="doctor-header">
+              <div class="doctor-avatar warm" aria-hidden="true">森</div>
+              <div>
+                <p class="doctor-role">副院長 ／ 小児科担当</p>
+                <h3>森田 陽子 <small>Yoko Morita</small></h3>
+              </div>
+            </div>
+            <p class="doctor-creds">日本小児科学会 小児科専門医 ／ 2児の母</p>
+            <p class="doctor-bio">都内小児医療センターにて新生児・小児救急を経験。自身の子育て経験も活かし、病気の診察だけでなく「こんなことで受診していいのかな？」という親御さんの不安にも寄り添います。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & FAQ -->
+    <section class="section section-white" id="hours">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-title">よくあるご質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>予約なしでも受診できますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>はい、直接のご来院でも受診いただけます。ただしWEB予約・当日順番受付をされた方を優先してご案内しておりますので、待ち時間短縮のため事前のWEB予約をおすすめしております。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>子どもと親が同時に診察を受けることはできますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>もちろんです。ご家族で同じ症状が出ている場合など、内科・小児科をまたいで一緒に診察いたします。ご予約時に人数分のお名前をご入力ください。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>ベビーカーや車椅子で院内に入れますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>院内は入口から診察室・お手洗いまで段差のないフルバリアフリー設計です。ベビーカーのまま診察室までお入りいただけます。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>キャッシュレス決済には対応していますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <p>現金のほか、各種クレジットカード、交通系ICカード、PayPayなどのQRコード決済に対応しております。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section class="section" id="access">
+      <div class="container access-grid">
+        <div class="access-info">
+          <p class="section-eyebrow">ACCESS</p>
+          <h2 class="section-title left">アクセス・医院情報</h2>
+          <dl class="access-dl">
+            <div><dt>医院名</dt><dd>こもれびファミリークリニック</dd></div>
+            <div><dt>住所</dt><dd>〒158-0094 東京都世田谷区玉川2丁目（サンプル住所）</dd></div>
+            <div><dt>最寄駅</dt><dd>東急田園都市線・大井町線「二子玉川駅」東口より徒歩5分</dd></div>
+            <div><dt>駐車場</dt><dd>クリニック専用駐車場 6台完備 ／ 駐輪場あり</dd></div>
+            <div><dt>電話番号</dt><dd>03-0000-0123（診療時間内受付）</dd></div>
+          </dl>
+        </div>
+
+        <div class="access-map" aria-label="二子玉川駅からのアクセスマップ（イラスト）">
+          <svg viewBox="0 0 520 340" fill="none" xmlns="http://www.w3.org/2000/svg" class="map-svg">
+            <rect width="520" height="340" fill="#F2EDE4"/>
+            <path d="M0 230 H520" stroke="#FFFFFF" stroke-width="22"/>
+            <path d="M135 0 V340" stroke="#FFFFFF" stroke-width="20"/>
+            <path d="M350 0 V230" stroke="#FFFFFF" stroke-width="14"/>
+            <path d="M135 110 H520" stroke="#FFFFFF" stroke-width="14"/>
+            <rect x="20" y="255" width="96" height="58" rx="10" fill="#DCE8DF"/>
+            <text x="68" y="288" fill="#476654" font-size="11" font-family="Noto Sans JP, sans-serif" text-anchor="middle">多摩川緑地</text>
+            <path d="M135 230 H350 V110 H390" stroke="#5B7E6A" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+            <rect x="76" y="212" width="118" height="34" rx="17" fill="#2F3632"/>
+            <text x="135" y="233" fill="#FFFFFF" font-size="11.5" font-weight="700" font-family="Noto Sans JP, sans-serif" text-anchor="middle">二子玉川駅 東口</text>
+            <circle cx="395" cy="110" r="24" fill="#5B7E6A" opacity="0.18"/>
+            <circle cx="395" cy="110" r="10" fill="#5B7E6A"/>
+            <rect x="292" y="54" width="206" height="36" rx="18" fill="#5B7E6A"/>
+            <text x="395" y="76" fill="#FFFFFF" font-size="11.5" font-weight="700" font-family="Noto Sans JP, sans-serif" text-anchor="middle">こもれびファミリークリニック</text>
+            <rect x="358" y="282" width="138" height="34" rx="17" fill="#FFFFFF" stroke="#E5E0D6"/>
+            <text x="427" y="303" fill="#476654" font-size="11" font-weight="700" font-family="Noto Sans JP, sans-serif" text-anchor="middle">駅から徒歩5分・P6台</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="section section-white" id="reserve">
+      <div class="container form-wrap">
+        <div class="section-head">
+          <p class="section-eyebrow">WEB RESERVATION</p>
+          <h2 class="section-title">WEB診療予約</h2>
+          <p class="section-desc">初診・再診・予防接種のご予約を24時間受け付けております。</p>
+        </div>
+
+        <form class="clinic-form" id="reserveForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="patientName">患者様のお名前 <span class="req">必須</span></label>
+              <input type="text" id="patientName" name="patientName" placeholder="例：田中 花子" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">ご連絡先電話番号 <span class="req">必須</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="090-1234-5678" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="department">ご希望の診療科 <span class="req">必須</span></label>
+              <select id="department" name="department" required>
+                <option value="内科">内科</option>
+                <option value="小児科">小児科</option>
+                <option value="アレルギー科">アレルギー科</option>
+                <option value="予防接種・乳幼児健診">予防接種・乳幼児健診</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="visitType">受診区分</label>
+              <select id="visitType" name="visitType">
+                <option value="初診（初めての方）">初診（初めての方）</option>
+                <option value="再診（診察券をお持ちの方）">再診（診察券をお持ちの方）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">ご希望日 <span class="req">必須</span></label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="timeSlot">ご希望時間帯 <span class="req">必須</span></label>
+              <select id="timeSlot" name="timeSlot" required>
+                <option value="">選択してください</option>
+                <option value="午前 9:00 – 10:30">午前 9:00 – 10:30</option>
+                <option value="午前 10:30 – 12:30">午前 10:30 – 12:30</option>
+                <option value="午後 14:30 – 16:30">午後 14:30 – 16:30</option>
+                <option value="夕方 16:30 – 18:30">夕方 16:30 – 18:30</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="symptoms">症状・ご相談内容（任意）</label>
+            <textarea id="symptoms" name="symptoms" rows="3" placeholder="例：昨日の夕方から38度の発熱がある、花粉症の相談がしたい 等"></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">この内容で診療を予約する</button>
+          <p class="form-disclaimer">※こちらはサンプルサイトのため、実際の予約・送信処理は行われません。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">こもれびファミリークリニック</p>
+        <p class="footer-sub">〒158-0094 東京都世田谷区玉川2丁目 ／ 二子玉川駅徒歩5分</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <a href="#first">初めての方へ</a>
+        <a href="#departments">診療案内</a>
+        <a href="#doctors">医師紹介</a>
+        <a href="#hours">よくあるご質問</a>
+        <a href="#access">アクセス</a>
+        <a href="#reserve">WEB診療予約</a>
+      </nav>
+    </div>
+    <p class="footer-copy">&copy; 2026 KOMOREBI FAMILY CLINIC. Sample Website.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="confirmModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <p class="section-eyebrow">RESERVATION RECEIVED</p>
+      <h3 id="modalTitle">診療予約を受け付けました</h3>
+      <p class="modal-body" id="modalSummary"></p>
+      <p class="modal-note">※こちらはサンプルサイトのため、実際の予約・送信処理は行われません。</p>
+      <button type="button" class="btn btn-primary" id="modalClose">閉じる</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
