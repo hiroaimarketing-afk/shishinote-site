@@ -816,25 +816,72 @@ a {
 }
 
 @media (max-width: 1024px) {
+  html, body {
+    overflow-x: clip;
+  }
+  .container {
+    padding: 0 20px;
+  }
+  .header-inner {
+    height: 62px;
+  }
   .site-nav,
   .hero-vertical,
-  .btn-header {
+  .btn-header,
+  .scroll-cue {
     display: none;
   }
   .menu-toggle {
     display: flex;
+    flex-shrink: 0;
   }
   .fv-shell {
     height: auto;
     min-height: 100vh;
     max-height: none;
   }
+  .hero-bg img {
+    filter: brightness(0.76) contrast(1.06) saturate(0.9);
+    object-position: center 30%;
+  }
+  .hero-veil {
+    background: linear-gradient(180deg, rgba(20, 19, 17, 0.45) 0%, rgba(20, 19, 17, 0.25) 26%, rgba(20, 19, 17, 0.78) 54%, rgba(20, 19, 17, 0.94) 100%);
+  }
   .hero-inner {
-    padding: 56px 24px;
+    padding: 140px 20px 26px;
+    align-items: flex-end;
+  }
+  .hero-copy {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+  .hero-title {
+    font-size: 1.95rem;
+    line-height: 1.36;
+    margin-bottom: 14px;
+  }
+  .hero-lead {
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+  }
+  .hero-actions .btn {
+    padding: 13px 20px;
+    font-size: 0.86rem;
+    width: 100%;
   }
   .status-inner {
     height: auto;
-    padding: 16px 24px;
+    padding: 14px 20px;
+  }
+  .status-items {
+    gap: 8px 16px;
+    font-size: 0.74rem;
   }
   .grid-3,
   .beans-grid,
@@ -842,5 +889,9 @@ a {
   .access-grid,
   .form-row {
     grid-template-columns: 1fr;
+  }
+  .access-dl > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 }

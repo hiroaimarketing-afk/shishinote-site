@@ -919,17 +919,31 @@ img {
 }
 
 @media (max-width: 1024px) {
+  html, body {
+    overflow-x: clip;
+  }
+  .container {
+    padding: 0 18px;
+  }
+  .header-inner {
+    height: 62px;
+  }
   .site-nav,
   .btn-sm {
     display: none;
   }
   .menu-toggle {
     display: flex;
+    flex-shrink: 0;
   }
   .fv-shell {
     height: auto;
+    min-height: 0;
     max-height: none;
     overflow: visible;
+  }
+  .hero {
+    padding: 14px 0 32px;
   }
   .hero-grid,
   .grid-3,
@@ -938,14 +952,85 @@ img {
   .form-row {
     grid-template-columns: 1fr;
   }
+  .hero-grid {
+    gap: 20px;
+  }
+  .hero-grid > *,
+  .hero-copy,
+  .hero-visual {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .hero-visual {
+    order: -1;
+    padding-bottom: 0;
+  }
+  .visual-card {
+    aspect-ratio: 16 / 10.5;
+    max-height: 250px;
+    border-radius: 20px;
+    border-width: 4px;
+    position: relative;
+  }
+  .visual-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 48%, rgba(45, 38, 34, 0.35) 100%);
+    pointer-events: none;
+  }
   .glass-stats {
-    position: static;
-    margin-top: 14px;
-    flex-direction: column;
-    gap: 12px;
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    margin-top: 0;
+    flex-direction: row;
+    gap: 2px;
+    padding: 8px 6px;
+    border-radius: 12px;
   }
   .stat-divider {
+    width: 1px;
+    height: 20px;
+  }
+  .stat-label {
+    font-size: 0.58rem;
+  }
+  .stat-val {
+    font-size: 0.72rem;
+  }
+  .eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    margin-bottom: 8px;
+  }
+  .hero-title {
+    font-size: 1.7rem;
+    line-height: 1.38;
+    margin-bottom: 12px;
+  }
+  .hero-lead {
+    font-size: 0.84rem;
+    margin-bottom: 20px;
+    line-height: 1.72;
+  }
+  .hero-actions {
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .hero-actions .btn-lg {
+    padding: 13px 18px;
+    font-size: 0.86rem;
     width: 100%;
-    height: 1px;
+  }
+  .trust-row {
+    padding-top: 14px;
+    font-size: 0.74rem;
+    gap: 6px 14px;
+  }
+  .access-dl > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 }

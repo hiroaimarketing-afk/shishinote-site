@@ -947,12 +947,45 @@ img {
 }
 
 @media (max-width: 1024px) {
+  html, body {
+    overflow-x: clip;
+  }
+  .container {
+    padding: 0 18px;
+  }
+  .topbar {
+    font-size: 0.68rem;
+    padding: 6px 0;
+  }
+  .header-inner {
+    height: 60px;
+    gap: 10px;
+  }
+  .brand {
+    min-width: 0;
+    gap: 8px;
+  }
+  .brand-icon {
+    width: 34px;
+    height: 34px;
+  }
+  .brand-name {
+    font-size: 0.92rem;
+  }
+  .brand-en {
+    font-size: 0.56rem;
+  }
   .site-nav,
-  .topbar-meta {
+  .topbar-meta,
+  .btn-header {
     display: none;
   }
   .menu-toggle {
     display: flex;
+    flex-shrink: 0;
+  }
+  .hero {
+    padding: 14px 0 32px;
   }
   .hero-grid,
   .cols-3,
@@ -961,9 +994,90 @@ img {
   .form-row {
     grid-template-columns: 1fr;
   }
-  .floating-badge {
-    position: static;
-    margin-top: 14px;
+  .hero-grid {
+    gap: 18px;
+  }
+  .hero-grid > *,
+  .hero-copy,
+  .hero-visual {
+    min-width: 0;
     max-width: 100%;
+  }
+  .hero-visual {
+    order: -1;
+  }
+  .photo-frame {
+    aspect-ratio: 16 / 10;
+    border-width: 4px;
+    border-radius: 18px;
+  }
+  .floating-badge {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    margin-top: 0;
+    padding: 8px 12px;
+    gap: 10px;
+    border-radius: 12px;
+    max-width: none;
+  }
+  .floating-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+  }
+  .floating-eyebrow {
+    display: none;
+  }
+  .floating-title {
+    font-size: 0.78rem;
+  }
+  .floating-sub {
+    font-size: 0.66rem;
+  }
+  .hero-pill {
+    font-size: 0.72rem;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 1.48rem;
+    line-height: 1.36;
+    margin-bottom: 10px;
+  }
+  .hero-lead {
+    font-size: 0.83rem;
+    margin-bottom: 16px;
+    line-height: 1.65;
+  }
+  .hero-actions {
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .hero-actions .btn-lg {
+    padding: 12px 18px;
+    font-size: 0.85rem;
+    width: 100%;
+  }
+  .hours-mini-card {
+    padding: 14px 14px;
+    max-width: 100%;
+  }
+  .hours-head {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .hours-table {
+    font-size: 0.72rem;
+  }
+  .hours-table tbody th {
+    padding-right: 4px;
+    white-space: nowrap;
+  }
+  .access-dl > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 }

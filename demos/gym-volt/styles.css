@@ -844,20 +844,83 @@ a {
 }
 
 @media (max-width: 1024px) {
+  html, body {
+    overflow-x: clip;
+  }
+  .container {
+    padding: 0 20px;
+  }
+  .header-inner {
+    height: 62px;
+  }
   .site-nav,
   .btn-header {
     display: none;
   }
   .menu-toggle {
     display: flex;
+    flex-shrink: 0;
   }
   .fv-shell {
     height: auto;
     min-height: 100vh;
     max-height: none;
   }
+  .hero-bg img {
+    filter: brightness(0.72) contrast(1.14) saturate(0.95);
+    object-position: center 35%;
+  }
+  .hero-overlay {
+    background: linear-gradient(180deg, rgba(10, 11, 13, 0.48) 0%, rgba(10, 11, 13, 0.22) 24%, rgba(10, 11, 13, 0.82) 52%, rgba(10, 11, 13, 0.96) 100%);
+  }
+  .watermark {
+    font-size: 4.8rem;
+    top: 3%;
+    left: 16px;
+  }
   .hero-body {
-    padding: 56px 24px;
+    padding: 130px 20px 26px;
+    align-items: flex-end;
+  }
+  .hero-copy {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .tag-line {
+    max-width: 100%;
+    align-items: flex-start;
+  }
+  .tag-dot {
+    margin-top: 5px;
+    flex-shrink: 0;
+  }
+  .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    line-height: 1.4;
+  }
+  .hero-title {
+    font-size: 1.95rem;
+    line-height: 1.24;
+    margin-bottom: 10px;
+  }
+  .hero-sub-en {
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+  .hero-lead {
+    font-size: 0.84rem;
+    margin-bottom: 20px;
+  }
+  .hero-actions .btn-lg {
+    padding: 13px 18px;
+    font-size: 0.88rem;
+    width: 100%;
+  }
+  .spec-bar {
+    padding: 4px 0;
   }
   .spec-grid,
   .grid-3,
@@ -869,6 +932,14 @@ a {
   .spec-item {
     border-right: none;
     border-bottom: 1px solid var(--line);
-    padding: 16px 0 !important;
+    padding: 10px 0 !important;
+    gap: 12px;
+  }
+  .spec-num {
+    font-size: 1.35rem;
+  }
+  .access-dl > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 }

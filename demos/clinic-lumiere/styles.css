@@ -826,13 +826,27 @@ img {
 }
 
 @media (max-width: 1024px) {
+  html, body {
+    overflow-x: clip;
+  }
+  .container {
+    padding: 0 20px;
+  }
   .fv-shell {
     height: auto;
+    min-height: 0;
     max-height: none;
     overflow: visible;
   }
   .header-inner {
-    padding: 0 24px;
+    height: 60px;
+    padding: 0 20px;
+  }
+  .brand-name {
+    font-size: 1.25rem;
+  }
+  .brand-sub {
+    font-size: 0.7rem;
   }
   .site-nav,
   .header-tel,
@@ -841,6 +855,7 @@ img {
   }
   .menu-toggle {
     display: flex;
+    flex-shrink: 0;
   }
   .hero,
   .grid-3,
@@ -850,16 +865,70 @@ img {
   .form-row {
     grid-template-columns: 1fr;
   }
-  .hero-left {
-    padding: 44px 24px 32px;
-    border-right: none;
+  .hero > *,
+  .hero-left,
+  .hero-left-inner,
+  .hero-right {
+    min-width: 0;
+    max-width: 100%;
   }
   .hero-right {
-    aspect-ratio: 4 / 3;
+    order: -1;
+    aspect-ratio: 16 / 10;
+    max-height: 250px;
+  }
+  .slide-indicator {
+    right: 14px;
+    bottom: 12px;
+    gap: 8px;
+  }
+  .slide-num {
+    font-size: 0.86rem;
+  }
+  .slide-caption {
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+  }
+  .scroll-line {
+    width: 20px;
+  }
+  .hero-left {
+    padding: 22px 20px 26px;
+    border-right: none;
+  }
+  .eyebrow-row {
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .vertical-line {
+    width: 18px;
+    flex-shrink: 0;
+  }
+  .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    line-height: 1.4;
+  }
+  .hero-title {
+    font-size: 1.68rem;
+    line-height: 1.38;
+    margin-bottom: 12px;
+  }
+  .hero-lead {
+    font-size: 0.84rem;
+    margin-bottom: 20px;
+    line-height: 1.75;
+  }
+  .hero-actions .btn {
+    padding: 13px 20px;
+    font-size: 0.84rem;
+    width: 100%;
   }
   .hero-meta-bar {
     grid-template-columns: 1fr;
-    margin-top: 28px;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
   }
   .price-table th,
   .price-table td {
