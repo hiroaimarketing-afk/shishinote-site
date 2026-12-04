@@ -164,7 +164,7 @@ const ServiceOverview = () => (
           ["構成・文章たたき台作成", "ヒアリングから文章たたき台を作成", "icon_document_creation_transparent.png"],
           ["スマホ写真補正・撮影ガイド", "スマホ撮影のコツ案内と写真補正", "icon_photo_retouch_transparent.png"],
           ["Googleマップ・SNS・予約導線設計", "Googleマップ・SNSから予約を増やす", "icon_booking_flow_transparent.png"],
-          ["将来の業務システム連携", "予約管理・業務アプリ連携（bescode）", "completed_web_mockup_transparent.png"],
+          ["将来の業務システム連携", "予約管理・業務アプリ連携（オプション）", "icon_system_link_transparent.png"],
         ].map(([title, description, image]) => (
           <article className="value-card" data-reveal="" key={title}>
             <img src={`assets/concepts/${image}`} alt="" loading="lazy" />
