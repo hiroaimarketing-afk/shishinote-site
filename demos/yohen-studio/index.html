@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0e8">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="YOHEN STUDIOは、ブランディング、グラフィック、Webを手がける独立系デザインスタジオです。">
+  <title>YOHEN STUDIO — Ideas take shape.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="YOHEN STUDIO トップ">
+        <span class="mark" aria-hidden="true"></span>
+        <span lang="en">YOHEN<span class="brand-studio"> STUDIO</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="メインナビゲーション" lang="en">
+        <a href="#work">Work</a>
+        <a href="#studio">Studio</a>
+        <a href="#services">Services</a>
+      </nav>
+      <a class="pill pill--dark header-contact" href="#contact" lang="en">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+      <details class="mobile-nav">
+        <summary aria-label="メニュー"><span class="menu-icon" aria-hidden="true"></span></summary>
+        <nav aria-label="モバイルナビゲーション" lang="en">
+          <a href="#work">Work</a>
+          <a href="#studio">Studio</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow hero-kicker" lang="en">Independent design studio</p>
+      <h1 id="hero-title" class="display hero-title" lang="en"><span>Ideas take</span> <em>shape.</em></h1>
+      <div class="hero-intro">
+        <div>
+          <p class="hero-lead">ブランドの輪郭を、かたちに。</p>
+          <p class="body-copy">ブランディング、グラフィック、Webを手がけるデザインスタジオです。</p>
+        </div>
+        <a class="pill hero-link" href="#work">制作事例を見る <span class="arrow" aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/form-study.jpg" width="1536" height="1024" fetchpriority="high" alt="黄緑の背景に置いた、折り曲げたアルミ板の立体作品">
+        <figcaption class="eyebrow" lang="en">Form study <span aria-hidden="true">/</span> Aluminum</figcaption>
+      </figure>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work-pin">
+        <div class="wrap work-heading">
+          <div>
+            <p class="eyebrow section-kicker">制作事例</p>
+            <h2 class="display section-title" id="work-title" lang="en">Selected <em>work.</em></h2>
+          </div>
+          <div class="work-controls" hidden>
+            <div class="work-position" aria-hidden="true">
+              <span class="work-count"><span class="work-current">01</span> / 03</span>
+              <span class="work-progress"><span></span></span>
+            </div>
+            <button type="button" class="circle-button work-previous" aria-label="前の事例" aria-controls="work-track" aria-disabled="true">←</button>
+            <button type="button" class="circle-button work-next" aria-label="次の事例" aria-controls="work-track" aria-disabled="false">→</button>
+          </div>
+        </div>
+        <div class="work-viewport">
+          <ol class="work-track" id="work-track">
+            <li class="project">
+              <div class="project-visual project-visual--nami">
+                <img src="assets/nami.jpg" alt="波形のグラフィックを配した、青と生成りのコーヒー袋" width="1448" height="1086" loading="lazy" decoding="async">
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3 class="project-title" lang="en">Nami Coffee</h3>
+                  <p class="project-type">ブランドアイデンティティ・パッケージ</p>
+                </div>
+                <button class="circle-button project-open" type="button" data-project="case-nami" aria-haspopup="dialog" aria-label="Nami Coffeeの事例を読む" hidden>↗</button>
+              </div>
+            </li>
+            <li class="project">
+              <div class="project-visual project-visual--kigi">
+                <img src="assets/kigi.jpg" alt="杉板の壁に取り付けたKIGIの金属製サイン" width="1448" height="1086" loading="lazy" decoding="async">
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3 class="project-title" lang="en">Kigi Architects</h3>
+                  <p class="project-type">ブランドアイデンティティ・サイン</p>
+                </div>
+                <button class="circle-button project-open" type="button" data-project="case-kigi" aria-haspopup="dialog" aria-label="Kigi Architectsの事例を読む" hidden>↗</button>
+              </div>
+            </li>
+            <li class="project">
+              <div class="project-visual project-visual--afterimage">
+                <img src="assets/afterimage.jpg" alt="黒い図録と朱色のポスターを重ねた展覧会の印刷物" width="1448" height="1086" loading="lazy" decoding="async">
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3 class="project-title" lang="en">Afterimage</h3>
+                  <p class="project-type">アートディレクション・エディトリアル</p>
+                </div>
+                <button class="circle-button project-open" type="button" data-project="case-afterimage" aria-haspopup="dialog" aria-label="Afterimageの事例を読む" hidden>↗</button>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio wrap" id="studio" aria-labelledby="studio-title">
+      <div class="studio-side">
+        <p class="eyebrow section-kicker" lang="en">The studio</p>
+        <span class="mark studio-mark" aria-hidden="true"></span>
+      </div>
+      <div>
+        <h2 id="studio-title" class="studio-title"><span>まだ言葉にできない</span><span>らしさに、輪郭を。</span></h2>
+        <p class="body-copy studio-copy">何を大切にしてきたか。これから、誰に何を届けたいか。対話を通じてブランドの考え方を整理し、言葉、色、書体、写真を選びます。パッケージを手に取るときも、Webサイトを訪れるときも、そのブランドらしさが伝わるように設計します。</p>
+      </div>
+    </section>
+
+    <section class="services wrap" id="services" aria-labelledby="services-title">
+      <div class="services-heading">
+        <p class="eyebrow section-kicker">できること</p>
+        <h2 class="display section-title" id="services-title" lang="en">Services.</h2>
+      </div>
+      <dl class="service-list">
+        <div class="service-row">
+          <dt lang="en">Branding</dt>
+          <dd>ブランドの考え方を整理し、ネーミングやロゴ、色、書体まで形にします。</dd>
+        </div>
+        <div class="service-row">
+          <dt lang="en">Graphic &amp; Editorial</dt>
+          <dd>パッケージやポスター、冊子のデザインを、素材や印刷の仕上がりまで考えます。</dd>
+        </div>
+        <div class="service-row">
+          <dt lang="en">Web Design</dt>
+          <dd>企業やブランドのサイトを、情報設計からデザイン、実装まで手がけます。</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="eyebrow section-kicker">制作のご相談</p>
+          <h2 class="display contact-title" id="contact-title" lang="en">Let’s <em>talk.</em></h2>
+          <p>新しいブランドの立ち上げや、Webサイトの見直しなど。<br class="desktop-break">まずは考えていることをお聞かせください。</p>
+        </div>
+        <a class="pill pill--dark contact-link" href="mailto:hello@yohen.example?subject=YOHEN%20STUDIO%20%E3%81%B8%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メールで相談する <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="YOHEN STUDIO トップ">
+        <span class="mark" aria-hidden="true"></span>
+        <span lang="en">YOHEN<span class="brand-studio"> STUDIO</span></span>
+      </a>
+      <small lang="en">© YOHEN STUDIO</small>
+      <a class="back-top" href="#top">ページ上部へ <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="case-dialog" aria-labelledby="case-title">
+    <article class="case-inner">
+      <div class="case-heading">
+        <p class="eyebrow case-category"></p>
+        <form method="dialog">
+          <button class="circle-button" type="submit" aria-label="事例を閉じる" autofocus>×</button>
+        </form>
+      </div>
+      <h2 id="case-title" lang="en"></h2>
+      <div class="case-media"></div>
+      <div class="case-description"></div>
+    </article>
+  </dialog>
+
+  <template id="case-nami">
+    <p>スペシャルティコーヒーのブランド。浅煎りから深煎りまで、焙煎によって変わる味わいを、波の間隔と振幅で表しました。</p>
+    <p>青と生成りを軸に、袋の大きさや銘柄が変わっても棚で見分けられるよう、ロゴと情報の配置をそろえています。</p>
+  </template>
+  <template id="case-kigi">
+    <p>木の質感を生かした住宅を手がける建築事務所のアイデンティティ。柱が並ぶ様子から、二本の線をずらして重ねたシンボルをつくりました。</p>
+    <p>エントランスのサインにはヘアライン仕上げの金属を採用。杉板に落ちる木漏れ日と、光の当たり方で変わる金属の表情を生かしています。</p>
+  </template>
+  <template id="case-afterimage">
+    <p>見たものの記憶をテーマにした展覧会。目を閉じたあとに残る像を、輪郭のぼやけた球体と、朱色と黒の強い対比で表しました。</p>
+    <p>街で目を引くポスター、会場で手に取るチケット、帰宅後に読み返す図録へと、モチーフの大きさを変えて展開しています。</p>
+  </template>
+</body>
+</html>
