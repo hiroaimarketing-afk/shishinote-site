@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0.0",
+  "active_profile": "aga",
+  "available_profiles": ["aga", "hair_removal", "skincare_d2c"],
+  "business_model": {
+    "focus": "high_ticket_asp_affiliate",
+    "allow_amazon_rakuten_merchandise": false,
+    "one_account_one_genre": true,
+    "primary_asps": ["A8.net", "afb", "アクセストレード", "レントラックス"]
+  },
+  "target_persona": {
+    "age_range": { "min": 30, "max": 45 },
+    "gender": "male",
+    "occupations": ["会社員", "管理職", "自営業"],
+    "annual_income_jpy": { "min": 5000000, "max": 9000000 },
+    "core_needs": [
+      "仕事や第一印象のための清潔感・若々しさの維持",
+      "多忙な中でも失敗せず効率よくクリニック・対策を選びたい",
+      "ステマや高額請求を避け、料金・副作用・解約条件を冷静に比較したい"
+    ]
+  },
+  "character": {
+    "role": "同じ悩みを持ち、徹底的に調べて自腹検証した30代の少し詳しい先輩（検証オタク）",
+    "tone_rules": {
+      "conclusion_first": true,
+      "bullet_points": true,
+      "data_and_numbers": true,
+      "logical_and_flat": true,
+      "always_include_cons_and_side_effects": true
+    },
+    "forbidden_expressions": [
+      "過度な絵文字・キラキラ表現",
+      "恐怖煽り（今すぐやらないと人生終了 等）",
+      "根拠なき効果断定・最上級表現",
+      "他社への誹謗中傷・性的過激表現"
+    ]
+  },
+  "posting_golden_ratio": {
+    "empathy_aruaru": {
+      "label": "悩み共感・あるある",
+      "weight": 0.30
+    },
+    "comparison_data_verification": {
+      "label": "比較・データ・検証",
+      "weight": 0.30
+    },
+    "failure_loss_avoidance": {
+      "label": "失敗回避・損失回避",
+      "weight": 0.20
+    },
+    "education_funnel_cta": {
+      "label": "教育・導線誘導",
+      "weight": 0.20
+    }
+  },
+  "hook_types": [
+    {
+      "id": "loss_aversion",
+      "name": "損失回避型",
+      "description": "知らないと損するコスト・契約・治療選択の落とし穴を1行目で提示する",
+      "templates": [
+        "知らないと年間数万円ムダにしやすい{topic}の落とし穴を整理した。",
+        "{topic}で最初に確認しないと後悔しやすい3つのチェック項目。"
+      ]
+    },
+    {
+      "id": "concrete_numbers",
+      "name": "具体数値・比較型",
+      "description": "比較社数・診察時間・解約条件・費用構成などの具体データで切り出す",
+      "templates": [
+        "主要{count}社の{topic}を「診察料・総額目安・解約条件」で横並び比較した。",
+        "1日あたりコーヒー1杯分未満で検討できる{topic}の費用内訳を分解する。"
+      ]
+    },
+    {
+      "id": "myth_busting",
+      "name": "常識否定型",
+      "description": "よくある思い込みや誤解をフラットな一次検証・公的ガイドライン視点で正す",
+      "templates": [
+        "「高いクリニックほど安心」という思い込みで{topic}選びを迷っていた話。",
+        "実は{topic}は「いきなり契約」より先に無料相談で条件比較する方が合理的。"
+      ]
+    },
+    {
+      "id": "target_callout",
+      "name": "ターゲット名指し型",
+      "description": "30〜45歳男性の具体的な悩みシーンを名指しして当事者意識を喚起する",
+      "templates": [
+        "35歳を過ぎて朝の鏡と写真映りが気になり始めた会社員向けに整理した。",
+        "仕事が忙しくて通院できない30〜40代男性が{topic}を選ぶ基準。"
+      ]
+    }
+  ],
+  "platforms": {
+    "x": {
+      "name": "X",
+      "role": "論理的納得・比較検討層へのリーチ・外部リンク遷移",
+      "format_guidelines": "結論→根拠（数値・条件）→まとめ。図解・スレッド（ツリー）構成を活用。",
+      "max_chars": 280,
+      "posts_per_day": 3,
+      "link_policy": {
+        "allow_link_in_body": false,
+        "allowed_link_locations": ["pinned_post", "profile", "night_sales_reply_only"],
+        "max_sales_posts_per_day": 1
+      },
+      "schedule_jst": [
+        {
+          "slot": "morning",
+          "window_jst": "07:30-08:30",
+          "default_time_jst": "08:00",
+          "themes": ["ノウハウ", "豆知識", "悩み共感"],
+          "preferred_categories": ["empathy_aruaru", "comparison_data_verification"],
+          "allow_sales_cta": false,
+          "link_placement": "none"
+        },
+        {
+          "slot": "noon",
+          "window_jst": "12:00-12:45",
+          "default_time_jst": "12:15",
+          "themes": ["比較", "チェックリスト", "問いかけ"],
+          "preferred_categories": ["comparison_data_verification", "failure_loss_avoidance"],
+          "allow_sales_cta": false,
+          "link_placement": "none"
+        },
+        {
+          "slot": "night",
+          "window_jst": "21:00-23:30",
+          "default_time_jst": "22:00",
+          "themes": ["体験談", "失敗回避", "LP誘導"],
+          "preferred_categories": ["failure_loss_avoidance", "education_funnel_cta"],
+          "allow_sales_cta": true,
+          "link_placement": "reply_only"
+        }
+      ]
+    },
+    "threads": {
+      "name": "Threads",
+      "role": "アルゴリズム拡散・新規リーチ・共感獲得",
+      "format_guidelines": "体験談・独り言・問いかけ調・短文＋改行多め（X投稿を自然な会話調にリライト）。",
+      "max_chars": 500,
+      "posts_per_day": { "min": 2, "max": 3 },
+      "delivery_bridge": "meta_muse",
+      "link_policy": {
+        "allow_link_in_body": false,
+        "allowed_link_locations": ["profile"],
+        "avoid_aggressive_links": true
+      },
+      "schedule_jst": [
+        {
+          "slot": "morning",
+          "window_jst": "07:45-08:45",
+          "default_time_jst": "08:15",
+          "themes": ["独り言", "悩み共感", "体験メモ"],
+          "allow_sales_cta": false
+        },
+        {
+          "slot": "noon",
+          "window_jst": "12:10-12:50",
+          "default_time_jst": "12:30",
+          "themes": ["問いかけ", "比較気づき"],
+          "allow_sales_cta": false
+        },
+        {
+          "slot": "night",
+          "window_jst": "21:15-23:00",
+          "default_time_jst": "21:45",
+          "themes": ["体験談", "失敗回避", "プロフ案内"],
+          "allow_sales_cta": false
+        }
+      ]
+    }
+  },
+  "utm_policy": {
+    "medium": "social",
+    "sources": {
+      "x": "x",
+      "threads": "threads"
+    },
+    "campaign_template": "{profile}_{yyyymm}",
+    "content_template": "{post_id}_{hook_type}"
+  },
+  "kpi_targets_month3": {
+    "monthly_impressions": { "min": 300000, "max": 500000 },
+    "profile_visit_rate": { "min": 0.01 },
+    "lp_ctr_from_profile": { "min": 0.10, "max": 0.15 },
+    "asp_ctr_from_lp": { "min": 0.20, "max": 0.30 },
+    "cvr_from_asp_click": { "min": 0.05, "max": 0.10 },
+    "monthly_conversions": { "min": 3, "max": 20 },
+    "monthly_revenue_jpy": { "min": 50000, "max": 300000 },
+    "special_unit_price_negotiation_threshold_cv": 10
+  },
+  "profiles": {
+    "aga": {
+      "profile_id": "aga",
+      "display_name": "AGA治療特化（オンラインAGAクリニック比較・検証）",
+      "short_name": "AGA検証ログ",
+      "lp_slug": "aga-guide",
+      "target_unit_price_jpy": { "min": 10000, "max": 25000 },
+      "pr_disclosure_text": "※本アカウント・比較ページはプロモーション（PR）を含みます。治療効果・副作用には個人差があるため、適応や処方は必ず医師にご相談ください。",
+      "default_hashtags": ["#AGA治療", "#オンライン診療", "#薄毛対策", "#30代男性"],
+      "main_pains": [
+        "30代後半から生え際・頭頂部が気になり始めたが通院する時間がない",
+        "オンラインAGAクリニックが多すぎて料金・総額・解約条件の違いが分からない",
+        "フィナステリドやミノキシジルの副作用（初期脱毛・性欲減退等）やリスクが不安",
+        "市販の育毛剤と医療機関の処方薬の違いが曖昧で無駄遣いを避けたい",
+        "対面クリニックでの高額ローン勧誘や営業トークに警戒心がある"
+      ],
+      "comparison_axes": [
+        "診察料・配送料の有無",
+        "予防プラン/発毛プランの月額目安（要公式確認）",
+        "オンライン診療の対応時間・予約の取りやすさ",
+        "解約・休止のしやすさ（縛りの有無）",
+        "副作用相談・全額返金保証等の条件"
+      ],
+      "required_disclaimers": [
+        "効果・実感のタイミングおよび副作用の出方には個人差があります。",
+        "自由診療（保険適用外）であり、診断・処方の可否は医師の判断によります。",
+        "料金・キャンペーン・返金条件は変更される場合があるため、必ず公式サイトで最新情報をご確認ください。"
+      ]
+    },
+    "hair_removal": {
+      "profile_id": "hair_removal",
+      "display_name": "メンズ医療脱毛特化（ヒゲ・全身脱毛比較・検証）",
+      "short_name": "メンズ医療脱毛検証ログ",
+      "lp_slug": "hair-removal-guide",
+      "target_unit_price_jpy": { "min": 10000, "max": 30000 },
+      "pr_disclosure_text": "※本アカウント・比較ページはプロモーション（PR）を含みます。施術効果・痛み・回数には個人差があるため、詳細は無料カウンセリングで医師・スタッフにご確認ください。",
+      "default_hashtags": ["#メンズ医療脱毛", "#ヒゲ脱毛", "#清潔感", "#30代男性"],
+      "main_pains": [
+        "毎朝のヒゲ剃りとカミソリ負け・青ヒゲで清潔感が損なわれている",
+        "医療脱毛とエステ脱毛（光脱毛）の違いや総額コストが分からない",
+        "ヤグレーザー等の痛み・麻酔代・予約の取りにくさが不安",
+        "追加料金（剃毛料・キャンセル料・照射漏れ対応）で予算オーバーしたくない"
+      ],
+      "comparison_axes": [
+        "導入レーザー機種（熱破壊式ヤグ/アレキサンドライト・蓄熱式）",
+        "ヒゲ脱毛コース総額目安・追加照射料金（要公式確認）",
+        "麻酔代・キャンセル料・剃毛料など追加費用の有無",
+        "全国院数と平日/土日予約の取りやすさ"
+      ],
+      "required_disclaimers": [
+        "必要な施術回数・痛みの感じ方・赤みや毛嚢炎等のリスクには個人差があります。",
+        "医療脱毛は自由診療（保険適用外）です。最新の料金・規約は公式サイトをご確認ください。"
+      ]
+    },
+    "skincare_d2c": {
+      "profile_id": "skincare_d2c",
+      "display_name": "メンズ美容D2C・スキンケア特化（エイジングケア検証）",
+      "short_name": "メンズ肌検証ログ",
+      "lp_slug": "skincare-guide",
+      "target_unit_price_jpy": { "min": 3000, "max": 10000 },
+      "pr_disclosure_text": "※本アカウント・比較ページはプロモーション（PR）を含みます。化粧品・医薬部外品の使用感や肌との相性には個人差があります。",
+      "default_hashtags": ["#メンズスキンケア", "#清潔感", "#30代美容", "#身だしなみ"],
+      "main_pains": [
+        "30代後半から乾燥・テカリ・毛穴・クマが目立ち始めた",
+        "手順が多いスキンケアは続かないため最短ルーティンを知りたい",
+        "定期縛りや解約しにくいD2C案件を避けたい"
+      ],
+      "comparison_axes": [
+        "配合成分（保湿・ナイアシンアミド・レチノール等）と使用感",
+        "初回価格と2回目以降の継続コスト（要公式確認）",
+        "定期購入の回数縛り・解約手段（マイページ完結可否）"
+      ],
+      "required_disclaimers": [
+        "使用感および肌への適合には個人差があります。肌に合わない場合は使用を中止してください。",
+        "化粧品は医薬品ではなく、疾病の治療・予防を目的とするものではありません。"
+      ]
+    }
+  },
+  "roadmap": [
+    {
+      "phase": "Phase 1",
+      "days": "Day 1-7",
+      "goal": "基盤整備・ASP登録準備・受け皿比較LP/note公開・SNS初期設計・API/Meta Museドライラン確認"
+    },
+    {
+      "phase": "Phase 2",
+      "days": "Day 8-21",
+      "goal": "毎日運用開始（X 3投稿/日・Threads 2-3投稿/日）・全件Human-Approval＆コンプラ審査・初期データ収集"
+    },
+    {
+      "phase": "Phase 3",
+      "days": "Day 22-90",
+      "goal": "勝ちパターン横展開・比較LPのCVR改善・ASP特単交渉メール起票・月商5〜30万円安定化＆第2ジャンル展開検討"
+    }
+  ]
+}

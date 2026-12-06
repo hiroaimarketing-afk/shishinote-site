@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0.0",
+  "executed_at": "2026-12-06T10:35:21Z",
+  "dry_run": true,
+  "published_count": 6,
+  "blocked_count": 12,
+  "failed_count": 0,
+  "entries": [
+    {
+      "post_id": "20261206_aga_x_morning_01",
+      "platform": "x",
+      "profile": "aga",
+      "status": "published",
+      "mode": "dry_run",
+      "utm_url": "https://example.com/aga-guide?utm_source=x&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_x_morning_01_loss_aversion",
+      "result": {
+        "ok": true,
+        "mode": "dry_run",
+        "post_id": "20261206_aga_x_morning_01",
+        "auth_scheme": "none",
+        "tweet_id": "dry_x_20261206_aga_x_morning_01",
+        "reply_tweet_id": "",
+        "utm_url": "",
+        "payloads": [
+          {
+            "step": 1,
+            "endpoint": "https://api.x.com/2/tweets",
+            "authorization": "(unset)",
+            "body": {
+              "text": "通院の手間を理由に先延ばしすると対策コストが増えやすいAGA相談の始め方を整理した。\n結論：忙しい30〜40代ほど「オンライン診療の対応時間帯（早朝・深夜・土日可否）」から先に確認すると迷いが減る。\n・よくある悩み：30代後半から生え際・頭頂部が気になり始めたが通院する時間がない\n・注意点：対面でのマイクロスコープ診断や血液検査を希望する人には不向き\n効果・副作用には個人差があるため、まずは無料相談で医師に確認するのが現実的。 #AGA治療"
+            }
+          }
+        ],
+        "validation": {
+          "body_chars": 222,
+          "max_chars": 280,
+          "body_has_url": false,
+          "has_reply": false,
+          "is_sales_post": false
+        },
+        "error": ""
+      },
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261206_aga_x_noon_01",
+      "platform": "x",
+      "profile": "aga",
+      "status": "published",
+      "mode": "dry_run",
+      "utm_url": "https://example.com/aga-guide?utm_source=x&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_x_noon_01_concrete_numbers",
+      "result": {
+        "ok": true,
+        "mode": "dry_run",
+        "post_id": "20261206_aga_x_noon_01",
+        "auth_scheme": "none",
+        "tweet_id": "dry_x_20261206_aga_x_noon_01",
+        "reply_tweet_id": "",
+        "utm_url": "",
+        "payloads": [
+          {
+            "step": 1,
+            "endpoint": "https://api.x.com/2/tweets",
+            "authorization": "(unset)",
+            "body": {
+              "text": "主要5社のAGAクリニックを「診察料・送料・解約条件・返金条件」で比較したメモ。\n結論：主要4社を比べるなら見る軸は3つで十分。\n・確認軸1：予防プラン/発毛プランの月額目安とまとめ配送条件（要公式確認）\n・確認軸2：診察料・配送料・休止/解約のしやすさ\n・デメリット：対面でのマイクロスコープ診断や血液検査を希望する人には不向き（個人差あり・最新料金は公式要確認） #AGA治療"
+            }
+          }
+        ],
+        "validation": {
+          "body_chars": 190,
+          "max_chars": 280,
+          "body_has_url": false,
+          "has_reply": false,
+          "is_sales_post": false
+        },
+        "error": ""
+      },
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261206_aga_x_night_01",
+      "platform": "x",
+      "profile": "aga",
+      "status": "published",
+      "mode": "dry_run",
+      "utm_url": "https://example.com/aga-guide?utm_source=x&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_x_night_01_myth_busting",
+      "result": {
+        "ok": true,
+        "mode": "dry_run",
+        "post_id": "20261206_aga_x_night_01",
+        "auth_scheme": "none",
+        "tweet_id": "dry_x_20261206_aga_x_night_01",
+        "reply_tweet_id": "",
+        "utm_url": "",
+        "payloads": [
+          {
+            "step": 1,
+            "endpoint": "https://api.x.com/2/tweets",
+            "authorization": "(unset)",
+            "body": {
+              "text": "「AGA薬は飲めばすぐ変化が出る」という誤解。開始前のリスク確認と期間目安を冷静にまとめた。\n結論：契約前の5分確認だけで余計な遠回りはかなり防げる。\n・落とし穴：初期脱毛が起きたら薬が合っていない失敗だと思い込んで自己中断してしまう\n・対策：無料オンライン診療で医師に必ず聞くべき副作用・既往歴・健康診断結果の質問リスト…\n・前提：副作用リスクや向き不向きには個人差あり。最新条件は公式確認必須。 #AGA治療"
+            }
+          }
+        ],
+        "validation": {
+          "body_chars": 206,
+          "max_chars": 280,
+          "body_has_url": false,
+          "has_reply": false,
+          "is_sales_post": false
+        },
+        "error": ""
+      },
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261206_aga_threads_morning_01",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "queued",
+      "mode": "meta_muse_queue:queued",
+      "utm_url": "https://example.com/aga-guide?utm_source=threads&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_threads_morning_01_concrete_numbers",
+      "result": {
+        "ok": true,
+        "bridge_mode": "queue",
+        "execution_mode": "queued",
+        "queue_id": "MUSE-20261206_aga_threads_morning_01",
+        "post_id": "20261206_aga_threads_morning_01",
+        "status": "queued",
+        "handoff_json_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue\\handoff_MUSE-20261206_aga_threads_morning_01.json",
+        "handoff_md_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue\\handoff_MUSE-20261206_aga_threads_morning_01.md",
+        "queue_index_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue.json",
+        "container_id": "",
+        "published_thread_id": "",
+        "payloads": [],
+        "error": ""
+      },
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261206_aga_threads_noon_01",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "queued",
+      "mode": "meta_muse_queue:queued",
+      "utm_url": "https://example.com/aga-guide?utm_source=threads&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_threads_noon_01_myth_busting",
+      "result": {
+        "ok": true,
+        "bridge_mode": "queue",
+        "execution_mode": "queued",
+        "queue_id": "MUSE-20261206_aga_threads_noon_01",
+        "post_id": "20261206_aga_threads_noon_01",
+        "status": "queued",
+        "handoff_json_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue\\handoff_MUSE-20261206_aga_threads_noon_01.json",
+        "handoff_md_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue\\handoff_MUSE-20261206_aga_threads_noon_01.md",
+        "queue_index_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue.json",
+        "container_id": "",
+        "published_thread_id": "",
+        "payloads": [],
+        "error": ""
+      },
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261206_aga_threads_night_01",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "queued",
+      "mode": "meta_muse_queue:queued",
+      "utm_url": "https://example.com/aga-guide?utm_source=threads&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_threads_night_01_target_callout",
+      "result": {
+        "ok": true,
+        "bridge_mode": "queue",
+        "execution_mode": "queued",
+        "queue_id": "MUSE-20261206_aga_threads_night_01",
+        "post_id": "20261206_aga_threads_night_01",
+        "status": "queued",
+        "handoff_json_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue\\handoff_MUSE-20261206_aga_threads_night_01.json",
+        "handoff_md_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue\\handoff_MUSE-20261206_aga_threads_night_01.md",
+        "queue_index_path": "C:\\Users\\hiro0\\.gemini\\antigravity\\scratch\\sns-affiliate-ops\\data\\muse_queue.json",
+        "container_id": "",
+        "published_thread_id": "",
+        "payloads": [],
+        "error": ""
+      },
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261207_aga_x_morning_02",
+      "platform": "x",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261207_aga_x_morning_02' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261207_aga_x_noon_02",
+      "platform": "x",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261207_aga_x_noon_02' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261207_aga_x_night_02",
+      "platform": "x",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261207_aga_x_night_02' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261207_aga_threads_morning_02",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261207_aga_threads_morning_02' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261207_aga_threads_noon_02",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261207_aga_threads_noon_02' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261207_aga_threads_night_02",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261207_aga_threads_night_02' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261208_aga_x_morning_03",
+      "platform": "x",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261208_aga_x_morning_03' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261208_aga_x_noon_03",
+      "platform": "x",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261208_aga_x_noon_03' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261208_aga_x_night_03",
+      "platform": "x",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261208_aga_x_night_03' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261208_aga_threads_morning_03",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261208_aga_threads_morning_03' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261208_aga_threads_noon_03",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261208_aga_threads_noon_03' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    },
+    {
+      "post_id": "20261208_aga_threads_night_03",
+      "platform": "threads",
+      "profile": "aga",
+      "status": "blocked",
+      "mode": "guardrail_blocked",
+      "utm_url": "",
+      "error": "ハードガードレール #4 違反: 投稿 '20261208_aga_threads_night_03' は配信禁止です (compliance.status='passed', escalated=False, approval.status='pending')。",
+      "executed_at": "2026-12-06T10:35:21Z"
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.0.0",
+  "project": "sns-affiliate-ops",
+  "next_id": 17,
+  "updated_at": "2026-12-06T15:00:05Z",
+  "issues": [
+    {
+      "id": 1,
+      "file": "001_infra_bootstrap.md",
+      "title": "リポジトリ・SPEC.md・AGENTS.md・Playbookスクリプト・設定マスター整備",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:infra",
+      "labels": [
+        "P0",
+        "area:infra",
+        "claimed:ops-infra",
+        "status:done"
+      ],
+      "blocked_by": [],
+      "claimed_by": "ops-infra",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:02:42Z",
+      "claimed_at": "2026-12-06T09:55:40Z",
+      "completed_by": "ops-infra",
+      "completed_at": "2026-12-06T09:55:41Z",
+      "completion_summary": "git init(main)、SPEC.md、AGENTS.md、README.md、.gitignore/.env.example/pyproject.toml/requirements.txt、config 3種JSON(50正規表現検証済)、scripts/swarm 7本(12項目の排他/遷移/テストゲート/gh_sync検証済)、初期バックログIssues #1-#12を整備完了。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:02:42Z",
+      "last_test_cmd": "python scripts/swarm/ready.py --format json"
+    },
+    {
+      "id": 2,
+      "file": "002_core_models_research.md",
+      "title": "コアデータモデル・設定ローダー・リサーチモジュール (trends_and_pains.json) 実装",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:core",
+      "labels": [
+        "P0",
+        "area:core",
+        "claimed:core-engine",
+        "status:done"
+      ],
+      "blocked_by": [
+        1
+      ],
+      "claimed_by": "core-engine",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:12:24Z",
+      "claimed_at": "2026-12-06T10:06:03Z",
+      "completed_by": "core-engine",
+      "completed_at": "2026-12-06T10:10:57Z",
+      "completion_summary": "src/affiliate_ops/(models.py, config_loader.py, research.py)とdata/trends_and_pains.json、tests/test_core_research.pyを実装。AGA/医療脱毛/D2C切替・シークレット非露出・薬機法クリーンリサーチ出力の単体テスト6件全PASS。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:12:24Z",
+      "last_test_cmd": "python -m unittest tests.test_core_research"
+    },
+    {
+      "id": 3,
+      "file": "003_compliance_engine.md",
+      "title": "コンプライアンス自動審査エンジン（薬機法/景表法/ステマ/最大2回リライト/強制エスカレーション）実装",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:core",
+      "labels": [
+        "P0",
+        "area:core",
+        "claimed:core-engine",
+        "status:done"
+      ],
+      "blocked_by": [
+        2
+      ],
+      "claimed_by": "core-engine",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:17:42Z",
+      "claimed_at": "2026-12-06T10:12:43Z",
+      "completed_by": "core-engine",
+      "completed_at": "2026-12-06T10:16:30Z",
+      "completion_summary": "src/affiliate_ops/compliance.pyとtests/test_core_compliance.pyを実装。薬機法/景表法/医療広告GL/ステマPR(英語誤爆防止)/ASP案件規約/X本文URL/夜セールス1日1回上限/シークレット＆PII赤塗り/最大2回リライト→強制エスカレーション・approved_posts/escalations分離出力の単体テスト14件全PASS（#2軽微メモのLF改行も反映済）。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:17:42Z",
+      "last_test_cmd": "python -m unittest tests.test_core_compliance tests.test_core_research"
+    },
+    {
+      "id": 4,
+      "file": "004_planner_draft_generator.md",
+      "title": "企画・ドラフト生成モジュール（黄金比・フック4型・X/Threads出し分け）実装",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:core",
+      "labels": [
+        "P0",
+        "area:core",
+        "claimed:core-engine",
+        "status:done"
+      ],
+      "blocked_by": [
+        2,
+        3
+      ],
+      "claimed_by": "core-engine",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:21:54Z",
+      "claimed_at": "2026-12-06T10:18:04Z",
+      "completed_by": "core-engine",
+      "completed_at": "2026-12-06T10:20:44Z",
+      "completion_summary": "src/affiliate_ops/draft_generator.py、data/draft_posts.json、tests/test_core_planner.pyを実装。黄金比(30/30/20/20)・冒頭フック4型・X(朝昼夜3本/本文URL禁止/夜セールス1日1回リプライUTM+#PR)・Threads(会話調/短文改行/2-3本/プロフ誘導)・3プロファイル初期ドラフト全件ComplianceEngineリライト0通過を確認（テスト24/24 PASS）。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:21:54Z",
+      "last_test_cmd": "python -m unittest tests.test_core_planner tests.test_core_compliance tests.test_core_research"
+    },
+    {
+      "id": 5,
+      "file": "005_integrations_publisher.md",
+      "title": "Gemini API / X API v2 / Meta Muse×Threads ブリッジ（Museプロンプトキュー＋MCP/ThreadsコンテナAPI）＆UTM配信モジュール実装",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:core",
+      "labels": [
+        "P0",
+        "area:core",
+        "claimed:core-engine",
+        "status:done"
+      ],
+      "blocked_by": [
+        3,
+        4
+      ],
+      "claimed_by": "core-engine",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:28:48Z",
+      "claimed_at": "2026-12-06T10:22:17Z",
+      "completed_by": "core-engine",
+      "completed_at": "2026-12-06T10:26:46Z",
+      "completion_summary": "utm.py、publishers/(gemini_client.py, x_publisher.py, muse_threads_bridge.py, muse_mcp_server.py)、publisher.py、tests/test_core_integrations.pyを実装。Gemini REST/SDK(x-goog-api-keyヘッダ/gemini-4-hydrogen置換/エラー時キー赤塗り)、X API v2(OAuth1.0a/Bearer/夜リプライ連結/本文URLコードレベル拒否)、Meta Muse×Threads(queue+handoff JSON/MD+MCP JSON-RPC2.0全4ツール+HMAC Webhook+Threads2段階コンテナAPI)、未承認ハードブロックの単体・結合テスト34/34 PASS。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:28:48Z",
+      "last_test_cmd": "python -m unittest tests.test_core_integrations tests.test_core_planner tests.test_core_compliance tests.test_core_research"
+    },
+    {
+      "id": 6,
+      "file": "006_analytics_approval_cli.md",
+      "title": "KPI分析・改善ループ・Human-Approval エンジン・特単交渉メール生成・CLI統合パイプライン実装",
+      "priority": "P1",
+      "status": "done",
+      "area": "area:core",
+      "labels": [
+        "P1",
+        "area:core",
+        "claimed:core-engine",
+        "status:done"
+      ],
+      "blocked_by": [
+        4,
+        5
+      ],
+      "claimed_by": "core-engine",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:40:25Z",
+      "claimed_at": "2026-12-06T10:29:19Z",
+      "completed_by": "core-engine",
+      "completed_at": "2026-12-06T10:35:34Z",
+      "completion_summary": "approval.py、analytics.py、pipeline.py、cli.py、tests/test_core_pipeline.pyおよびdata/初回サンプル出力一式(trends_and_pains/draft_posts/approved_posts/escalations/approvals/approval_requests/publish_log/muse_queue+handoff+weekly_prompts/kpi_report/negotiation_drafts)を実装。ハードガードレール4事項・30秒承認・週次KPI＆特単交渉・全CLIサブコマンド・DashboardStore結合互換を確認(コア40/40・全テスト76/76 PASS)。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:40:25Z",
+      "last_test_cmd": "python -m unittest tests.test_core_research tests.test_core_compliance tests.test_core_planner tests.test_core_integrations tests.test_core_pipeline"
+    },
+    {
+      "id": 7,
+      "file": "007_lp_note_generator.md",
+      "title": "受け皿比較LP静的サイトジェネレーター＆note用Markdown出力（AGAデフォルト＋医療脱毛切替・PR表記・UTM引継）実装",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:web-lp",
+      "labels": [
+        "P0",
+        "area:web-lp",
+        "claimed:lp-launch",
+        "status:done"
+      ],
+      "blocked_by": [
+        1
+      ],
+      "claimed_by": "lp-launch",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:15:28Z",
+      "claimed_at": "2026-12-06T10:06:08Z",
+      "completed_by": "lp-launch",
+      "completed_at": "2026-12-06T10:14:15Z",
+      "completion_summary": "src/lp_generator/ (loader/compliance_check/content_data/assets/html_renderer/markdown_renderer/generator/build CLI) 実装、lp_dist/ (ポータル・aga・hair_removal・skincare_d2c のHTML/CSS/UTM-JS/note Markdown) 生成、PR表記・デメリット/副作用・自由診療・FAQ・UTM引き継ぎ・コンプラ自己監査を tests/test_lp_generator.py 13件全PASSで確認。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:15:28Z",
+      "last_test_cmd": "python -m unittest tests.test_lp_generator"
+    },
+    {
+      "id": 8,
+      "file": "008_approval_dashboard.md",
+      "title": "Human-Approval Web管理ダッシュボード（30秒承認UI・コンプラ監視・Meta Muse連携パネル・KPI・API設定状態・Issueビュー）実装",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:web-lp",
+      "labels": [
+        "P0",
+        "area:web-lp",
+        "claimed:web-dashboard",
+        "status:done"
+      ],
+      "blocked_by": [
+        1
+      ],
+      "claimed_by": "web-dashboard",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:26:19Z",
+      "claimed_at": "2026-12-06T10:05:21Z",
+      "completed_by": "web-dashboard",
+      "completed_at": "2026-12-06T10:21:31Z",
+      "completion_summary": "Human-Approval Web管理ダッシュボード実装完了（src/web_dashboard/ 7ファイル・6機能ビュー・REST API・Meta Museワンクリックコピー＆ステータス更新・ライブ薬機法/景表法チェッカー・コンプラ未通過ハードブロック・完全シークレットマスク・パストラバーサル拒否・lp_distプレビュー配信）。tests/test_web_dashboard.py 12/12 PASS、実リポ data/draft_posts.json(18件)＋lp_dist(7件)疎通確認済。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:26:19Z",
+      "last_test_cmd": "python -m unittest tests.test_web_dashboard"
+    },
+    {
+      "id": 9,
+      "file": "009_phase1_launch_kit.md",
+      "title": "Phase 1 立ち上げ実行キット一式（ASP登録ドラフト・SNSプロフ・提携申請文・Meta Muse接続ガイド・X/Gemini API設定手順）作成",
+      "priority": "P1",
+      "status": "done",
+      "area": "area:web-lp",
+      "labels": [
+        "P1",
+        "area:web-lp",
+        "claimed:lp-launch",
+        "status:done"
+      ],
+      "blocked_by": [
+        1
+      ],
+      "claimed_by": "lp-launch",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:20:04Z",
+      "claimed_at": "2026-12-06T10:14:25Z",
+      "completed_by": "lp-launch",
+      "completed_at": "2026-12-06T10:19:01Z",
+      "completion_summary": "docs/phase1_launch/ 一式7ファイル（README, 01承認リクエスト6件, 02 ASP4社登録パック, 03 X/Threadsプロフ＆固定ポスト各3案, 04 AGAトップ5選定＆提携申請文, 05 Meta Muse×Threads連携ガイド, 06 X API v2/Gemini API設定ガイド）作成、tests/test_lp_generator.py へコンプラ・シークレット非漏洩・設定整合テスト6件追加し計19/19 PASS確認。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:20:04Z",
+      "last_test_cmd": "python -m unittest tests.test_lp_generator"
+    },
+    {
+      "id": 10,
+      "file": "010_qa_core_review.md",
+      "title": "コアパイプライン・コンプラガードレール・外部連携アダプターの専任レビュー＆単体/統合テスト検証",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:qa",
+      "labels": [
+        "P0",
+        "area:qa",
+        "claimed:reviewer",
+        "status:done"
+      ],
+      "blocked_by": [
+        6
+      ],
+      "claimed_by": "reviewer",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:46:17Z",
+      "claimed_at": "2026-12-06T10:40:40Z",
+      "completed_by": "reviewer",
+      "completed_at": "2026-12-06T10:45:24Z",
+      "completion_summary": "tests/test_e2e_core_audit.py(17テストメソッド)とdocs/reviews/review_010.mdを作成。コンプラ全カテゴリ/境界値/最大2回リライト/PII・シークレット赤塗り/4層ハードブロック/Gemini・X v2・Meta Muse 4モード＆MCP実stdio/CLIシークレット保護/全3プロファイル＆特単閾値境界を監査し全57/57 PASS。プロダクションコード無変更。",
+      "reviewed_by": "ops-infra",
+      "landed_at": "2026-12-06T10:46:17Z",
+      "last_test_cmd": "python -m unittest tests.test_e2e_core_audit tests.test_core_research tests.test_core_compliance tests.test_core_planner tests.test_core_integrations tests.test_core_pipeline"
+    },
+    {
+      "id": 11,
+      "file": "011_qa_web_lp_audit.md",
+      "title": "Webダッシュボード・比較LP・Phase1ドラフトのE2E/UIスイープ・コンプラ監査・ドキュメント整合検証",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:qa",
+      "labels": [
+        "P0",
+        "area:qa",
+        "claimed:reviewer",
+        "status:done"
+      ],
+      "blocked_by": [
+        7,
+        8,
+        9
+      ],
+      "claimed_by": "reviewer",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:30:55Z",
+      "claimed_at": "2026-12-06T10:26:33Z",
+      "completed_by": "reviewer",
+      "completed_at": "2026-12-06T10:29:29Z",
+      "completion_summary": "tests/test_e2e_web_audit.py および docs/reviews/review_011.md 作成。Webダッシュボード(実lp_dist+実ComplianceEngine出力6ビューHTTP E2E)・比較LP全9ファイル・Phase1実行キット全7ファイルのコンプラ/PR表記/シークレット非露出/パストラバーサル/.env整合検証 全36/36 PASS。",
+      "reviewed_by": "ops-infra",
+      "landed_at": "2026-12-06T10:30:55Z",
+      "last_test_cmd": "python -m unittest tests.test_e2e_web_audit tests.test_lp_generator tests.test_web_dashboard"
+    },
+    {
+      "id": 12,
+      "file": "012_qa_final_e2e_land.md",
+      "title": "全システム結合エンドツーエンド検証＆最終 land.py 統合・運用開始チェック",
+      "priority": "P1",
+      "status": "done",
+      "area": "area:qa",
+      "labels": [
+        "P1",
+        "area:qa",
+        "claimed:reviewer",
+        "status:done"
+      ],
+      "blocked_by": [
+        10,
+        11
+      ],
+      "claimed_by": "reviewer",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T09:55:00Z",
+      "updated_at": "2026-12-06T10:57:49Z",
+      "claimed_at": "2026-12-06T10:46:43Z",
+      "completed_by": "reviewer",
+      "completed_at": "2026-12-06T10:56:48Z",
+      "completion_summary": "tests/test_e2e_full_system.pyとdocs/reviews/review_012.mdを作成。aga・hair_removal両プロファイルでModule1-5・実HTTPダッシュボード承認ゲート・比較LP/note・Meta Muse状態遷移/MCPインサイト・KPI/特単交渉・シークレット非露出/パストラバーサルを一気通貫検証（途中で実結合バグ#13および#14を検出・起票・解消済）。全テスト99/99 PASS、gh_sync --dry-run exit 0、ツリークリーンを確認。",
+      "reviewed_by": "ops-infra",
+      "landed_at": "2026-12-06T10:57:49Z",
+      "last_test_cmd": "python -m unittest discover -s tests"
+    },
+    {
+      "id": 13,
+      "file": "013_fix_escalation_approval_dedup.md",
+      "title": "PipelineRunner.step_review のエスカレーション承認リクエストID二重生成を解消（escalations.json と approvals.json のID統一）",
+      "priority": "P1",
+      "status": "done",
+      "area": "area:core",
+      "labels": [
+        "P1",
+        "area:core",
+        "bug",
+        "integration",
+        "claimed:core-engine",
+        "status:done"
+      ],
+      "blocked_by": [],
+      "claimed_by": "core-engine",
+      "created_by": "reviewer",
+      "created_at": "2026-12-06T10:49:38Z",
+      "updated_at": "2026-12-06T10:52:56Z",
+      "claimed_at": "2026-12-06T10:50:03Z",
+      "completed_by": "core-engine",
+      "completed_at": "2026-12-06T10:51:50Z",
+      "completion_summary": "PipelineRunner.step_reviewでbatch.escalation_requestsのrequest_idを1対1再利用しescalations.json/approvals.json/approval_requests.json間でID統一（二重生成解消）。compliance.pyのescalated_postsへrequest_id反映・approval.pyのdecide同期をescalations.jsonまで拡張し、tests/test_core_pipeline.pyにDashboardStore非重複＆Reject同期回帰テスト追加（コア+E2E監査 58/58 PASS）。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:52:56Z",
+      "last_test_cmd": "python -m unittest tests.test_core_research tests.test_core_compliance tests.test_core_planner tests.test_core_integrations tests.test_core_pipeline tests.test_e2e_core_audit"
+    },
+    {
+      "id": 14,
+      "file": "014_fix_dashboard_issue_count_test.md",
+      "title": "tests/test_web_dashboard.py の Issue バックログ総数アサーションを issues/index.json 実件数連動へ修正",
+      "priority": "P1",
+      "status": "done",
+      "area": "area:web-lp",
+      "labels": [
+        "P1",
+        "area:web-lp",
+        "bug",
+        "test",
+        "claimed:web-dashboard",
+        "status:done"
+      ],
+      "blocked_by": [],
+      "claimed_by": "web-dashboard",
+      "created_by": "reviewer",
+      "created_at": "2026-12-06T10:53:08Z",
+      "updated_at": "2026-12-06T10:55:25Z",
+      "claimed_at": "2026-12-06T10:53:38Z",
+      "completed_by": "web-dashboard",
+      "completed_at": "2026-12-06T10:54:22Z",
+      "completion_summary": "tests/test_web_dashboard.py の Issue バックログ総数検証を issues/index.json の実件数連動（>= 12）へ修正完了。python -m unittest tests.test_web_dashboard tests.test_e2e_web_audit 17/17 PASS。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T10:55:25Z",
+      "last_test_cmd": "python -m unittest tests.test_web_dashboard tests.test_e2e_web_audit"
+    },
+    {
+      "id": 15,
+      "file": "015_update_specs_meta_muse_unified.md",
+      "title": "設計書・設定テンプレート（SPEC.md / AGENTS.md / README.md / .env.example）を Antigravity CLI × Meta Muse 一本化前提へ改訂",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:infra",
+      "labels": [
+        "P0",
+        "area:infra",
+        "claimed:ops-infra",
+        "status:done"
+      ],
+      "blocked_by": [],
+      "claimed_by": "ops-infra",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T11:20:42Z",
+      "updated_at": "2026-12-06T14:59:46Z",
+      "claimed_at": "2026-12-06T11:20:42Z",
+      "completed_by": "ops-infra",
+      "completed_at": "2026-12-06T11:23:01Z",
+      "completion_summary": "Issue #15/#16起票後、SPEC.md(v1.1.0)・AGENTS.md・README.md・.env.exampleをAntigravity CLI × Meta Muse一本化（X＋Threads両対応・.env/個別APIキー不要・既存APIアダプター任意オプション化・X本文URL禁止→夜リプライUTM＆Threadsプロフ誘導維持・実ディレクトリ構成最新化）へ改訂完了。discover -s testsは98/99 PASS（唯一の失敗はユーザー作業ディレクトリにgitignoredな.envが実在するためのtest_e2e_full_system.py:530の.exists()判定のみ、.envは未追跡）。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T14:59:46Z",
+      "last_test_cmd": "python -m unittest discover -s tests"
+    },
+    {
+      "id": 16,
+      "file": "016_update_phase1_docs_meta_muse_unified.md",
+      "title": "Phase 1 立ち上げ手順書（docs/phase1_launch/）を Meta Muse 一本化（X＋Threads）＆ Antigravity CLI 連携前提へ改訂",
+      "priority": "P0",
+      "status": "done",
+      "area": "area:web-lp",
+      "labels": [
+        "P0",
+        "area:web-lp",
+        "claimed:lp-launch",
+        "status:done"
+      ],
+      "blocked_by": [],
+      "claimed_by": "lp-launch",
+      "created_by": "ops-infra",
+      "created_at": "2026-12-06T11:20:42Z",
+      "updated_at": "2026-12-06T15:00:05Z",
+      "claimed_at": "2026-12-06T11:21:33Z",
+      "completed_by": "lp-launch",
+      "completed_at": "2026-12-06T14:58:07Z",
+      "completion_summary": "docs/phase1_launch/ 一式（README.md, 01_approval_requests_phase1.md, 05_meta_muse_threads_guide.md, 06_x_gemini_api_setup.md）を Antigravity CLI × Meta Muse 一本化（X＋Threads両対応・APIキー/.env原則不要）へ改訂し、X/Threads各Meta Muse実行プロンプト・作業ディレクトリ移動手順・任意オプション整理を反映。tests/test_lp_generator.py に新方針検証を追加し tests.test_lp_generator + tests.test_e2e_web_audit 23/23 PASS を確認。",
+      "reviewed_by": "reviewer",
+      "landed_at": "2026-12-06T15:00:05Z",
+      "last_test_cmd": "python -m unittest discover -s tests"
+    }
+  ]
+}

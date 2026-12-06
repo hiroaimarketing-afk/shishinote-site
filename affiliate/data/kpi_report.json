@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-06T10:35:21Z",
+  "profile": "aga",
+  "display_name": "AGA治療特化（オンラインAGAクリニック比較・検証）",
+  "data_source": "seed_simulation",
+  "analyzed_posts_count": 18,
+  "summary": {
+    "weekly_impressions": 97272,
+    "monthly_impressions": 389088,
+    "impressions": 389088,
+    "profile_visits": 4768,
+    "lp_visits": 592,
+    "asp_clicks": 144,
+    "weekly_conversions": 4,
+    "monthly_conversions": 16,
+    "conversions": 16,
+    "weekly_revenue_jpy": 68000,
+    "monthly_revenue_jpy": 272000,
+    "revenue_jpy": 272000,
+    "profile_visit_rate": 0.0123,
+    "lp_ctr_from_profile": 0.1242,
+    "asp_ctr_from_lp": 0.2432,
+    "cvr_from_asp_click": 0.1111
+  },
+  "targets_month3": {
+    "monthly_impressions": {
+      "min": 300000,
+      "max": 500000
+    },
+    "profile_visit_rate_min": 0.01,
+    "lp_ctr_from_profile": {
+      "min": 0.1,
+      "max": 0.15
+    },
+    "asp_ctr_from_lp": {
+      "min": 0.2,
+      "max": 0.3
+    },
+    "cvr_from_asp_click": {
+      "min": 0.05,
+      "max": 0.1
+    },
+    "monthly_conversions": {
+      "min": 3,
+      "max": 20
+    },
+    "monthly_revenue_jpy": {
+      "min": 50000,
+      "max": 300000
+    },
+    "special_unit_price_negotiation_threshold_cv": 10
+  },
+  "funnel_diagnostics": [
+    {
+      "metric": "monthly_impressions",
+      "label": "月間インプレッション（4週換算）",
+      "actual": 389088,
+      "target_min": 300000,
+      "achievement_pct": 129.7,
+      "status": "on_track",
+      "recommended_action": "X 1日3本＋Threads 1日3本の継続投稿と、勝ちフック型の横展開で露出を拡大する。"
+    },
+    {
+      "metric": "profile_visit_rate",
+      "label": "プロフィール遷移率",
+      "actual": 0.0123,
+      "target_min": 0.01,
+      "achievement_pct": 123.0,
+      "status": "on_track",
+      "recommended_action": "冒頭1行目のフック（損失回避・具体数値）を強化し、プロフィール文の専門性とPR表記の誠実さを磨く。"
+    },
+    {
+      "metric": "lp_ctr_from_profile",
+      "label": "LP遷移率（プロフ→LP）",
+      "actual": 0.1242,
+      "target_min": 0.1,
+      "achievement_pct": 124.2,
+      "status": "on_track",
+      "recommended_action": "固定ポストと夜セールス枠リプライの比較表メリット訴求・導線文言を改善する。"
+    },
+    {
+      "metric": "asp_ctr_from_lp",
+      "label": "ASPクリック率（LP→ASP）",
+      "actual": 0.2432,
+      "target_min": 0.2,
+      "achievement_pct": 121.6,
+      "status": "on_track",
+      "recommended_action": "比較LPのファーストビュー比較表・デメリット併記・CTAボタン配置を見直す。"
+    },
+    {
+      "metric": "cvr_from_asp_click",
+      "label": "CVR（ASPクリック→成約）",
+      "actual": 0.1111,
+      "target_min": 0.05,
+      "achievement_pct": 222.2,
+      "status": "on_track",
+      "recommended_action": "LP上で診察料・配送料・解約条件・副作用の事前不安を解消し、ミスマッチ送客を減らす。"
+    }
+  ],
+  "hook_performance": [
+    {
+      "hook_type": "loss_aversion",
+      "label": "損失回避型",
+      "post_count": 5,
+      "impressions": 32488,
+      "profile_visits": 462,
+      "lp_visits": 64,
+      "conversions": 1,
+      "profile_visit_rate": 0.0142,
+      "status": "winner"
+    },
+    {
+      "hook_type": "concrete_numbers",
+      "label": "具体数値・比較型",
+      "post_count": 5,
+      "impressions": 30016,
+      "profile_visits": 384,
+      "lp_visits": 48,
+      "conversions": 0,
+      "profile_visit_rate": 0.0128,
+      "status": "strong"
+    },
+    {
+      "hook_type": "target_callout",
+      "label": "ターゲット名指し型",
+      "post_count": 4,
+      "impressions": 19080,
+      "profile_visits": 210,
+      "lp_visits": 24,
+      "conversions": 1,
+      "profile_visit_rate": 0.011,
+      "status": "strong"
+    },
+    {
+      "hook_type": "myth_busting",
+      "label": "常識否定型",
+      "post_count": 4,
+      "impressions": 15688,
+      "profile_visits": 136,
+      "lp_visits": 12,
+      "conversions": 2,
+      "profile_visit_rate": 0.0087,
+      "status": "improve"
+    }
+  ],
+  "category_performance": [
+    {
+      "category": "empathy_aruaru",
+      "label": "悩み共感・あるある",
+      "post_count": 5,
+      "impressions": 27616,
+      "profile_visits": 349,
+      "conversions": 1,
+      "profile_visit_rate": 0.0126
+    },
+    {
+      "category": "comparison_data_verification",
+      "label": "比較・データ・検証",
+      "post_count": 5,
+      "impressions": 27256,
+      "profile_visits": 331,
+      "conversions": 1,
+      "profile_visit_rate": 0.0121
+    },
+    {
+      "category": "failure_loss_avoidance",
+      "label": "失敗回避・損失回避",
+      "post_count": 4,
+      "impressions": 22516,
+      "profile_visits": 283,
+      "conversions": 1,
+      "profile_visit_rate": 0.0126
+    },
+    {
+      "category": "education_funnel_cta",
+      "label": "教育・導線誘導",
+      "post_count": 4,
+      "impressions": 19884,
+      "profile_visits": 229,
+      "conversions": 1,
+      "profile_visit_rate": 0.0115
+    }
+  ],
+  "winning_patterns": [
+    {
+      "hook_type": "loss_aversion",
+      "hook_label": "損失回避型",
+      "category": "empathy_aruaru",
+      "impressions": 13144,
+      "profile_visit_rate": 0.0142,
+      "conversions": 1
+    },
+    {
+      "hook_type": "target_callout",
+      "hook_label": "ターゲット名指し型",
+      "category": "education_funnel_cta",
+      "impressions": 9540,
+      "profile_visit_rate": 0.011,
+      "conversions": 1
+    },
+    {
+      "hook_type": "myth_busting",
+      "hook_label": "常識否定型",
+      "category": "comparison_data_verification",
+      "impressions": 4144,
+      "profile_visit_rate": 0.0087,
+      "conversions": 1
+    }
+  ],
+  "recommended_golden_ratio_weights": {
+    "empathy_aruaru": 0.35,
+    "comparison_data_verification": 0.3,
+    "failure_loss_avoidance": 0.2,
+    "education_funnel_cta": 0.15
+  },
+  "next_week_prompt_feedback": [
+    "最優秀フック「損失回避型」(プロフ遷移率 1.42%) を夜セールス枠および昼比較枠の1行目に優先採用する。",
+    "反応が弱い「常識否定型」(プロフ遷移率 0.87%) は具体数値や30〜40代の具体シーンを組み合わせて再検証する。",
+    "引き続き薬機法・景表法・ステマ規制（PR表記・デメリット/副作用/個人差併記）を100%遵守する。"
+  ],
+  "special_unit_price_negotiations": [
+    {
+      "offer_id": "aga_dmm_online",
+      "offer_name": "DMMオンラインクリニック（AGA診療）",
+      "asp_candidates": [
+        "A8.net",
+        "afb",
+        "アクセストレード",
+        "レントラックス"
+      ],
+      "monthly_cv": 12,
+      "threshold_cv": 10,
+      "requested_reward_jpy": 22000,
+      "status": "drafted_pending_human_approval"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# sns-affiliate-ops 依存パッケージ一覧
+# ------------------------------------------------------------------------------
+# 本プロジェクトは Windows PowerShell 5.1 / Python 3.11 環境で外部ツール（Node.js / gh CLI）
+# および外部 pip パッケージに依存せず、Python 3.11 標準ライブラリのみで完全動作する設計です。
+#
+# 使用する主な標準ライブラリ:
+# - urllib.request / http.server / http.client / json / hmac / hashlib
+# - dataclasses / pathlib / re / datetime / argparse / subprocess / unittest
+#
+# 追加パッケージが必要になった場合は SPEC.md で合意した上でここへ明記してください。

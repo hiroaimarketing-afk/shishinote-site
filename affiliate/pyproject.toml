@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sns-affiliate-ops"
+version = "0.1.0"
+description = "X・Threads向け高単価ASPアフィリエイト運用基盤（薬機法/景表法/ステマ規制ガードレール・Human-Approval・Meta Muse連携・Swarm Playbook準拠）"
+readme = "README.md"
+requires-python = ">=3.11"
+# Python 3.11 標準ライブラリのみで完結動作する設計（Node.js / gh CLI / 外部pipパッケージ非依存）
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "scripts*"]

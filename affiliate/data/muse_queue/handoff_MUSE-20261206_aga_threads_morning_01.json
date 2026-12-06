@@ -1,0 +1,34 @@
+{
+  "queue_id": "MUSE-20261206_aga_threads_morning_01",
+  "post_id": "20261206_aga_threads_morning_01",
+  "profile": "aga",
+  "slot": "morning",
+  "scheduled_at_jst": "2026-12-06T08:15:00+09:00",
+  "hook_type": "concrete_numbers",
+  "golden_ratio_category": "empathy_aruaru",
+  "status": "queued",
+  "bridge_mode": "queue",
+  "compliance_status": "passed",
+  "approval_status": "approved",
+  "compliance_badge": "PASS (rewrites=0 / approval=approved / PR・デメリット確認済)",
+  "threads_body": "主要5社のオンラインAGA診療を「対応時間・診察料・配送料」の3軸で横並び比較した。\n\n正直、自分も最初は「30代後半から生え際・頭頂部が気になり始めたが通院する時間がない」でずっと後回しにしていました。\n\nでも調べてみて一番大事だったのは、オンライン診療の対応時間帯（早朝・深夜・土日可否）を先に確認すること。\n\nもちろん効果や副作用には個人差があるし、対面でのマイクロスコープ診断や血液検査を希望する人には不向きみたいな注意点もある。\n\n同じ30〜40代で気になり始めた方、最初に引っかかるのって費用と副作用どっちですか？",
+  "hashtags": [
+    "#AGA治療",
+    "#オンライン診療"
+  ],
+  "utm_url": "https://example.com/aga-guide?utm_source=threads&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_threads_morning_01_concrete_numbers",
+  "utm_profile_note": "本文直リンク禁止。プロフィール固定リンク（https://example.com/aga-guide?utm_source=threads&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_threads_morning_01_concrete_numbers）へ自然誘導（プロフ欄に「プロモーション（PR）を含みます」明記）。",
+  "muse_instruction_prompt": "【Meta Muse 実行指示（承認済み Threads 投稿）】\n1. 対象ジャンル: AGA治療特化（オンラインAGAクリニック比較・検証）\n2. 投稿予定時刻: 2026-12-06T08:15:00+09:00（枠: morning / フック型: concrete_numbers）\n3. 厳守ルール: 以下のコンプラ審査通過・人間承認済み本文を改変せず投稿してください。効果断定・根拠なきNo.1・過度な絵文字・本文へのURL直貼りの追記は禁止です。\n4. 導線・UTM設計: 本文直リンク禁止。プロフィール固定リンク（https://example.com/aga-guide?utm_source=threads&utm_medium=social&utm_campaign=aga_202612&utm_content=20261206_aga_threads_morning_01_concrete_numbers）へ自然誘導（プロフ欄に「プロモーション（PR）を含みます」明記）。\n5. 投稿後アクション: 公開URLおよび24時間後のインプレッション・返信数・プロフ遷移数を報告してください。",
+  "weekly_insight_prompt": "【Meta Muse 週次Threadsインサイト分析依頼】\n- 対象ジャンル: AGA治療特化（オンラインAGAクリニック比較・検証）\n- 依頼内容:\n  1. 直近7日間の Threads 投稿（朝/昼/夜）について、インプレッション・返信数・プロフィール遷移率を比較分析してください。\n  2. 冒頭フック4型（損失回避 / 具体数値 / 常識否定 / ターゲット名指し）のうち、最も共感・返信が伸びた切り口を上位2つ抽出してください。\n  3. 薬機法・景品表示法・医療広告ガイドライン・ステマ規制（PR表記・デメリット併記）を厳守したまま、翌週の会話調ネタ案を3本提案してください。\n- 直近KPIサマリー:\n{}",
+  "brainstorm_prompt": "【Meta Muse Threads 企画壁打ちプロンプト】\n- 対象アカウント: AGA治療特化（オンラインAGAクリニック比較・検証）（30〜45歳男性向け・検証オタク先輩トーン）\n- 現在の主要ペイン:\n  - 30代後半から生え際・頭頂部が気になり始めたが通院する時間がない\n  - オンラインAGAクリニックが多すぎて料金・総額・解約条件の違いが分からない\n  - フィナステリドやミノキシジルの副作用（初期脱毛・性欲減退等）やリスクが不安\n  - 市販の育毛剤と医療機関の処方薬の違いが曖昧で無駄遣いを避けたい\n  - 対面クリニックでの高額ローン勧誘や営業トークに警戒心がある\n- 相談したいこと:\n  - 上記ペインをThreads向けに「独り言・実体験・軽い問いかけ」形式へ落とし込む切り口を3案ください。\n  - 禁止事項: 効果の断定・根拠なきNo.1・恐怖煽り・本文へのURL直貼り・過度な絵文字。\n  - 必須事項: デメリット・副作用・個人差への冷静な言及、誘導時はプロフ欄（PR表記済）への自然案内。",
+  "published_url": "",
+  "created_at": "2026-12-06T10:35:21Z",
+  "updated_at": "2026-12-06T10:35:21Z",
+  "status_history": [
+    {
+      "timestamp": "2026-12-06T10:35:21Z",
+      "status": "queued",
+      "note": "enqueued via queue"
+    }
+  ]
+}

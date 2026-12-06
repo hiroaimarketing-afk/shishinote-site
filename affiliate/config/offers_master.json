@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0.0",
+  "pricing_notice": "以下に記載の料金目安・報酬単価・成果地点・SNS規約は設計・検証用の参考プレースホルダーです。実際の公開・運用前に必ず各クリニック公式サイトおよび各ASP管理画面の最新料金・最新禁止事項を確認・更新してください。",
+  "offers": [
+    {
+      "offer_id": "aga_dmm_online",
+      "genre": "aga",
+      "name": "DMMオンラインクリニック（AGA診療）",
+      "provider_type": "online_clinic",
+      "asp_candidates": ["A8.net", "afb", "アクセストレード", "レントラックス"],
+      "conversion_point": "無料オンライン診療予約完了＋初回処方（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 12000,
+        "max": 22000,
+        "note": "参考目安・ASPおよび特別単価条件により変動"
+      },
+      "price_placeholder": "予防プラン月額目安: 約2,000円〜（まとめ買いプラン等・要公式確認）",
+      "consultation_fee_placeholder": "診察料: 0円目安（配送料別途・要公式確認）",
+      "online_available": true,
+      "strengths": [
+        "24時間オンライン診療に対応しており、平日忙しい30〜40代会社員でも予約しやすい",
+        "単月購入かららくらく定期便（まとめ買い）までプラン選択肢が広い",
+        "診察料が無料のため、まず医師に進行度と適薬を相談するハードルが低い"
+      ],
+      "cons_and_risks": [
+        "対面でのマイクロスコープ診断や血液検査を希望する人には不向き",
+        "配送料が都度かかる点と、最安単価は長期まとめ買い適用時である点に注意",
+        "フィナステリド・ミノキシジル等には初期脱毛・性欲減退・動悸等の副作用リスクがある"
+      ],
+      "not_recommended_for": [
+        "必ず対面診察や院内での血液検査を受けたい人",
+        "単月ごとに極限の安さだけを求める人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["絶対に生える", "業界最安", "100%発毛", "DMMが公式推奨", "副作用なし"],
+        "required_disclaimers": [
+          "自由診療・要公式料金確認",
+          "効果・副作用には個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/aga_dmm_online",
+      "lp_anchor": "dmm-online-aga",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "aga_clinic_for",
+      "genre": "aga",
+      "name": "クリニックフォア（オンラインAGA診療）",
+      "provider_type": "online_and_offline_clinic",
+      "asp_candidates": ["A8.net", "afb", "アクセストレード", "レントラックス"],
+      "conversion_point": "無料オンライン診療予約・初回決済完了（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 12000,
+        "max": 25000,
+        "note": "参考目安・ASPおよびキャンペーンにより変動"
+      },
+      "price_placeholder": "予防プラン初回/定期目安: 約1,700円〜4,000円台（クーポン条件等・要公式確認）",
+      "consultation_fee_placeholder": "診察料: 処方ありで0円目安（処方なし時は診察料発生の場合あり・要公式確認）",
+      "online_available": true,
+      "strengths": [
+        "オンライン診療実績が豊富で、都内等に対面クリニックもあるため安心感を重視する層に合う",
+        "定期配送の休止・解約がマイページから手続きしやすい",
+        "全額返金制度など初回ハードルを下げる条件が用意されている（適用条件は要公式確認）"
+      ],
+      "cons_and_risks": [
+        "薬の処方がない相談のみの場合は診察料が発生するケースがある",
+        "初回割引やクーポン価格と2ヶ月目以降の通常価格の差を事前に確認する必要がある",
+        "処方薬には初期脱毛・肝機能影響・むくみ等の副作用リスクがあり個人差がある"
+      ],
+      "not_recommended_for": [
+        "処方前提ではなく相談だけ完全無料で済ませたい人",
+        "配送料や2回目以降の通常価格を確認せず申し込みたい人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["絶対に生える", "必ず全額返金", "副作用ゼロ", "一番効く"],
+        "required_disclaimers": [
+          "自由診療・要公式料金/適用条件確認",
+          "効果・副作用には個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/aga_clinic_for",
+      "lp_anchor": "clinic-for-aga",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "aga_levcli",
+      "genre": "aga",
+      "name": "レバクリ（オンラインAGA診療）",
+      "provider_type": "online_clinic",
+      "asp_candidates": ["A8.net", "afb", "レントラックス"],
+      "conversion_point": "オンライン診察完了・初回処方（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 10000,
+        "max": 20000,
+        "note": "参考目安・ASPにより変動"
+      },
+      "price_placeholder": "育毛・発毛プラン目安: 月額1,300円〜（定期まとめ配送条件・要公式確認）",
+      "consultation_fee_placeholder": "初診料・診察料: 0円目安（配送料別途・要公式確認）",
+      "online_available": true,
+      "strengths": [
+        "予約から診察・処方までがオンライン完結でスピーディ（最短15分目安）",
+        "長期定期プランのコストパフォーマンスを重視する検討層に比較されやすい",
+        "診察料無料のため費用シミュレーションを聞きやすい"
+      ],
+      "cons_and_risks": [
+        "対面診療には非対応のため、直接頭皮を診てもらいたい人には合わない",
+        "割安な月額単価は12ヶ月・24ヶ月まとめ配送などの条件付きである点を確認必須",
+        "AGA治療薬には副作用リスクおよび効果の個人差がある"
+      ],
+      "not_recommended_for": [
+        "対面でマイクロスコープ診断や対面血液検査を希望する人",
+        "長期まとめ決済を避けたい人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["業界最安", "絶対に生える", "完全治癒"],
+        "required_disclaimers": [
+          "自由診療・要公式料金確認",
+          "効果・副作用には個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/aga_levcli",
+      "lp_anchor": "levcli-aga",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "aga_hair_clinic",
+      "genre": "aga",
+      "name": "AGAヘアクリニック",
+      "provider_type": "online_and_offline_clinic",
+      "asp_candidates": ["A8.net", "afb", "アクセストレード"],
+      "conversion_point": "無料カウンセリング・初診予約来院/オンライン完了（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 10000,
+        "max": 20000,
+        "note": "参考目安・ASP条件要確認"
+      },
+      "price_placeholder": "維持予防プラン目安: 初月1,800円〜 / 2ヶ月目以降数千円台〜（要公式確認）",
+      "consultation_fee_placeholder": "診察・カウンセリング料: 0円目安（血液検査は別途・要公式確認）",
+      "online_available": true,
+      "strengths": [
+        "AGA専門クリニックとして体調管理・副作用フォロー体制（毛髪診断士・医師）を重視",
+        "専用アプリでオンライン診療と対面診療を使い分け可能",
+        "都度払いベースで高額ローンを組みたくない層にも比較候補になりやすい"
+      ],
+      "cons_and_risks": [
+        "発毛実感プランなど複数薬併用時はオンライン専業の最安帯より月額が高くなる場合がある",
+        "対面院のエリアが限られるため地方在住者はオンライン前提となる",
+        "副作用リスク・効果の個人差があるため医師と定期確認が必要"
+      ],
+      "not_recommended_for": [
+        "とにかく月額単価の安さ最優先で選びたい人",
+        "地方で対面通院を希望する人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["絶対に生える", "100%安心", "最強AGA"],
+        "required_disclaimers": [
+          "自由診療・要公式料金確認",
+          "効果・副作用には個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/aga_hair_clinic",
+      "lp_anchor": "aga-hair-clinic",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "aga_gorilla_clinic",
+      "genre": "aga",
+      "name": "ゴリラクリニック（AGA治療）",
+      "provider_type": "offline_men_clinic",
+      "asp_candidates": ["A8.net", "afb", "レントラックス"],
+      "conversion_point": "無料カウンセリング予約・来院完了（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 12000,
+        "max": 25000,
+        "note": "参考目安・ASP条件要確認"
+      },
+      "price_placeholder": "内服プラン目安: 初回トライアル/月額数千円〜（プラン別・要公式確認）",
+      "consultation_fee_placeholder": "カウンセリング・初診料: 0円目安（要公式確認）",
+      "online_available": false,
+      "strengths": [
+        "男性専門の総合美容クリニックで、対面での頭皮診断・注入治療等も選択肢に入る",
+        "通院環境が男性専用のため、女性患者と顔を合わせる抵抗感がない",
+        "トライアル設定があり、対面で納得してから継続判断したい層に合う"
+      ],
+      "cons_and_risks": [
+        "通院が必要なため、地方在住者や多忙で移動時間を割けない人には不向き",
+        "注入治療などを追加するとオンライン専業の内服のみより総額が高くなりやすい",
+        "治療薬・施術には副作用リスクや個人差がある"
+      ],
+      "not_recommended_for": [
+        "完全オンライン完結を希望する人",
+        "内服薬のみを低コストで継続したい人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["絶対に生える", "業界最安", "完全保証"],
+        "required_disclaimers": [
+          "自由診療・要公式料金確認",
+          "効果・副作用には個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/aga_gorilla_clinic",
+      "lp_anchor": "gorilla-clinic-aga",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "hr_gorilla_clinic",
+      "genre": "hair_removal",
+      "name": "ゴリラクリニック（メンズ医療脱毛）",
+      "provider_type": "offline_men_clinic",
+      "asp_candidates": ["A8.net", "afb", "レントラックス"],
+      "conversion_point": "無料カウンセリング予約・来院完了（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 15000,
+        "max": 30000,
+        "note": "参考目安・ASP条件要確認"
+      },
+      "price_placeholder": "ヒゲ脱毛スタートプラン/6回コース目安: 公式最新料金要確認",
+      "consultation_fee_placeholder": "カウンセリング料: 0円目安（麻酔代別途・要公式確認）",
+      "online_available": false,
+      "strengths": [
+        "男性専門クリニックでヤグレーザーを含む複数機種を導入し、濃いヒゲにも対応しやすい",
+        "笑気麻酔・麻酔クリームなど痛みに配慮した選択肢がある（有料・要確認）",
+        "全国主要都市に展開し、男性専用空間で通いやすい"
+      ],
+      "cons_and_risks": [
+        "土日祝・夕方枠は混雑しやすく予約調整が必要",
+        "ヤグレーザーは痛みが強く、麻酔代を含めた総額試算が必要",
+        "硬毛化・赤み・毛嚢炎などのリスクがあり、必要回数には個人差がある"
+      ],
+      "not_recommended_for": [
+        "最安価格だけでクリニックを決めたい人",
+        "近隣に院がないエリアに住んでいる人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["100%ツルツル", "永久に生えない保証", "全く痛くない"],
+        "required_disclaimers": [
+          "自由診療・要公式料金確認",
+          "回数・痛み・肌リスクには個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/hr_gorilla_clinic",
+      "lp_anchor": "gorilla-clinic-hr",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "hr_mens_rize",
+      "genre": "hair_removal",
+      "name": "メンズリゼ（メンズ医療脱毛）",
+      "provider_type": "offline_men_clinic",
+      "asp_candidates": ["A8.net", "afb", "アクセストレード"],
+      "conversion_point": "無料カウンセリング予約・来院完了（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 12000,
+        "max": 25000,
+        "note": "参考目安・ASP条件要確認"
+      },
+      "price_placeholder": "ヒゲ脱毛5回コース目安: 公式最新料金要確認",
+      "consultation_fee_placeholder": "カウンセリング・キャンセル料等: 0円目安（麻酔代別途・要公式確認）",
+      "online_available": false,
+      "strengths": [
+        "予約キャンセル料・剃毛料・増毛硬毛化時の再照射保証など追加費用の少なさが特徴（条件要確認）",
+        "コース有効期限が長く設定されており、多忙な会社員でも消化しやすい",
+        "複数種類のレーザー機種を使い分けて照射する体制"
+      ],
+      "cons_and_risks": [
+        "照射機種を毎回自分で指定できない場合がある",
+        "麻酔を利用する場合は都度費用がかかる",
+        "効果実感までの回数や痛み・肌トラブルリスクには個人差がある"
+      ],
+      "not_recommended_for": [
+        "毎回必ず自分でレーザー機種を指定したい人",
+        "コース終了後の大幅割引単価を重視しない人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["100%ツルツル", "業界最安", "痛みゼロ"],
+        "required_disclaimers": [
+          "自由診療・要公式料金確認",
+          "回数・痛み・肌リスクには個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/hr_mens_rize",
+      "lp_anchor": "mens-rize-hr",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "hr_shonan_beauty",
+      "genre": "hair_removal",
+      "name": "湘南美容クリニック（メンズ医療脱毛）",
+      "provider_type": "offline_general_clinic",
+      "asp_candidates": ["A8.net", "afb", "アクセストレード"],
+      "conversion_point": "無料カウンセリング予約・来院完了（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 10000,
+        "max": 20000,
+        "note": "参考目安・ASP条件要確認"
+      },
+      "price_placeholder": "ヒゲ3部位6回コース目安: 公式最新料金要確認",
+      "consultation_fee_placeholder": "カウンセリング料: 0円目安（麻酔代別途・要公式確認）",
+      "online_available": false,
+      "strengths": [
+        "全国に院数が非常に多く、転勤や出張が多い会社員でも院移動しやすい",
+        "ヒゲ脱毛のエントリー価格が抑えめで初回検証の候補になりやすい",
+        "コースの照射期限がない点が多忙なビジネスパーソンにメリット"
+      ],
+      "cons_and_risks": [
+        "女性患者も同じ待合室を利用する院が多く、男性専用空間を求める人には不向き",
+        "人気院・土日枠は予約が混み合う場合がある",
+        "痛み・赤み・毛嚢炎のリスクおよび必要回数には個人差がある"
+      ],
+      "not_recommended_for": [
+        "男性専門の待合環境を強く希望する人",
+        "直前キャンセルが多い人（期限ルール要確認）"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["100%ツルツル", "絶対に生えてこない", "業界最安"],
+        "required_disclaimers": [
+          "自由診療・要公式料金確認",
+          "回数・痛み・肌リスクには個人差あり"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/hr_shonan_beauty",
+      "lp_anchor": "sbc-mens-hr",
+      "status": "active_placeholder"
+    },
+    {
+      "offer_id": "sc_mens_d2c_sample",
+      "genre": "skincare_d2c",
+      "name": "メンズエイジングケアD2C（設定切替検証用サンプル）",
+      "provider_type": "d2c_skincare",
+      "asp_candidates": ["A8.net", "afb", "アクセストレード"],
+      "conversion_point": "初回定期トライアル購入完了（要ASP規約確認）",
+      "estimated_reward_jpy": {
+        "min": 3500,
+        "max": 8500,
+        "note": "参考目安・D2C案件選定時に実案件へ差し替え"
+      },
+      "price_placeholder": "初回目安: 約1,980円 / 2回目以降約4,000円台（要公式確認）",
+      "consultation_fee_placeholder": "該当なし（定期解約条件・回数縛り要確認）",
+      "online_available": true,
+      "strengths": [
+        "洗顔＋オールインワンの2ステップで30〜40代多忙男性でも継続しやすい",
+        "保湿成分と低刺激設計に着目した日常ケア枠として提案可能"
+      ],
+      "cons_and_risks": [
+        "化粧品は医薬品ではないため、シミ消しやシワ改善の断定訴求は薬機法上NG",
+        "定期コースの2回目以降価格と解約締切日（次回発送〇日前等）を要確認"
+      ],
+      "not_recommended_for": [
+        "定期購入の管理が面倒な人",
+        "皮膚科治療レベルの即効性を求める人"
+      ],
+      "sns_policy": {
+        "x_allowed": true,
+        "threads_allowed": true,
+        "direct_link_in_post_allowed": false,
+        "lp_interstitial_required": true,
+        "pr_disclosure_required": true,
+        "ng_keywords": ["シミが消える", "シワが完全に治る", "若返る", "肌細胞が再生"],
+        "required_disclaimers": [
+          "化粧品・使用感には個人差あり",
+          "定期購入条件は公式サイト要確認"
+        ]
+      },
+      "affiliate_url_placeholder": "https://example.com/asp/placeholder/sc_mens_d2c_sample",
+      "lp_anchor": "mens-d2c-sample",
+      "status": "placeholder_template"
+    }
+  ]
+}

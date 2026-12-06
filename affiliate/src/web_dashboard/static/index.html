@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>SNS Affiliate Ops — Human-Approval 管理ダッシュボード</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">メインコンテンツへ移動</a>
+
+  <div class="app-shell">
+    <!-- 左サイドバーナビゲーション -->
+    <aside class="sidebar" aria-label="ダッシュボード機能メニュー">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">AO</div>
+        <div class="brand-text">
+          <div class="brand-title">SNS Affiliate Ops</div>
+          <div class="brand-sub">Human-Approval Console</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="メインビュー切替">
+        <button type="button" class="nav-item is-active" data-view="approvals" aria-current="page">
+          <span class="nav-key" aria-hidden="true">1</span>
+          <span class="nav-label">30秒 承認ゲート</span>
+          <span class="nav-badge" id="badge-approvals">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="compliance">
+          <span class="nav-key" aria-hidden="true">2</span>
+          <span class="nav-label">コンプラ審査モニター</span>
+          <span class="nav-badge badge-danger" id="badge-compliance">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="muse">
+          <span class="nav-key" aria-hidden="true">3</span>
+          <span class="nav-label">Meta Muse × Threads</span>
+          <span class="nav-badge badge-accent" id="badge-muse">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="kpi">
+          <span class="nav-key" aria-hidden="true">4</span>
+          <span class="nav-label">KPI ファネル＆収益</span>
+        </button>
+        <button type="button" class="nav-item" data-view="integrations">
+          <span class="nav-key" aria-hidden="true">5</span>
+          <span class="nav-label">API 接続＆安全診断</span>
+        </button>
+        <button type="button" class="nav-item" data-view="issues">
+          <span class="nav-key" aria-hidden="true">6</span>
+          <span class="nav-label">Swarm Issue バックログ</span>
+          <span class="nav-badge" id="badge-issues">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="guardrail-chip">
+          <span class="status-dot dot-ok" aria-hidden="true"></span>
+          <span>ハードガードレール有効</span>
+        </div>
+        <div class="sidebar-lp" id="sidebar-lp-box">
+          <div class="sidebar-lp-title">比較LP プレビュー</div>
+          <div class="sidebar-lp-links" id="sidebar-lp-links">読み込み中...</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 右メインエリア -->
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="pill-group" id="topbar-pills">
+            <span class="meta-pill" id="pill-profile">プロファイル: ...</span>
+            <span class="meta-pill pill-safe" id="pill-dryrun">DRY_RUN: 確認中</span>
+            <span class="meta-pill pill-accent" id="pill-muse">Meta Muse: ...</span>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-refresh" title="最新データを再読み込み (Shift+R)">
+            再読み込み
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-theme" title="ライト/ダーク切替 (t)">
+            テーマ切替
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-shortcuts" title="キーボードショートカット (?)">
+            ?
+          </button>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <!-- ① 30秒 Human-Approval 承認ゲート -->
+        <section class="view-section is-active" id="view-approvals" aria-labelledby="heading-approvals">
+          <div class="section-header">
+            <div>
+              <h1 id="heading-approvals">30秒 Human-Approval 承認ゲート</h1>
+              <p class="section-desc">
+                Agent-Led / Human-Approval 原則に基づき、配信・公開前の最終確認を30秒以内に判断します。
+                コンプラ未通過（escalated / violation）の投稿は自動公開がハードブロックされます。
+              </p>
+            </div>
+            <div class="source-tag" id="approvals-source-tag">読み込み中...</div>
+          </div>
+
+          <div class="kpi-strip" id="approvals-summary"></div>
+
+          <div class="toolbar">
+            <div class="filter-group" role="group" aria-label="承認ステータスフィルタ" id="approval-status-filters">
+              <button type="button" class="chip is-active" data-status="all">すべて</button>
+              <button type="button" class="chip" data-status="pending">承認待ち</button>
+              <button type="button" class="chip" data-status="approved">承認済み</button>
+              <button type="button" class="chip" data-status="request_changes">修正依頼</button>
+              <button type="button" class="chip" data-status="rejected">差し戻し</button>
+            </div>
+            <div class="filter-group" role="group" aria-label="媒体フィルタ" id="approval-platform-filters">
+              <button type="button" class="chip is-active" data-platform="all">全媒体</button>
+              <button type="button" class="chip" data-platform="x">X</button>
+              <button type="button" class="chip" data-platform="threads">Threads</button>
+            </div>
+          </div>
+
+          <div class="card-stack" id="approvals-list"></div>
+        </section>
+
+        <!-- ② コンプライアンス審査モニター -->
+        <section class="view-section" id="view-compliance" aria-labelledby="heading-compliance" hidden>
+          <div class="section-header">
+            <div>
+              <h1 id="heading-compliance">コンプライアンス審査モニター</h1>
+              <p class="section-desc">
+                薬機法・景品表示法・医療広告ガイドライン・ステマ規制・案件別SNS規約の自動審査ログ、リライト前後差分、およびリアルタイム審査チェッカー。
+              </p>
+            </div>
+            <div class="source-tag" id="compliance-source-tag">読み込み中...</div>
+          </div>
+
+          <div class="kpi-strip" id="compliance-summary"></div>
+
+          <div class="two-col-grid">
+            <!-- ライブコンプラチェッカー -->
+            <article class="panel-card">
+              <div class="panel-header">
+                <h2>リアルタイム薬機法・景表法チェッカー</h2>
+                <span class="tag tag-info">POST /api/compliance/check</span>
+              </div>
+              <p class="panel-note">
+                任意の投稿案を入力し、<code>config/compliance_rules.json</code> に照らして即座にNG検出・最大2回自動リライト・エスカレーション判定を実行できます。
+              </p>
+
+              <div class="preset-row" id="checker-presets">
+                <span class="preset-label">テスト例文:</span>
+                <button type="button" class="chip chip-sm" data-preset="clean">OK例（論理比較＋個人差）</button>
+                <button type="button" class="chip chip-sm" data-preset="rewritable">NG例（絶対生える＋業界最安）</button>
+                <button type="button" class="chip chip-sm" data-preset="critical">重大違反（診断断定＋直URL＋PR欠落）</button>
+              </div>
+
+              <form id="compliance-check-form" class="checker-form">
+                <div class="form-row-inline">
+                  <label class="field">
+                    <span>対象媒体</span>
+                    <select id="check-platform" name="platform">
+                      <option value="x">X (本文URL禁止 / 280字)</option>
+                      <option value="threads">Threads (会話調 / 500字)</option>
+                      <option value="lp">比較LP / note</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>対象案件（任意・案件別NG照合）</span>
+                    <select id="check-offer" name="offer_id">
+                      <option value="">指定なし（一般法規のみ）</option>
+                    </select>
+                  </label>
+                </div>
+
+                <label class="field">
+                  <span>審査対象テキスト</span>
+                  <textarea id="check-text" name="text" rows="5" required placeholder="ここに投稿案を入力してください..."></textarea>
+                </label>
+
+                <label class="field">
+                  <span>リプライ欄テキスト（任意・X夜セールス誘導時の #PR 判定用）</span>
+                  <input id="check-reply" name="reply_body" type="text" placeholder="例: 詳細比較はこちら（#PR）: https://example.com/aga-guide?utm_source=x">
+                </label>
+
+                <div class="form-checks">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="check-sales" name="is_sales_post">
+                    <span>セールス・案件誘導投稿（PR表記必須チェックを有効化）</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="check-rewrite" name="auto_rewrite" checked>
+                    <span>自動リライトを試行（最大2回）</span>
+                  </label>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">今すぐコンプラ審査を実行</button>
+                  <button type="button" class="btn btn-ghost" id="btn-clear-check">クリア</button>
+                </div>
+              </form>
+
+              <div id="compliance-check-result" class="checker-result" aria-live="polite"></div>
+            </article>
+
+            <!-- NGカテゴリ内訳 & 適用ルール -->
+            <article class="panel-card">
+              <div class="panel-header">
+                <h2>NG検出カテゴリ分布</h2>
+                <span class="tag" id="rules-count-tag">ルール読込中</span>
+              </div>
+              <div id="compliance-category-chart" class="bar-chart"></div>
+              <details class="details-block">
+                <summary>適用中コンプラ辞書一覧（compliance_rules.json）</summary>
+                <div id="compliance-rules-list" class="rules-list"></div>
+              </details>
+            </article>
+          </div>
+
+          <div class="subsection-header">
+            <h2>審査ログ・自動リライト差分・エスカレーション一覧</h2>
+          </div>
+          <div class="card-stack" id="compliance-items-list"></div>
+        </section>
+
+        <!-- ③ Meta Muse × Threads ブリッジパネル -->
+        <section class="view-section" id="view-muse" aria-labelledby="heading-muse" hidden>
+          <div class="section-header">
+            <div>
+              <h1 id="heading-muse">Meta Muse × Threads ブリッジパネル</h1>
+              <p class="section-desc">
+                承認済み・コンプラ適合済みの Threads 投稿を、Meta Muse 向け構造化プロンプト付きでワンクリック引き渡し＆ステータス管理します。
+              </p>
+            </div>
+            <div class="source-tag" id="muse-source-tag">読み込み中...</div>
+          </div>
+
+          <div class="mode-grid" id="muse-modes-grid"></div>
+          <div class="kpi-strip" id="muse-summary"></div>
+
+          <div class="subsection-header">
+            <h2>承認済み Threads キュー（Meta Muse ハンドオフ対象）</h2>
+          </div>
+          <div class="card-stack" id="muse-queue-list"></div>
+
+          <article class="panel-card mt-lg">
+            <details class="details-block">
+              <summary>Meta Muse 向け MCP ツールスキーマ定義（muse.threads.*）を表示</summary>
+              <div class="code-toolbar">
+                <span class="panel-note">MCP / Webhook 自動連携モードで使用する JSON スキーマ</span>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-copy-mcp">MCPスキーマをコピー</button>
+              </div>
+              <pre class="code-block" id="muse-mcp-json"></pre>
+            </details>
+          </article>
+        </section>
+
+        <!-- ④ KPI ファネル＆収益ダッシュボード -->
+        <section class="view-section" id="view-kpi" aria-labelledby="heading-kpi" hidden>
+          <div class="section-header">
+            <div>
+              <h1 id="heading-kpi">KPI ファネル＆収益ダッシュボード</h1>
+              <p class="section-desc">
+                仕様書 10.1 の3ヶ月目KPI目標（月間インプ300k–500k、プロフ遷移1%↑、LP遷移10–15%、ASPクリック20–30%、CVR5–10%、月商5–30万円）に対する進捗とボトルネック診断。
+              </p>
+            </div>
+            <div class="kpi-mode-controls" id="kpi-mode-controls">
+              <button type="button" class="chip is-active" data-kpi-mode="auto">自動（実測/初期ゼロ）</button>
+              <button type="button" class="chip" data-kpi-mode="sample">2ヶ月目サンプル試算</button>
+            </div>
+          </div>
+
+          <div class="kpi-strip" id="kpi-headline"></div>
+
+          <div class="two-col-grid">
+            <article class="panel-card">
+              <div class="panel-header">
+                <h2>3ステップファネル達成率（SVG ビジュアル）</h2>
+                <span class="tag" id="kpi-source-label">読み込み中</span>
+              </div>
+              <div id="kpi-svg-container" class="svg-chart-wrap"></div>
+            </article>
+
+            <article class="panel-card">
+              <div class="panel-header">
+                <h2>ボトルネック自動診断＆改善アクション</h2>
+              </div>
+              <div id="kpi-bottlenecks" class="diagnostic-stack"></div>
+
+              <div class="subsection-header mt-md">
+                <h3>冒頭フック4型 パフォーマンス</h3>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table" id="kpi-hooks-table">
+                  <thead>
+                    <tr>
+                      <th>フック型</th>
+                      <th class="num">インプレッション</th>
+                      <th class="num">プロフ遷移率</th>
+                      <th>判定</th>
+                    </tr>
+                  </thead>
+                  <tbody id="kpi-hooks-tbody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ⑤ API 接続ステータス＆設定診断 -->
+        <section class="view-section" id="view-integrations" aria-labelledby="heading-integrations" hidden>
+          <div class="section-header">
+            <div>
+              <h1 id="heading-integrations">API 接続ステータス＆設定診断</h1>
+              <p class="section-desc">
+                Gemini API・X API v2・Meta Muse / Threads API の環境変数設定有無とドライラン状態を診断します。
+              </p>
+            </div>
+          </div>
+
+          <div class="security-banner" role="note">
+            <span class="security-banner-icon" aria-hidden="true">🔒</span>
+            <div>
+              <strong>シークレット完全マスク保護（ハードガードレール適用中）</strong>
+              <p>すべてのAPIキー・トークン・Webhookシークレットは「設定済み / 未設定」のみを判定し、実値・先頭末尾文字・文字列長をUIおよびAPIレスポンスへ一切返却しません。</p>
+            </div>
+          </div>
+
+          <div class="kpi-strip" id="integrations-runtime"></div>
+          <div class="card-stack" id="integrations-groups"></div>
+
+          <div class="two-col-grid mt-lg">
+            <article class="panel-card">
+              <div class="panel-header">
+                <h2>4大ハードガードレール稼働チェック</h2>
+              </div>
+              <div id="guardrails-list" class="guardrails-list"></div>
+            </article>
+            <article class="panel-card">
+              <div class="panel-header">
+                <h2>比較LP プレビュー配信状況</h2>
+              </div>
+              <div id="integrations-lp-panel"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ⑥ Swarm Issue バックログビュー -->
+        <section class="view-section" id="view-issues" aria-labelledby="heading-issues" hidden>
+          <div class="section-header">
+            <div>
+              <h1 id="heading-issues">Swarm Issue バックログビュー</h1>
+              <p class="section-desc">
+                <code>issues/index.json</code> を読み取り専用で可視化し、優先度（P0/P1/P2）・依存関係・着手可能（ready）状態・担当を一望します。
+              </p>
+            </div>
+            <div class="source-tag" id="issues-updated-tag">読み込み中...</div>
+          </div>
+
+          <div class="kpi-strip" id="issues-summary"></div>
+
+          <div class="progress-card">
+            <div class="progress-meta">
+              <span>プロジェクト完了進捗</span>
+              <strong id="issues-progress-pct">0%</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="issues-progress-bar"></div>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <div class="filter-group" role="group" aria-label="Issueフィルタ" id="issues-filters">
+              <button type="button" class="chip is-active" data-issue-filter="all">すべて</button>
+              <button type="button" class="chip" data-issue-filter="ready">着手可能 (Ready)</button>
+              <button type="button" class="chip" data-issue-filter="in_progress">作業中</button>
+              <button type="button" class="chip" data-issue-filter="in_review">レビュー待ち</button>
+              <button type="button" class="chip" data-issue-filter="done">完了 (Done)</button>
+              <button type="button" class="chip" data-issue-filter="P0">P0 のみ</button>
+            </div>
+          </div>
+
+          <div class="table-wrap panel-card">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>優先度</th>
+                  <th>タイトル / エリア</th>
+                  <th>状態</th>
+                  <th>担当 / レビュー</th>
+                  <th>依存関係</th>
+                </tr>
+              </thead>
+              <tbody id="issues-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- ネイティブ <dialog>: 差し戻し・修正依頼理由入力モーダル -->
+  <dialog id="dialog-reject" class="modal-dialog" aria-labelledby="dialog-reject-title">
+    <form id="reject-form" class="modal-box" method="dialog">
+      <div class="modal-header">
+        <h2 id="dialog-reject-title">差し戻し理由を入力してください（必須）</h2>
+        <button type="button" class="btn-icon" data-close-dialog="dialog-reject" aria-label="閉じる">✕</button>
+      </div>
+      <p class="modal-desc" id="dialog-reject-target"></p>
+      <label class="field">
+        <span>差し戻し・修正依頼の具体的な理由</span>
+        <textarea id="reject-reason-input" rows="4" required placeholder="例: 料金目安の「要公式確認」注記を追記してください / 表現が強すぎるためトーンをフラットに修正してください"></textarea>
+      </label>
+      <div class="modal-error" id="reject-error-msg" role="alert"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close-dialog="dialog-reject">キャンセル</button>
+        <button type="submit" class="btn btn-danger" id="reject-submit-btn">差し戻しを確定</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ネイティブ <dialog>: コンプラ未通過投稿の明示的リスク警告モーダル -->
+  <dialog id="dialog-risk" class="modal-dialog" aria-labelledby="dialog-risk-title">
+    <form id="risk-form" class="modal-box modal-danger" method="dialog">
+      <div class="modal-header">
+        <h2 id="dialog-risk-title">⚠️ コンプライアンス重大警告（自動公開ブロック対象）</h2>
+        <button type="button" class="btn-icon" data-close-dialog="dialog-risk" aria-label="閉じる">✕</button>
+      </div>
+      <div class="modal-warning-box" id="dialog-risk-details"></div>
+      <p class="modal-desc">
+        本投稿はコンプライアンス審査が未通過（<code>escalated</code> / <code>violation</code>）です。
+        ハードガードレールにより、ここで手動承認を記録しても <strong>自動公開フラグ（auto_publish）は絶対に有効化されません</strong>。
+        通常はキャンセルして「Reject / Request Changes」で修正差し戻しを行ってください。
+      </p>
+      <label class="checkbox-label">
+        <input type="checkbox" id="risk-ack-checkbox" required>
+        <span>違反リスクを確認し、自動公開されないこと（人間による手動修正・再審査が必須であること）を理解しました</span>
+      </label>
+      <label class="field mt-sm">
+        <span>確認メモ（任意）</span>
+        <input type="text" id="risk-note-input" placeholder="例: 違反内容を確認済み、別案で手動書き直し予定">
+      </label>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close-dialog="dialog-risk">キャンセル（推奨）</button>
+        <button type="submit" class="btn btn-warn" id="risk-submit-btn">リスク確認のうえ手動記録（自動公開不可）</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ネイティブ <dialog>: キーボードショートカットヘルプ -->
+  <dialog id="dialog-shortcuts" class="modal-dialog" aria-labelledby="dialog-shortcuts-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="dialog-shortcuts-title">キーボードショートカット</h2>
+        <button type="button" class="btn-icon" data-close-dialog="dialog-shortcuts" aria-label="閉じる">✕</button>
+      </div>
+      <dl class="shortcut-list">
+        <div><dt><kbd>1</kbd> 〜 <kbd>6</kbd></dt><dd>各ダッシュボードビューへ即座に切替</dd></div>
+        <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>承認ゲートで次 / 前のカードを選択</dd></div>
+        <div><dt><kbd>a</kbd></dt><dd>選択中の承認待ちカードを Approve</dd></div>
+        <div><dt><kbd>r</kbd></dt><dd>選択中の承認待ちカードの Reject モーダルを開く</dd></div>
+        <div><dt><kbd>t</kbd></dt><dd>ライト / ダークテーマ切替</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>このヘルプを表示</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>開いているモーダルを閉じる</dd></div>
+      </dl>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" data-close-dialog="dialog-shortcuts">閉じる</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- トースト通知領域 -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
