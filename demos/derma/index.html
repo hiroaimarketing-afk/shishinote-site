@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>つむぎ皮膚科・美容皮膚科｜一般皮膚科（保険診療）・美容皮膚科（自費診療）【デザインサンプル】</title>
+  <meta name="description" content="つむぎ皮膚科・美容皮膚科のWebサイトデザインサンプル。皮膚科専門医による一般皮膚科（保険診療）と美容皮膚科（自費診療）の診療案内・料金表・アクセス。">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== 1. トップバー ========== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__item">
+        <span class="topbar__pill">自由が丘駅 南口 徒歩3分</span>
+        <span>皮膚科・美容皮膚科（一般皮膚科：順番受付可／美容皮膚科：完全予約制）</span>
+      </div>
+      <div class="topbar__item topbar__hide-sm">
+        <span>診療 9:30〜13:00 / 14:30〜18:00（土 9:30〜13:30）｜休診：木・日・祝</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 2. ヘッダー ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="つむぎ皮膚科・美容皮膚科 トップへ">
+        <svg class="brand__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <rect width="44" height="44" rx="12" fill="#E9EFF3"/>
+          <circle cx="22" cy="22" r="14" stroke="#4C6273" stroke-width="1.8"/>
+          <path d="M15 24.5C17 18.5 22 14.5 28.5 14.5C28.5 21 24.5 26 18.5 28C16.8 28.5 15.4 27 15 24.5Z" fill="#D97B66" fill-opacity="0.88"/>
+          <path d="M16.5 26.5C20 23 23.5 19.5 27 16" stroke="#FAF8F4" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>
+          <span class="brand__name">つむぎ皮膚科・美容皮膚科</span>
+          <span class="brand__sub">Tsumugi Dermatology &amp; Aesthetic Clinic</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="#concerns" class="nav__link">お悩みから探す</a>
+        <a href="#general" class="nav__link">一般皮膚科</a>
+        <a href="#beauty" class="nav__link">美容皮膚科</a>
+        <a href="#fee" class="nav__link">料金表</a>
+        <a href="#first-visit" class="nav__link">初めての方へ</a>
+        <a href="#doctor" class="nav__link">医師紹介</a>
+        <a href="#access" class="nav__link">診療時間・アクセス</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header-tel">
+          <a href="tel:03-0000-0000" class="header-tel__num">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.77.65 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.48-1.22a2 2 0 0 1 2.11-.45c.83.31 1.7.53 2.6.65A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            03-0000-0000
+          </a>
+          <span class="header-tel__note">受付 9:30〜17:45（木日祝休）</span>
+        </div>
+        <button type="button" class="btn btn--coral header-cta" data-open-modal="web">
+          <span>WEB予約</span>
+          <span class="btn-sub">24時間受付</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="メニューを開く">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="mobile-drawer__list">
+        <a href="#concerns" class="mobile-drawer__link">お悩みから探す</a>
+        <a href="#general" class="mobile-drawer__link">一般皮膚科（保険）</a>
+        <a href="#beauty" class="mobile-drawer__link">美容皮膚科（自費）</a>
+        <a href="#fee" class="mobile-drawer__link">料金表</a>
+        <a href="#features" class="mobile-drawer__link">当院の特徴</a>
+        <a href="#first-visit" class="mobile-drawer__link">初めての方へ</a>
+        <a href="#doctor" class="mobile-drawer__link">医師紹介</a>
+        <a href="#access" class="mobile-drawer__link">診療時間・アクセス</a>
+      </div>
+      <a href="#reserve" class="btn btn--coral" style="width:100%;">ご予約・お問い合わせ案内へ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== 3. ファーストビュー（FV レイヤーstage） ========== -->
+    <section class="hero-stage" id="top" aria-label="つむぎ皮膚科・美容皮膚科 ファーストビュー">
+      <div class="hero-stage__pin">
+        <!-- Far layer: 全面院内写真（ゆっくり動き、scale 1.14 → 1 に settle） -->
+        <div class="hero-layer hero-layer--far" data-layer="far" aria-hidden="true">
+          <img
+            src="../../assets/derma-demo/derma-hero.png"
+            alt=""
+            aria-hidden="true"
+            width="2048"
+            height="1152"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </div>
+
+        <!-- Veil layer: ベージュ〜ブルーグレー半透明グラデーション層 -->
+        <div class="hero-layer hero-layer--veil" data-layer="veil" aria-hidden="true"></div>
+
+        <!-- Copy layer: 見出し・バッジ・CTA（レイヤーの間に配置） -->
+        <div class="hero-layer hero-layer--copy" data-layer="copy">
+          <div class="container hero-copy__container">
+            <div class="hero-copy__body">
+              <div class="hero__eyebrow">
+                <span class="hero__dot" aria-hidden="true"></span>
+                一般皮膚科（保険診療）＋ 美容皮膚科（自費診療）
+              </div>
+              <h1 class="hero__title">
+                日々の肌トラブルから、<br>
+                <span class="hero__title-accent">すこやかな素肌づくり</span>まで。
+              </h1>
+              <p class="hero__lead">
+                日本皮膚科学会認定 皮膚科専門医が、湿疹やニキビなどの保険診療を土台に、シミ・毛穴・医療脱毛といった美容皮膚科診療まで一貫して向き合います。
+              </p>
+
+              <div class="hero__badges" aria-label="当院の主な通いやすさ・特長">
+                <div class="hero-badge">
+                  <div class="hero-badge__icon" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 2l3 5 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1 3-5z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="hero-badge__title">皮膚科専門医</span>
+                    <span class="hero-badge__sub">日本皮膚科学会認定・女性医師</span>
+                  </div>
+                </div>
+                <div class="hero-badge">
+                  <div class="hero-badge__icon" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="hero-badge__title">駅徒歩3分</span>
+                    <span class="hero-badge__sub">自由が丘駅南口・提携駐車場あり</span>
+                  </div>
+                </div>
+                <div class="hero-badge">
+                  <div class="hero-badge__icon hero-badge__icon--coral" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="4" width="18" height="18" rx="2"/>
+                      <line x1="16" y1="2" x2="16" y2="6"/>
+                      <line x1="8" y1="2" x2="8" y2="6"/>
+                      <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="hero-badge__title">土曜診療あり</span>
+                    <span class="hero-badge__sub">土曜 9:30〜13:30 診療</span>
+                  </div>
+                </div>
+                <div class="hero-badge">
+                  <div class="hero-badge__icon hero-badge__icon--coral" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="5" y="2" width="14" height="20" rx="3"/>
+                      <line x1="12" y1="18" x2="12.01" y2="18"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="hero-badge__title">Web・LINE予約</span>
+                    <span class="hero-badge__sub">24時間受付・事前問診対応</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero__ctas">
+                <button type="button" class="btn btn--coral hero__cta-btn" data-open-modal="web">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2"/>
+                    <path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/>
+                  </svg>
+                  <span class="hero__cta-text">
+                    <strong>WEB予約・順番受付</strong>
+                    <span>24時間いつでも手続き可能</span>
+                  </span>
+                </button>
+                <button type="button" class="btn btn--blue hero__cta-btn" data-open-modal="line">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                  <span class="hero__cta-text">
+                    <strong>LINEで予約・相談案内</strong>
+                    <span>トーク画面からスムーズ予約</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subject layer: derma-room.png 角丸28pxフレームカード（p=0.1〜0.55 で昇って定位置へ） -->
+        <div class="hero-layer hero-layer--subject" data-layer="subject">
+          <div class="container hero-subject__container">
+            <div class="hero-subject-card" aria-label="診療イメージと受診方法の案内">
+              <div class="hero-subject-card__top">
+                <div class="hero-subject-card__caption">Skin Health &amp; Gentle Care</div>
+                <div class="hero-subject-card__heading">医学的根拠にもとづき、<br>お肌に合った選択肢をご提案します。</div>
+              </div>
+              <figure class="hero-subject-card__photo">
+                <img
+                  src="../../assets/derma-demo/derma-room.png"
+                  alt="清潔感のある白と木目を基調とした診察室・処置室"
+                  width="1920"
+                  height="1280"
+                  loading="eager"
+                  decoding="async"
+                >
+              </figure>
+              <div class="hero-quick">
+                <div class="hero-quick__box">
+                  <div class="hero-quick__label">一般皮膚科（保険診療）</div>
+                  <p class="hero-quick__desc">当日WEB順番受付または窓口受付にてご案内します。</p>
+                </div>
+                <div class="hero-quick__box hero-quick__box--beauty">
+                  <div class="hero-quick__label">美容皮膚科（自費診療）</div>
+                  <p class="hero-quick__desc">完全予約制。まずはカウンセリング枠をご予約ください。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle scroll cue -->
+        <div class="hero-scroll-cue" data-layer="cue" aria-hidden="true">
+          <span class="hero-scroll-cue__label">SCROLL TO ENTER</span>
+          <span class="hero-scroll-cue__line"></span>
+        </div>
+
+        <!-- Near / Apron layer: 次セクション地色（紙色）の apron ブロックで継ぎ目なく渡す -->
+        <div class="hero-layer hero-layer--near" data-layer="near" aria-hidden="true">
+          <div class="hero-apron"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. お知らせ 3件 ========== -->
+    <section class="news-strip" id="news" aria-label="お知らせ">
+      <div class="container news-strip__wrap">
+        <div data-reveal>
+          <span class="section-en section-en--blue">News</span>
+          <h2 class="news-strip__title">お知らせ</h2>
+        </div>
+        <ul class="news-list">
+          <li class="news-item" data-reveal style="--i: 0;">
+            <time class="news-item__date" datetime="2026-12-01">2026.12.01</time>
+            <span class="news-item__cat">休診案内</span>
+            <span class="news-item__text">年末年始の休診日について（12月29日午後〜1月3日まで休診いたします）</span>
+          </li>
+          <li class="news-item" data-reveal style="--i: 1;">
+            <time class="news-item__date" datetime="2026-11-18">2026.11.18</time>
+            <span class="news-item__cat news-item__cat--coral">美容診療</span>
+            <span class="news-item__text">冬の乾燥・赤みケアに向けたエレクトロポレーション導入のご案内</span>
+          </li>
+          <li class="news-item" data-reveal style="--i: 2;">
+            <time class="news-item__date" datetime="2026-11-05">2026.11.05</time>
+            <span class="news-item__cat">お知らせ</span>
+            <span class="news-item__text">一般皮膚科の事前WEB問診に対応しました。初診の方は来院前入力が便利です</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== 5. お悩みから探すグリッド（12項目） ========== -->
+    <section class="section section--soft" id="concerns">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en">Search by Concern</span>
+          <h2 class="section-title">お悩みから探す</h2>
+          <p class="section-lead">気になる症状や肌のお悩みから、保険診療・自費診療の該当メニューをご確認いただけます。</p>
+        </div>
+
+        <div class="concerns-grid">
+          <a href="#general" class="concern-card" data-reveal style="--i: 0;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="8"/><path d="M9 12h6M12 9v6"/></svg>
+              </div>
+              <span class="tag tag--insurance">保険診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">湿疹・かゆみ・かぶれ</div>
+              <p class="concern-card__sub">赤み、乾燥、手荒れ、接触皮膚炎</p>
+            </div>
+          </a>
+
+          <a href="#general" class="concern-card" data-reveal style="--i: 1;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3c4 4 6 7.5 6 11a6 6 0 1 1-12 0c0-3.5 2-7 6-11z"/></svg>
+              </div>
+              <span class="tag tag--insurance">保険診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">アトピー性皮膚炎</div>
+              <p class="concern-card__sub">継続的な保湿・外用治療の相談</p>
+            </div>
+          </a>
+
+          <a href="#general" class="concern-card" data-reveal style="--i: 2;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="9" cy="10" r="2.2"/><circle cx="15" cy="9" r="1.6"/><circle cx="13" cy="15" r="2"/><circle cx="12" cy="12" r="9"/></svg>
+              </div>
+              <span class="tag tag--both">保険／自費</span>
+            </div>
+            <div>
+              <div class="concern-card__name">ニキビ・吹き出物</div>
+              <p class="concern-card__sub">保険外用薬からピーリングまで</p>
+            </div>
+          </a>
+
+          <a href="#general" class="concern-card" data-reveal style="--i: 3;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <span class="tag tag--insurance">保険診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">じんましん・アレルギー</div>
+              <p class="concern-card__sub">急な膨疹、かゆみ、金属かぶれ</p>
+            </div>
+          </a>
+
+          <a href="#general" class="concern-card" data-reveal style="--i: 0;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 18c0-6 2.5-11 5-11s5 5 5 11"/><path d="M5 18h14"/></svg>
+              </div>
+              <span class="tag tag--insurance">保険診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">水虫・爪のトラブル</div>
+              <p class="concern-card__sub">足白癬・爪白癬の顕微鏡検査</p>
+            </div>
+          </a>
+
+          <a href="#general" class="concern-card" data-reveal style="--i: 1;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <span class="tag tag--insurance">保険診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">帯状疱疹・ヘルペス</div>
+              <p class="concern-card__sub">ピリピリとした痛み・水ぶくれ</p>
+            </div>
+          </a>
+
+          <a href="#general" class="concern-card" data-reveal style="--i: 2;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+              </div>
+              <span class="tag tag--both">保険／自費</span>
+            </div>
+            <div>
+              <div class="concern-card__name">いぼ・ほくろ・できもの</div>
+              <p class="concern-card__sub">ダーモスコピー診断・液体窒素等</p>
+            </div>
+          </a>
+
+          <a href="#beauty" class="concern-card concern-card--beauty" data-reveal style="--i: 3;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/></svg>
+              </div>
+              <span class="tag tag--beauty">自費診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">シミ・そばかす</div>
+              <p class="concern-card__sub">ピコスポット等のシミ治療相談</p>
+            </div>
+          </a>
+
+          <a href="#beauty" class="concern-card concern-card--beauty" data-reveal style="--i: 0;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 15c2-4 5-6 8-6s6 2 8 6"/><path d="M6 19c1.8-2.4 3.8-3.6 6-3.6s4.2 1.2 6 3.6"/></svg>
+              </div>
+              <span class="tag tag--beauty">自費診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">肝斑・くすみ</div>
+              <p class="concern-card__sub">ピコトーニング・内服外用ケア</p>
+            </div>
+          </a>
+
+          <a href="#beauty" class="concern-card concern-card--beauty" data-reveal style="--i: 1;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9.5" cy="9.5" r="1"/><circle cx="14.5" cy="9.5" r="1"/><circle cx="9.5" cy="14.5" r="1"/><circle cx="14.5" cy="14.5" r="1"/></svg>
+              </div>
+              <span class="tag tag--beauty">自費診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">毛穴・ニキビ跡</div>
+              <p class="concern-card__sub">ダーマペン4・ケミカルピーリング</p>
+            </div>
+          </a>
+
+          <a href="#beauty" class="concern-card concern-card--beauty" data-reveal style="--i: 2;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l1.8 5.4L19 10l-5.2 1.6L12 17l-1.8-5.4L5 10l5.2-1.6L12 3z"/></svg>
+              </div>
+              <span class="tag tag--beauty">自費診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">乾燥・ハリ不足・赤み</div>
+              <p class="concern-card__sub">エレクトロポレーション導入</p>
+            </div>
+          </a>
+
+          <a href="#beauty" class="concern-card concern-card--beauty" data-reveal style="--i: 3;">
+            <div class="concern-card__top">
+              <div class="concern-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 19L19 6"/><path d="M9 6h10v10"/></svg>
+              </div>
+              <span class="tag tag--beauty">自費診療</span>
+            </div>
+            <div>
+              <div class="concern-card__name">ムダ毛・医療脱毛</div>
+              <p class="concern-card__sub">医師管理下の医療レーザー脱毛</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. 一般皮膚科（保険診療）カード群 ========== -->
+    <section class="section section--blue" id="general">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en section-en--blue">General Dermatology</span>
+          <h2 class="section-title">一般皮膚科（保険診療）</h2>
+          <p class="section-lead">乳幼児からご高齢の方まで、皮膚の病気や日常の肌トラブルを公的医療保険の適用範囲で診察します。</p>
+        </div>
+
+        <div class="dept-banner" data-reveal>
+          <div class="dept-banner__info">
+            <span class="tag tag--insurance">保険適用</span>
+            <span>当日WEB順番受付・窓口受付に対応しています。ご来院時はマイナ保険証または資格確認書をお持ちください。</span>
+          </div>
+          <button type="button" class="btn btn--blue btn--sm" data-open-modal="web">順番受付の方法を見る</button>
+        </div>
+
+        <div class="card-grid-3">
+          <article class="med-card" data-reveal style="--i: 0;">
+            <div class="med-card__head">
+              <div class="med-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c4 4 6 7.5 6 11a6 6 0 1 1-12 0c0-3.5 2-7 6-11z"/></svg>
+              </div>
+              <h3 class="med-card__title">湿疹・かぶれ・アトピー性皮膚炎</h3>
+            </div>
+            <p class="med-card__desc">赤みやかゆみ、乾燥、手湿疹、季節性の皮膚炎などを診察。症状の強さに合わせて外用薬・保湿剤・内服薬を組み合わせ、スキンケア方法まで丁寧にお伝えします。</p>
+            <div class="med-card__points">主な対応：ステロイド外用薬適正指導／保湿指導／抗ヒスタミン薬</div>
+          </article>
+
+          <article class="med-card" data-reveal style="--i: 1;">
+            <div class="med-card__head">
+              <div class="med-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="10" cy="10" r="1.5"/><circle cx="14.5" cy="13.5" r="1.5"/></svg>
+              </div>
+              <h3 class="med-card__title">ニキビ（尋常性ざ瘡）・酒さ</h3>
+            </div>
+            <p class="med-card__desc">思春期ニキビから大人ニキビまで、毛穴詰まりや炎症の状態を見極めて標準治療を行います。跡を残しにくくするため、早めの受診と継続ケアを大切にしています。</p>
+            <div class="med-card__points">主な対応：面皰治療薬／抗菌薬外用・内服／洗顔アドバイス</div>
+          </article>
+
+          <article class="med-card" data-reveal style="--i: 2;">
+            <div class="med-card__head">
+              <div class="med-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3 class="med-card__title">じんましん・虫刺され・アレルギー</h3>
+            </div>
+            <p class="med-card__desc">突然現れるかゆみや膨らみ、虫刺されの強い腫れ、化粧品・金属などによるかぶれに対応します。必要に応じて血液検査や原因検索をご案内します。</p>
+            <div class="med-card__points">主な対応：内服治療／血液アレルギー検査（保険適用）</div>
+          </article>
+
+          <article class="med-card" data-reveal style="--i: 0;">
+            <div class="med-card__head">
+              <div class="med-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <h3 class="med-card__title">帯状疱疹・単純ヘルペス</h3>
+            </div>
+            <p class="med-card__desc">体の片側に生じる痛みや水ぶくれ、口唇ヘルペスなどのウイルス性皮膚疾患は、早期の抗ウイルス薬治療が重要です。違和感を覚えたらお早めにご相談ください。</p>
+            <div class="med-card__points">主な対応：抗ウイルス薬処方／疼痛ケアのフォロー</div>
+          </article>
+
+          <article class="med-card" data-reveal style="--i: 1;">
+            <div class="med-card__head">
+              <div class="med-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+              </div>
+              <h3 class="med-card__title">水虫（足白癬・爪白癬）・たこ・うおのめ</h3>
+            </div>
+            <p class="med-card__desc">見た目だけでは判断しづらい水虫は、その場で顕微鏡検査を行い確定診断したうえで治療を開始します。爪の濁りや肥厚、足裏の角質トラブルも対応可能です。</p>
+            <div class="med-card__points">主な対応：真菌顕微鏡検査／抗真菌薬／角質処置</div>
+          </article>
+
+          <article class="med-card" data-reveal style="--i: 2;">
+            <div class="med-card__head">
+              <div class="med-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20c4.5-2.6 7-5.9 7-10.2A4.8 4.8 0 0 0 12 6a4.8 4.8 0 0 0-7 3.8C5 14.1 7.5 17.4 12 20z"/></svg>
+              </div>
+              <h3 class="med-card__title">いぼ・ほくろ・小児皮膚科</h3>
+            </div>
+            <p class="med-card__desc">ウイルス性いぼの液体窒素処置や、ダーモスコピーによるほくろ・皮膚腫瘍の観察を行います。乳児湿疹・おむつかぶれ・とびひ等のお子さまの皮膚トラブルもご相談ください。</p>
+            <div class="med-card__points">主な対応：ダーモスコピー検査／液体窒素療法／小児外用指導</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. 美容皮膚科（自費診療）施術カード群 ========== -->
+    <section class="section section--beige" id="beauty">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en">Aesthetic Dermatology</span>
+          <h2 class="section-title">美容皮膚科（自費診療）</h2>
+          <p class="section-lead">公的医療保険が適用されない自由診療メニューです。医師の診察で肌状態を確認し、適応・費用・リスクをご説明したうえで施術を行います。</p>
+        </div>
+
+        <div class="beauty-intro" data-reveal>
+          <figure class="beauty-intro__media">
+            <img src="../../assets/derma-demo/derma-treatment.png" alt="個室の施術室で保護ゴーグルを着用して行う医療レーザー施術の様子" width="1920" height="1280" loading="lazy">
+          </figure>
+          <div class="beauty-intro__content">
+            <span class="tag tag--beauty" style="align-self:flex-start;">完全予約制・自由診療</span>
+            <h3 class="beauty-intro__title">皮膚科専門医の管理のもと、肌質や経過に合わせた施術をご案内します。</h3>
+            <p class="beauty-intro__desc">
+              シミ・肝斑・毛穴・医療脱毛などの自由診療は、まず医師による診察・カウンセリングで肌状態を確認してから治療計画をご提案します。回数目安やダウンタイム、別途費用についても事前にご説明します。
+            </p>
+            <div class="beauty-intro__meta">
+              <button type="button" class="btn btn--coral btn--sm" data-open-modal="web">美容カウンセリング予約</button>
+              <a href="#fee" class="btn btn--outline btn--sm">料金表を見る</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-grid-3">
+          <!-- 1 -->
+          <article class="beauty-card" data-reveal style="--i: 0;">
+            <div class="beauty-card__visual">
+              <div>
+                <div class="beauty-card__eyebrow">シミ・そばかす｜自由診療</div>
+                <h3 class="beauty-card__title">ピコスポット</h3>
+              </div>
+              <div class="beauty-card__glyph" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1"/></svg>
+              </div>
+            </div>
+            <div class="beauty-card__body">
+              <p class="beauty-card__desc">気になる局所のシミ（老人性色素斑など）へ短パルスレーザーを照射し、メラニン色素にアプローチします。</p>
+              <dl class="beauty-specs">
+                <div class="beauty-specs__row"><dt>税込価格</dt><dd class="beauty-specs__price">1cmまで 11,000円（税込）</dd></div>
+                <div class="beauty-specs__row"><dt>所要時間</dt><dd>約15〜20分（診察除く）</dd></div>
+                <div class="beauty-specs__row"><dt>回数目安</dt><dd>1〜2回（経過を見て判断）</dd></div>
+              </dl>
+              <p class="beauty-risk"><strong>主なリスク・副作用：</strong>赤み、ひりつき、腫れ、薄いかさぶた（1〜2週間）、炎症後色素沈着、色素脱失、やけど等が生じる場合があります。</p>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="beauty-card" data-reveal style="--i: 1;">
+            <div class="beauty-card__visual">
+              <div>
+                <div class="beauty-card__eyebrow">肝斑・くすみ｜自由診療</div>
+                <h3 class="beauty-card__title">ピコトーニング</h3>
+              </div>
+              <div class="beauty-card__glyph" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 14c2.5-4 5.5-6 8-6s5.5 2 8 6"/><path d="M6 18c2-2.5 4-3.7 6-3.7s4 1.2 6 3.7"/></svg>
+              </div>
+            </div>
+            <div class="beauty-card__body">
+              <p class="beauty-card__desc">顔全体へ低出力のレーザーを均一に照射し、刺激を抑えながら肝斑や色むらの改善を目指す施術です。</p>
+              <dl class="beauty-specs">
+                <div class="beauty-specs__row"><dt>税込価格</dt><dd class="beauty-specs__price">全顔1回 16,500円（税込）</dd></div>
+                <div class="beauty-specs__row"><dt>所要時間</dt><dd>約20〜30分</dd></div>
+                <div class="beauty-specs__row"><dt>回数目安</dt><dd>5〜10回（2〜4週間ごと）</dd></div>
+              </dl>
+              <p class="beauty-risk"><strong>主なリスク・副作用：</strong>一時的な赤み、ほてり、乾燥、かゆみ、毛嚢炎、まれに肝斑の一時的な濃化や色素脱失が生じることがあります。</p>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="beauty-card" data-reveal style="--i: 2;">
+            <div class="beauty-card__visual">
+              <div>
+                <div class="beauty-card__eyebrow">ニキビ・毛穴｜自由診療</div>
+                <h3 class="beauty-card__title">ケミカルピーリング</h3>
+              </div>
+              <div class="beauty-card__glyph" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c4 4.2 6 7.5 6 11a6 6 0 1 1-12 0c0-3.5 2-6.8 6-11z"/></svg>
+              </div>
+            </div>
+            <div class="beauty-card__body">
+              <p class="beauty-card__desc">サリチル酸マクロゴール等を用いて古い角質を整え、毛穴の詰まりや繰り返すニキビ、ざらつきのケアを行います。</p>
+              <dl class="beauty-specs">
+                <div class="beauty-specs__row"><dt>税込価格</dt><dd class="beauty-specs__price">全顔1回 8,800円（税込）</dd></div>
+                <div class="beauty-specs__row"><dt>所要時間</dt><dd>約20〜30分</dd></div>
+                <div class="beauty-specs__row"><dt>回数目安</dt><dd>5回前後（4週間ごと）</dd></div>
+              </dl>
+              <p class="beauty-risk"><strong>主なリスク・副作用：</strong>施術中のぴりつき、施術後の赤み、乾燥、一時的な皮むけ、まれにかぶれや色素沈着が生じることがあります。</p>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="beauty-card" data-reveal style="--i: 0;">
+            <div class="beauty-card__visual">
+              <div>
+                <div class="beauty-card__eyebrow">毛穴・ニキビ跡｜自由診療</div>
+                <h3 class="beauty-card__title">ダーマペン4</h3>
+              </div>
+              <div class="beauty-card__glyph" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9.5" cy="9.5" r="1"/><circle cx="14.5" cy="9.5" r="1"/><circle cx="9.5" cy="14.5" r="1"/><circle cx="14.5" cy="14.5" r="1"/></svg>
+              </div>
+            </div>
+            <div class="beauty-card__body">
+              <p class="beauty-card__desc">極細針で皮膚表面に微細な孔をつくり、肌本来の創傷治癒反応を活かして毛穴の開きや凹凸に働きかけます。</p>
+              <dl class="beauty-specs">
+                <div class="beauty-specs__row"><dt>税込価格</dt><dd class="beauty-specs__price">全顔1回 22,000円（税込）</dd></div>
+                <div class="beauty-specs__row"><dt>所要時間</dt><dd>約45〜60分（麻酔時間含む）</dd></div>
+                <div class="beauty-specs__row"><dt>回数目安</dt><dd>5回前後（4〜6週間ごと）</dd></div>
+              </dl>
+              <p class="beauty-risk"><strong>主なリスク・副作用：</strong>赤み・腫れ・ほてり（数日〜1週間程度）、点状出血、内出血、乾燥、皮むけ、感染、色素沈着等が生じる場合があります。</p>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="beauty-card" data-reveal style="--i: 1;">
+            <div class="beauty-card__visual">
+              <div>
+                <div class="beauty-card__eyebrow">保湿・赤み・ハリ｜自由診療</div>
+                <h3 class="beauty-card__title">エレクトロポレーション</h3>
+              </div>
+              <div class="beauty-card__glyph" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.7 5.2L19 10l-5.3 1.8L12 17l-1.7-5.2L5 10l5.3-1.8L12 3z"/></svg>
+              </div>
+            </div>
+            <div class="beauty-card__body">
+              <p class="beauty-card__desc">針を使わず電気パルスで角質層へ美容成分（ビタミンC誘導体・トラネキサム酸等）を届け、レーザー後の鎮静ケアにも対応します。</p>
+              <dl class="beauty-specs">
+                <div class="beauty-specs__row"><dt>税込価格</dt><dd class="beauty-specs__price">全顔1回 9,900円（税込）</dd></div>
+                <div class="beauty-specs__row"><dt>所要時間</dt><dd>約20〜30分</dd></div>
+                <div class="beauty-specs__row"><dt>回数目安</dt><dd>1回〜定期ケア（2〜4週間ごと）</dd></div>
+              </dl>
+              <p class="beauty-risk"><strong>主なリスク・副作用：</strong>電気刺激による軽いぴりつき、まれに赤み・かぶれ・導入成分に対するアレルギー反応が生じることがあります。</p>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="beauty-card" data-reveal style="--i: 2;">
+            <div class="beauty-card__visual">
+              <div>
+                <div class="beauty-card__eyebrow">ムダ毛ケア｜自由診療</div>
+                <h3 class="beauty-card__title">医療レーザー脱毛</h3>
+              </div>
+              <div class="beauty-card__glyph" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 19L19 6"/><path d="M9 6h10v10"/></svg>
+              </div>
+            </div>
+            <div class="beauty-card__body">
+              <p class="beauty-card__desc">皮膚科専門医の管理のもと、肌質や毛質に合わせて出力を調整する医療脱毛です。万一の肌トラブルにも院内で迅速に対応します。</p>
+              <dl class="beauty-specs">
+                <div class="beauty-specs__row"><dt>税込価格</dt><dd class="beauty-specs__price">両ワキ1回 4,400円（税込）〜</dd></div>
+                <div class="beauty-specs__row"><dt>所要時間</dt><dd>約15〜45分（部位により異なる）</dd></div>
+                <div class="beauty-specs__row"><dt>回数目安</dt><dd>5〜8回前後（6〜8週間ごと）</dd></div>
+              </dl>
+              <p class="beauty-risk"><strong>主なリスク・副作用：</strong>赤み、毛嚢炎、ひりつき、やけど、水疱、色素沈着、まれに硬毛化・増毛化が生じることがあります。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="guideline-box" data-reveal>
+          <div class="guideline-box__title">
+            <span class="tag tag--beauty">医療広告ガイドライン配慮</span>
+            自由診療および症例写真に関する当院の方針
+          </div>
+          <p>
+            美容皮膚科メニューはすべて公的医療保険が適用されない自由診療です。治療効果の現れ方やダウンタイムには個人差があり、すべての方に同一の結果を保証するものではありません。また、本サイトでは誤認防止のためビフォーアフター写真の掲載や患者体験談の掲載を行わず、診察時に医師より肌状態に応じた適応・経過・リスクを個別にご説明します。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 8. 料金表 ========== -->
+    <section class="section" id="fee">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en">Price List</span>
+          <h2 class="section-title">主な料金表（美容皮膚科・自費診療）</h2>
+          <p class="section-lead">表示価格はすべて税込です。一般皮膚科は健康保険の診療報酬点数にもとづく自己負担割合（1〜3割）となります。</p>
+        </div>
+
+        <div class="fee-init">
+          <div class="fee-init__card" data-reveal style="--i: 0;">
+            <div>
+              <div class="fee-init__label">美容初診カウンセリング料</div>
+              <div class="fee-init__sub">医師による肌診断・適応確認・治療計画のご説明</div>
+            </div>
+            <div class="fee-init__price">2,200円 <small>（税込）</small></div>
+          </div>
+          <div class="fee-init__card" data-reveal style="--i: 1;">
+            <div>
+              <div class="fee-init__label">美容再診料</div>
+              <div class="fee-init__sub">経過診察・2回目以降のご相談時</div>
+            </div>
+            <div class="fee-init__price">1,100円 <small>（税込）</small></div>
+          </div>
+        </div>
+
+        <div class="fee-tabs" role="tablist" aria-label="料金カテゴリ切り替え" data-reveal>
+          <button type="button" class="fee-tab is-active" data-fee-filter="all" role="tab" aria-selected="true">主要メニューすべて</button>
+          <button type="button" class="fee-tab" data-fee-filter="spot" role="tab" aria-selected="false">シミ・肝斑</button>
+          <button type="button" class="fee-tab" data-fee-filter="pore" role="tab" aria-selected="false">ニキビ・毛穴・保湿</button>
+          <button type="button" class="fee-tab" data-fee-filter="hair" role="tab" aria-selected="false">医療脱毛</button>
+        </div>
+
+        <div class="table-scroll" data-reveal>
+          <table class="fee-table" id="feeTable">
+            <thead>
+              <tr>
+                <th>施術メニュー・部位</th>
+                <th>所要時間目安</th>
+                <th>1回（税込）</th>
+                <th>5回コース（税込）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-cat="spot">
+                <td>
+                  <span class="fee-table__cat">シミ・肝斑</span>
+                  <div class="fee-table__name">ピコスポット（シミ取り）</div>
+                  <span class="fee-table__sub">直径1cmまで／追加1mmごと 1,100円</span>
+                </td>
+                <td>約15〜20分</td>
+                <td class="fee-table__num">11,000円</td>
+                <td class="fee-table__num">ー</td>
+              </tr>
+              <tr data-cat="spot">
+                <td>
+                  <span class="fee-table__cat">シミ・肝斑</span>
+                  <div class="fee-table__name">ピコトーニング（全顔）</div>
+                  <span class="fee-table__sub">肝斑・くすみ・色むらケア</span>
+                </td>
+                <td>約20〜30分</td>
+                <td class="fee-table__num">16,500円</td>
+                <td class="fee-table__num">74,250円<span class="fee-table__sub">（1回あたり 14,850円）</span></td>
+              </tr>
+              <tr data-cat="pore">
+                <td>
+                  <span class="fee-table__cat">ニキビ・毛穴</span>
+                  <div class="fee-table__name">ケミカルピーリング（全顔）</div>
+                  <span class="fee-table__sub">サリチル酸マクロゴール</span>
+                </td>
+                <td>約20〜30分</td>
+                <td class="fee-table__num">8,800円</td>
+                <td class="fee-table__num">39,600円<span class="fee-table__sub">（1回あたり 7,920円）</span></td>
+              </tr>
+              <tr data-cat="pore">
+                <td>
+                  <span class="fee-table__cat">ニキビ・毛穴</span>
+                  <div class="fee-table__name">ダーマペン4（全顔）</div>
+                  <span class="fee-table__sub">※麻酔クリーム代 2,200円別途</span>
+                </td>
+                <td>約45〜60分</td>
+                <td class="fee-table__num">22,000円</td>
+                <td class="fee-table__num">99,000円<span class="fee-table__sub">（1回あたり 19,800円）</span></td>
+              </tr>
+              <tr data-cat="pore">
+                <td>
+                  <span class="fee-table__cat">保湿・赤み</span>
+                  <div class="fee-table__name">エレクトロポレーション（全顔）</div>
+                  <span class="fee-table__sub">ビタミンC誘導体＋トラネキサム酸導入</span>
+                </td>
+                <td>約20〜30分</td>
+                <td class="fee-table__num">9,900円</td>
+                <td class="fee-table__num">44,550円<span class="fee-table__sub">（1回あたり 8,910円）</span></td>
+              </tr>
+              <tr data-cat="hair">
+                <td>
+                  <span class="fee-table__cat">医療脱毛</span>
+                  <div class="fee-table__name">医療レーザー脱毛（両ワキ）</div>
+                  <span class="fee-table__sub">女性・男性対応</span>
+                </td>
+                <td>約15分</td>
+                <td class="fee-table__num">4,400円</td>
+                <td class="fee-table__num">19,800円<span class="fee-table__sub">（1回あたり 3,960円）</span></td>
+              </tr>
+              <tr data-cat="hair">
+                <td>
+                  <span class="fee-table__cat">医療脱毛</span>
+                  <div class="fee-table__name">医療レーザー脱毛（全顔／VIO）</div>
+                  <span class="fee-table__sub">各部位ごと同額（女性）</span>
+                </td>
+                <td>約30〜40分</td>
+                <td class="fee-table__num">17,600円</td>
+                <td class="fee-table__num">79,200円<span class="fee-table__sub">（1回あたり 15,840円）</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="fee-notes">
+          <div class="fee-note-box" data-reveal style="--i: 0;">
+            <h3>別途費用・キャンセルに関するご案内（税込）</h3>
+            <ul class="fee-note-list">
+              <li>表面麻酔クリーム（ご希望時・ダーマペン等）：<strong>2,200円</strong></li>
+              <li>施術後 保護テープ＋外用軟膏セット（シミ治療等）：<strong>770円</strong></li>
+              <li>剃毛料（医療脱毛で剃り残しがある場合／1部位）：<strong>2,200円</strong></li>
+              <li>当日キャンセル・無断キャンセル料（予約前日17時まで変更無料）：<strong>3,300円</strong></li>
+            </ul>
+          </div>
+          <div class="fee-note-box" data-reveal style="--i: 1;">
+            <h3>お支払い方法・価格表記について</h3>
+            <ul class="fee-note-list">
+              <li>掲載価格はすべて<strong>消費税込み</strong>の金額です。</li>
+              <li>お支払い：現金、各種クレジットカード（VISA / Mastercard / JCB 等）、交通系電子マネーに対応しています。</li>
+              <li>自費診療の内服薬・外用薬・ドクターズコスメは診察時に別途ご案内いたします。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 9. 当院の特徴（番号付き4点） ========== -->
+    <section class="section section--soft" id="features">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en section-en--blue">Features</span>
+          <h2 class="section-title">当院の4つの特徴</h2>
+          <p class="section-lead">安心して長く通っていただけるよう、専門性・透明性・プライバシー・通いやすさの4点を大切にしています。</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card" data-reveal style="--i: 0;">
+            <div class="feature-card__num"><span>POINT</span><strong>01</strong></div>
+            <div>
+              <h3 class="feature-card__title">皮膚科専門医が保険診療から美容まで一貫対応</h3>
+              <p class="feature-card__desc">日本皮膚科学会認定 皮膚科専門医が、皮膚の構造や疾患を踏まえて診察します。まずは保険で治せる症状をしっかり見極め、必要に応じて自費の美容施術をご提案します。</p>
+            </div>
+          </article>
+
+          <article class="feature-card" data-reveal style="--i: 1;">
+            <div class="feature-card__num"><span>POINT</span><strong>02</strong></div>
+            <div>
+              <h3 class="feature-card__title">丁寧な説明と、別途費用まで隠さない明朗会計</h3>
+              <p class="feature-card__desc">治療のメリットだけでなく、回数目安・ダウンタイム・副作用や麻酔等の別途費用も事前にわかりやすくお伝えします。納得いただいたうえで治療を進める方針です。</p>
+            </div>
+          </article>
+
+          <article class="feature-card" data-reveal style="--i: 2;">
+            <div class="feature-card__num"><span>POINT</span><strong>03</strong></div>
+            <div>
+              <h3 class="feature-card__title">プライバシーに配慮した個室空間と女性医師体制</h3>
+              <p class="feature-card__desc">美容施術室・パウダールームは周囲の視線が気になりにくい設計とし、女性医師が在籍しています。デリケートな部位や肌のお悩みも落ち着いてご相談いただけます。</p>
+            </div>
+          </article>
+
+          <article class="feature-card" data-reveal style="--i: 3;">
+            <div class="feature-card__num"><span>POINT</span><strong>04</strong></div>
+            <div>
+              <h3 class="feature-card__title">自由が丘駅徒歩3分・土曜診療・WEB／LINE予約</h3>
+              <p class="feature-card__desc">お仕事や家事の合間にも通いやすい立地と土曜診療を整えています。WEB順番受付や事前WEB問診により、院内での待ち時間負担を軽減するよう努めています。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 10. 初めての方へ STEP 4（描かれるパス pinned stage） ========== -->
+    <section class="first-visit-section section--beige" id="first-visit" aria-labelledby="first-visit-title">
+      <div class="visit-stage" id="visitStage">
+        <div class="visit-stage__pin">
+          <div class="container visit-stage__inner">
+            <div class="visit-stage__top">
+              <div class="visit-stage__head">
+                <span class="section-en">First Visit</span>
+                <h2 class="section-title" id="first-visit-title">初めての方へ（受診の流れ）</h2>
+                <p class="section-lead visit-stage__lead">初診の方も落ち着いて受診いただけるよう、ご予約からお会計までの流れをご案内します。</p>
+              </div>
+              <div class="visit-stage__meta">
+                <p class="visit-readout" aria-live="off">
+                  <span class="visit-readout__label">VISIT FLOW</span>
+                  <span class="visit-readout__step">STEP <span id="visitStepNum">1</span> / 4</span>
+                </p>
+                <div class="visit-bars" aria-hidden="true">
+                  <span class="visit-bar is-active" data-bar="0"></span>
+                  <span class="visit-bar" data-bar="1"></span>
+                  <span class="visit-bar" data-bar="2"></span>
+                  <span class="visit-bar" data-bar="3"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-stage__canvas">
+              <!-- Desktop horizontal drawn path -->
+              <svg
+                class="visit-svg visit-svg--desktop"
+                id="visitSvgDesktop"
+                viewBox="0 0 1120 280"
+                role="img"
+                aria-label="ご予約・順番受付からご来院・受付・問診、医師による診察・説明、処置・お会計・次回案内までの4ステップを示す来院フロー図"
+              >
+                <!-- Subtle grid reference lines -->
+                <g stroke="#4C6273" stroke-opacity="0.08" stroke-width="1">
+                  <line x1="60" y1="95" x2="1060" y2="95"/>
+                  <line x1="60" y1="195" x2="1060" y2="195"/>
+                </g>
+
+                <!-- Ghost dashed route -->
+                <g class="visit-ghost" fill="none" stroke="#4C6273" stroke-opacity="0.24" stroke-width="1.75" stroke-dasharray="4 7" stroke-linecap="round">
+                  <path d="M 60 190 C 155 190, 215 95, 315 95"/>
+                  <path d="M 315 95 C 425 95, 475 195, 585 195"/>
+                  <path d="M 585 195 C 695 195, 745 95, 855 95"/>
+                  <path d="M 855 95 C 945 95, 995 160, 1060 155"/>
+                </g>
+
+                <!-- Drawn coral legs -->
+                <g class="visit-legs" fill="none" stroke="#D97B66" stroke-width="2.75" stroke-linecap="round">
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 60 190 C 155 190, 215 95, 315 95"/>
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 315 95 C 425 95, 475 195, 585 195"/>
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 585 195 C 695 195, 745 95, 855 95"/>
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 855 95 C 945 95, 995 160, 1060 155"/>
+                </g>
+
+                <!-- Start anchor -->
+                <circle cx="60" cy="190" r="4" fill="#4C6273" opacity="0.45"/>
+
+                <!-- Milestone nodes -->
+                <g class="visit-nodes">
+                  <g class="visit-node is-active" data-node="0" transform="translate(315 95)">
+                    <circle class="visit-node__ring" r="15" fill="#FAF8F4" stroke="#D97B66" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">01</text>
+                    <text y="-26" text-anchor="middle" class="visit-node__label">ご予約・順番受付</text>
+                  </g>
+                  <g class="visit-node" data-node="1" transform="translate(585 195)">
+                    <circle class="visit-node__ring" r="15" fill="#FAF8F4" stroke="#4C6273" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">02</text>
+                    <text y="36" text-anchor="middle" class="visit-node__label">ご来院・受付・問診</text>
+                  </g>
+                  <g class="visit-node" data-node="2" transform="translate(855 95)">
+                    <circle class="visit-node__ring" r="15" fill="#FAF8F4" stroke="#4C6273" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">03</text>
+                    <text y="-26" text-anchor="middle" class="visit-node__label">医師による診察・説明</text>
+                  </g>
+                  <g class="visit-node" data-node="3" transform="translate(1060 155)">
+                    <circle class="visit-node__ring" r="15" fill="#FAF8F4" stroke="#4C6273" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">04</text>
+                    <text y="38" text-anchor="end" dx="14" class="visit-node__label">処置・お会計・次回案内</text>
+                  </g>
+                </g>
+
+                <!-- Moving rider marker -->
+                <g class="visit-rider" transform="translate(60 190)">
+                  <circle r="13" fill="#D97B66" opacity="0.24"/>
+                  <circle r="6" fill="#D97B66"/>
+                  <circle r="2.5" fill="#FAF8F4"/>
+                </g>
+              </svg>
+
+              <!-- Mobile vertical drawn path (top-to-bottom, zero horizontal overflow) -->
+              <svg
+                class="visit-svg visit-svg--mobile"
+                id="visitSvgMobile"
+                viewBox="0 0 340 248"
+                role="img"
+                aria-label="ご予約・順番受付から処置・お会計・次回案内までの4ステップを示す来院フロー図"
+              >
+                <!-- Ghost dashed vertical route -->
+                <g class="visit-ghost" fill="none" stroke="#4C6273" stroke-opacity="0.24" stroke-width="1.75" stroke-dasharray="4 6" stroke-linecap="round">
+                  <path d="M 48 20 C 48 44, 78 52, 78 72"/>
+                  <path d="M 78 72 C 78 94, 46 102, 46 124"/>
+                  <path d="M 46 124 C 46 146, 78 154, 78 176"/>
+                  <path d="M 78 176 C 78 198, 52 208, 52 226"/>
+                </g>
+
+                <!-- Drawn coral vertical legs -->
+                <g class="visit-legs" fill="none" stroke="#D97B66" stroke-width="2.6" stroke-linecap="round">
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 48 20 C 48 44, 78 52, 78 72"/>
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 78 72 C 78 94, 46 102, 46 124"/>
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 46 124 C 46 146, 78 154, 78 176"/>
+                  <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 78 176 C 78 198, 52 208, 52 226"/>
+                </g>
+
+                <circle cx="48" cy="20" r="3.5" fill="#4C6273" opacity="0.45"/>
+
+                <g class="visit-nodes">
+                  <g class="visit-node is-active" data-node="0" transform="translate(78 72)">
+                    <circle class="visit-node__ring" r="13" fill="#FAF8F4" stroke="#D97B66" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">01</text>
+                    <text x="34" y="5" text-anchor="start" class="visit-node__label">ご予約・順番受付</text>
+                  </g>
+                  <g class="visit-node" data-node="1" transform="translate(46 124)">
+                    <circle class="visit-node__ring" r="13" fill="#FAF8F4" stroke="#4C6273" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">02</text>
+                    <text x="66" y="5" text-anchor="start" class="visit-node__label">ご来院・受付・問診</text>
+                  </g>
+                  <g class="visit-node" data-node="2" transform="translate(78 176)">
+                    <circle class="visit-node__ring" r="13" fill="#FAF8F4" stroke="#4C6273" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">03</text>
+                    <text x="34" y="5" text-anchor="start" class="visit-node__label">医師による診察・説明</text>
+                  </g>
+                  <g class="visit-node" data-node="3" transform="translate(52 226)">
+                    <circle class="visit-node__ring" r="13" fill="#FAF8F4" stroke="#4C6273" stroke-width="1.5"/>
+                    <text y="4" text-anchor="middle" class="visit-node__num">04</text>
+                    <text x="60" y="5" text-anchor="start" class="visit-node__label">処置・お会計・次回案内</text>
+                  </g>
+                </g>
+
+                <g class="visit-rider" transform="translate(48 20)">
+                  <circle r="11" fill="#D97B66" opacity="0.24"/>
+                  <circle r="5.5" fill="#D97B66"/>
+                  <circle r="2.2" fill="#FAF8F4"/>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Active step caption (swapped only when step index changes) -->
+            <div class="visit-stage__bottom">
+              <div class="visit-caption" id="visitCaption" aria-live="polite">
+                <span class="step-card__badge" id="visitCaptionBadge">STEP 01</span>
+                <div class="visit-caption__text">
+                  <h3 class="visit-caption__title" id="visitCaptionTitle">ご予約・順番受付</h3>
+                  <p class="visit-caption__desc" id="visitCaptionDesc">一般皮膚科は当日のWEB順番受付または窓口へ。美容皮膚科はWEBまたはLINEより日時をご予約ください。</p>
+                </div>
+              </div>
+
+              <!-- 4-step index controls (scannable overview + click to jump) -->
+              <ol class="visit-step-index" aria-label="受診ステップ一覧">
+                <li>
+                  <button type="button" class="visit-step-pill is-active" data-step-jump="0">
+                    <span class="visit-step-pill__num">01</span>
+                    <span class="visit-step-pill__name">ご予約・順番受付</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="visit-step-pill" data-step-jump="1">
+                    <span class="visit-step-pill__num">02</span>
+                    <span class="visit-step-pill__name">ご来院・受付・問診</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="visit-step-pill" data-step-jump="2">
+                    <span class="visit-step-pill__num">03</span>
+                    <span class="visit-step-pill__name">医師による診察・説明</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="visit-step-pill" data-step-jump="3">
+                    <span class="visit-step-pill__num">04</span>
+                    <span class="visit-step-pill__name">処置・お会計・次回案内</span>
+                  </button>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- No-JS fallback: show all 4 step descriptions when scripting is disabled -->
+      <noscript>
+        <div class="container" style="padding-bottom: 32px;">
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-card__badge">STEP 01</span>
+              <h3 class="step-card__title">ご予約・順番受付</h3>
+              <p class="step-card__desc">一般皮膚科は当日のWEB順番受付または窓口へ。美容皮膚科はWEBまたはLINEより日時をご予約ください。</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__badge">STEP 02</span>
+              <h3 class="step-card__title">ご来院・受付・問診</h3>
+              <p class="step-card__desc">初診の方はカルテ作成のため予約15分前までのご来院をお願いしています。事前WEB問診の入力も可能です。</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__badge">STEP 03</span>
+              <h3 class="step-card__title">医師による診察・説明</h3>
+              <p class="step-card__desc">肌の状態を確認し、治療の選択肢・費用目安・リスクをご説明します。当日に不要な施術を勧めることはありません。</p>
+            </article>
+            <article class="step-card">
+              <span class="step-card__badge">STEP 04</span>
+              <h3 class="step-card__title">処置・お会計・次回案内</h3>
+              <p class="step-card__desc">必要な処置や院外処方箋の発行を行い、お会計となります。ご自宅での塗り方やアフターケアもお伝えします。</p>
+            </article>
+          </div>
+        </div>
+      </noscript>
+
+      <div class="first-visit-footer">
+        <div class="container">
+          <div class="first-visit-media">
+            <figure class="first-visit-photo" data-reveal style="--i: 0;">
+              <div class="first-visit-photo__frame">
+                <img src="../../assets/derma-demo/derma-counseling.png" alt="女性医師がタブレットを用いて患者さまに肌状態と治療方針を丁寧に説明するカウンセリング風景" width="1920" height="1280" loading="lazy">
+              </div>
+              <figcaption class="first-visit-photo__caption">診察・カウンセリングでは、画像や資料を用いながら症状と選択肢をわかりやすくご説明します。</figcaption>
+            </figure>
+
+            <div class="bring-bar" data-reveal style="--i: 1;">
+              <span class="bring-bar__label">初診時の持ち物</span>
+              <p class="bring-bar__desc">保険診療での受診時はもちろん、美容皮膚科のご相談でも、症状によっては保険診療をご案内する場合があるため保険証等をご持参ください。</p>
+              <div class="bring-bar__items">
+                <span class="bring-chip">マイナ保険証 または 資格確認書</span>
+                <span class="bring-chip">お薬手帳（服用中・使用中のお薬）</span>
+                <span class="bring-chip">各種医療証（お持ちの方）</span>
+                <span class="bring-chip">紹介状（お持ちの方）</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 11. 院長・医師紹介 ========== -->
+    <section class="section" id="doctor">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en section-en--blue">Doctors</span>
+          <h2 class="section-title">院長・医師紹介</h2>
+        </div>
+
+        <div class="doctor-card" data-reveal>
+          <figure class="doctor-portrait">
+            <div class="doctor-portrait__photo">
+              <img src="../../assets/derma-demo/derma-director.png" alt="つむぎ皮膚科・美容皮膚科 院長 高瀬結衣のポートレート写真" width="1280" height="1920" loading="lazy">
+            </div>
+            <figcaption class="doctor-portrait__note">院長 高瀬 結衣（皮膚科専門医）</figcaption>
+          </figure>
+
+          <div>
+            <div class="doctor-role">院長 ／ 日本皮膚科学会認定 皮膚科専門医</div>
+            <h3 class="doctor-name">高瀬 結衣 <span>Takase Yui</span></h3>
+            <div class="doctor-qual">
+              <span class="tag tag--insurance">日本皮膚科学会認定 皮膚科専門医</span>
+              <span class="tag tag--both">女性医師</span>
+            </div>
+
+            <p class="doctor-msg">
+              皮膚の症状は目に見えるからこそ、日常の気持ちや生活の質に大きく関わります。大学病院や総合病院で一般皮膚科・皮膚アレルギー診療に携わってきた経験をもとに、「まずは正しく診断し、必要なケアをわかりやすく伝えること」を何より大切にしています。保険診療で対応できる症状も、美容面のご相談も、どうぞ気兼ねなくお話しください。
+            </p>
+
+            <div class="doctor-meta">
+              <div>
+                <h4>略歴</h4>
+                <ul class="career-list">
+                  <li><strong>2012年</strong><span>東都医科大学 医学部 卒業</span></li>
+                  <li><strong>2014年</strong><span>東都医科大学附属病院 皮膚科 入局</span></li>
+                  <li><strong>2018年</strong><span>都立総合医療センター 皮膚科 医長</span></li>
+                  <li><strong>2021年</strong><span>都内美容皮膚科クリニック 副院長</span></li>
+                  <li><strong>2024年</strong><span>つむぎ皮膚科・美容皮膚科 開院</span></li>
+                </ul>
+              </div>
+              <div>
+                <h4>所属学会・資格</h4>
+                <div class="society-list">
+                  <span class="society-chip">日本皮膚科学会</span>
+                  <span class="society-chip">日本美容皮膚科学会</span>
+                  <span class="society-chip">日本小児皮膚科学会</span>
+                  <span class="society-chip">日本皮膚アレルギー学会</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-doctor" data-reveal>
+          <div>
+            <strong>非常勤医師（水曜午後・土曜午前 担当）：森田 菜穂 医師</strong>（日本皮膚科学会認定 皮膚科専門医／女性医師）
+          </div>
+          <span>※担当医の予定変更がある場合は「お知らせ」欄にてご案内します。</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 12. 診療時間表 ========== -->
+    <section class="section section--soft" id="hours">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en section-en--blue">Clinic Hours</span>
+          <h2 class="section-title">診療時間</h2>
+          <p class="section-lead">木曜・日曜・祝日は休診です。土曜日は午前診療（9:30〜13:30）を行っています。</p>
+        </div>
+
+        <div class="schedule-grid">
+          <div class="schedule-table-wrap" data-reveal style="--i: 0;">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th style="text-align:left; padding-left:18px;">診療時間</th>
+                  <th>月</th>
+                  <th>火</th>
+                  <th>水</th>
+                  <th>木</th>
+                  <th>金</th>
+                  <th>土</th>
+                  <th>日・祝</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>午前 9:30〜13:00</th>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-off">休</span></td>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-sat" title="土曜は13:30まで">▲</span></td>
+                  <td><span class="mark-off">休</span></td>
+                </tr>
+                <tr>
+                  <th>午後 14:30〜18:00</th>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-off">休</span></td>
+                  <td><span class="mark-ok">●</span></td>
+                  <td><span class="mark-off">休</span></td>
+                  <td><span class="mark-off">休</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="schedule-side" data-reveal style="--i: 1;">
+            <h3>受付時間・受診ルール</h3>
+            <p>▲ 土曜午前は <strong>9:30〜13:30</strong> の診療となります。<br>※窓口・WEB受付は各診療終了の<strong>15分前まで</strong>です。</p>
+            <div class="schedule-rule">
+              <strong>一般皮膚科（保険診療）</strong>
+              当日WEB順番受付または直接ご来院にて受付します。
+            </div>
+            <div class="schedule-rule schedule-rule--beauty">
+              <strong>美容皮膚科（自費診療）</strong>
+              完全予約制です。事前にWEBまたはLINEよりご予約ください。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 院内の様子（ギャラリー） ========== -->
+    <section class="section section--beige" id="gallery">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en">Clinic Interior</span>
+          <h2 class="section-title">院内の様子</h2>
+          <p class="section-lead">初めて来院される方にも落ち着いて過ごしていただけるよう、明るさとプライバシーに配慮した空間を整えています。</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card" data-reveal style="--i: 0;">
+            <div class="gallery-card__photo">
+              <img src="../../assets/derma-demo/derma-hero.png" alt="木目とブルーグレーのソファを配した明るい受付・待合ラウンジ" width="2048" height="1152" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__body">
+              <div class="gallery-card__title">受付・待合ラウンジ</div>
+              <p class="gallery-card__desc">大きな窓から自然光が入る落ち着いた待合空間です。ベビーカーのままお入りいただけます。</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-reveal style="--i: 1;">
+            <div class="gallery-card__photo">
+              <img src="../../assets/derma-demo/derma-room.png" alt="清潔感のある白と木目を基調とした診察室・処置室" width="1920" height="1280" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__body">
+              <div class="gallery-card__title">診察室・処置室</div>
+              <p class="gallery-card__desc">周囲を気にせず症状をご相談いただける個室仕様で、処置や肌状態の観察を行います。</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-reveal style="--i: 2;">
+            <div class="gallery-card__photo">
+              <img src="../../assets/derma-demo/derma-powder.png" alt="間接照明と3面の洗面台を備えた落ち着いたパウダールーム" width="1920" height="1280" loading="lazy">
+            </div>
+            <figcaption class="gallery-card__body">
+              <div class="gallery-card__title">パウダールーム</div>
+              <p class="gallery-card__desc">クレンジング・洗顔料・基礎化粧品をご用意し、施術前後の洗顔やお直しに対応しています。</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 13. アクセス ========== -->
+    <section class="section" id="access">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en section-en--blue">Access</span>
+          <h2 class="section-title">アクセス</h2>
+          <p class="section-lead">自由が丘駅南口から徒歩3分。エレベーター完備でベビーカーや車いすの方も来院しやすい環境です。</p>
+        </div>
+
+        <div class="access-grid">
+          <div class="map-frame" data-reveal style="--i: 0;">
+            <svg class="map-frame__svg" viewBox="0 0 540 340" fill="none" role="img" aria-label="自由が丘駅南口からつむぎ皮膚科・美容皮膚科までの模式マップ">
+              <rect width="540" height="340" fill="#F6F5F2"/>
+              <rect x="26" y="24" width="146" height="96" rx="10" fill="#EAE6DF"/>
+              <rect x="218" y="24" width="150" height="96" rx="10" fill="#EAE6DF"/>
+              <rect x="404" y="24" width="110" height="96" rx="10" fill="#E4ECE6"/>
+              <rect x="26" y="168" width="146" height="146" rx="10" fill="#EAE6DF"/>
+              <rect x="218" y="168" width="150" height="146" rx="10" fill="#EAE6DF"/>
+              <rect x="404" y="168" width="110" height="146" rx="10" fill="#EAE6DF"/>
+              <rect x="0" y="128" width="540" height="30" fill="#FAF8F4"/>
+              <rect x="180" y="0" width="28" height="340" fill="#FAF8F4"/>
+              <rect x="374" y="0" width="22" height="340" fill="#FAF8F4"/>
+              <line x1="0" y1="68" x2="540" y2="68" stroke="#9AAAB7" stroke-width="6" stroke-dasharray="10 8"/>
+              <rect x="44" y="44" width="112" height="46" rx="8" fill="#4C6273"/>
+              <text x="100" y="64" text-anchor="middle" fill="#FAF8F4" font-size="12" font-weight="700">自由が丘駅</text>
+              <text x="100" y="80" text-anchor="middle" fill="#DCE6EE" font-size="10">南口</text>
+              <path d="M100 90 V143 H310 V222" stroke="#D97B66" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+              <rect x="198" y="114" width="102" height="22" rx="11" fill="#FDF2EF" stroke="#D97B66" stroke-width="1.2"/>
+              <text x="249" y="129" text-anchor="middle" fill="#BF6450" font-size="10.5" font-weight="700">徒歩 約3分</text>
+              <text x="72" y="147" fill="#768490" font-size="10" font-weight="600">グリーン通り（模式）</text>
+              <text x="459" y="76" text-anchor="middle" fill="#5B7562" font-size="10" font-weight="600">緑道公園</text>
+              <rect x="234" y="198" width="122" height="58" rx="12" fill="#D97B66"/>
+              <text x="295" y="222" text-anchor="middle" fill="#FAF8F4" font-size="11.5" font-weight="700">つむぎ皮膚科</text>
+              <text x="295" y="240" text-anchor="middle" fill="#FDF2EF" font-size="9.5">メディカルビル3F</text>
+              <rect x="422" y="210" width="76" height="40" rx="8" fill="#E9EFF3" stroke="#4C6273" stroke-width="1.5"/>
+              <text x="460" y="228" text-anchor="middle" fill="#334654" font-size="11" font-weight="700">P 提携</text>
+              <text x="460" y="242" text-anchor="middle" fill="#54626E" font-size="9">徒歩1分</text>
+              <g transform="translate(494, 304)">
+                <circle cx="0" cy="0" r="16" fill="#FAF8F4" stroke="#CBD4DC"/>
+                <text x="0" y="-2" text-anchor="middle" fill="#4C6273" font-size="9" font-weight="700">N</text>
+                <path d="M0 -11 L3 -5 L-3 -5 Z" fill="#D97B66"/>
+              </g>
+            </svg>
+            <div class="map-frame__caption">
+              <span>※こちらはサンプル用の模式マップです（架空の立地設定）。</span>
+              <span>エレベーター完備・バリアフリー対応</span>
+            </div>
+          </div>
+
+          <div class="access-info" data-reveal style="--i: 1;">
+            <dl class="access-dl">
+              <div class="access-dl__row">
+                <dt>医院名</dt>
+                <dd><strong>つむぎ皮膚科・美容皮膚科</strong></dd>
+              </div>
+              <div class="access-dl__row">
+                <dt>住所</dt>
+                <dd>〒152-0000<br>東京都目黒区自由が丘0-0-0 つむぎメディカルビル3F<br><small style="color:var(--text-muted);">※サンプル用の架空住所です</small></dd>
+              </div>
+              <div class="access-dl__row">
+                <dt>最寄り駅</dt>
+                <dd>東急東横線・大井町線「自由が丘駅」南口より徒歩3分</dd>
+              </div>
+              <div class="access-dl__row">
+                <dt>駐車場</dt>
+                <dd>ビル隣に提携コインパーキングあり（12台）。受診時の駐車証明書ご提示で1時間サービス券をお渡しします。</dd>
+              </div>
+              <div class="access-dl__row">
+                <dt>電話番号</dt>
+                <dd>
+                  <a href="tel:03-0000-0000" class="access-tel">03-0000-0000</a><br>
+                  <small style="color:var(--text-muted);">※サンプル用のダミー番号です（受付：診療時間内）</small>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 14. FAQ 5件（<details>要素） ========== -->
+    <section class="section section--soft" id="faq">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en section-en--blue">FAQ</span>
+          <h2 class="section-title">よくあるご質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open data-reveal style="--i: 0;">
+            <summary>
+              <span class="faq-q"><span class="faq-q__badge">Q</span>予約なしでも受診できますか？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              一般皮膚科（保険診療）は予約なしでの直接来院も受け付けておりますが、当日のWEB順番受付をご利用いただくと院内での待ち時間を抑えやすくなります。美容皮膚科（自費診療）はカウンセリング・施術ともに完全予約制です。
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal style="--i: 1;">
+            <summary>
+              <span class="faq-q"><span class="faq-q__badge">Q</span>保険診療と美容皮膚科の相談を同じ日に受けられますか？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              日本の公的医療保険制度では、同一疾患に対する保険診療と自由診療の同日併用（混合診療）が原則認められていません。まずは保険診療で肌状態を確認し、美容皮膚科のご相談や施術は別日または規定に沿った枠でご案内いたします。
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal style="--i: 2;">
+            <summary>
+              <span class="faq-q"><span class="faq-q__badge">Q</span>小さな子どもでも診てもらえますか？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              はい、乳幼児から学生のお子さままで一般皮膚科で診察しています。乳児湿疹、おむつかぶれ、乾燥肌、とびひ、みずいぼなどお気軽にご相談ください。ベビーカーのまま入れる院内設計です。
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal style="--i: 3;">
+            <summary>
+              <span class="faq-q"><span class="faq-q__badge">Q</span>美容施術の当日はメイクをして行っても大丈夫ですか？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              はい、パウダールームにクレンジング・洗顔料・基礎化粧品をご用意しておりますので、メイクをしたままご来院いただけます。なお、施術内容によっては当日のメイクを控えていただく場合があるため、ご予約時にご案内します。
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal style="--i: 4;">
+            <summary>
+              <span class="faq-q"><span class="faq-q__badge">Q</span>クレジットカードや電子マネーは使えますか？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              現金のほか、各種クレジットカード（VISA / Mastercard / JCB / American Express）および交通系電子マネーをご利用いただけます。
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 15. 予約CTAセクション（WEB予約 / LINE / 電話を色分け） ========== -->
+    <section class="cta-section" id="reserve">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-en">Reservation</span>
+          <h2 class="section-title">ご予約・お問い合わせ</h2>
+          <p class="section-lead">ご都合に合わせて3つの窓口をご用意しています。美容皮膚科はWEBまたはLINEよりご予約ください。</p>
+        </div>
+
+        <div class="cta-cards">
+          <div class="cta-card cta-card--web" data-reveal style="--i: 0;">
+            <span class="cta-card__tag">24時間受付</span>
+            <h3 class="cta-card__title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              WEB予約・順番受付
+            </h3>
+            <p class="cta-card__desc">一般皮膚科の当日順番受付、美容皮膚科の日時予約・事前WEB問診を24時間お手続きいただけます。</p>
+            <button type="button" class="cta-card__action" data-open-modal="web">WEB予約画面を開く</button>
+          </div>
+
+          <div class="cta-card cta-card--line" data-reveal style="--i: 1;">
+            <span class="cta-card__tag">トークから簡単</span>
+            <h3 class="cta-card__title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              LINE公式アカウント予約
+            </h3>
+            <p class="cta-card__desc">友だち追加のうえ、メニュー画面から予約・変更・リマインド通知の受け取りが可能です。</p>
+            <button type="button" class="cta-card__action" data-open-modal="line">LINE予約の案内を見る</button>
+          </div>
+
+          <div class="cta-card cta-card--tel" data-reveal style="--i: 2;">
+            <span class="cta-card__tag">診療時間内受付</span>
+            <h3 class="cta-card__title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.77.65 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.48-1.22a2 2 0 0 1 2.11-.45c.83.31 1.7.53 2.6.65A2 2 0 0 1 22 16.92z"/></svg>
+              お電話でのお問い合わせ
+            </h3>
+            <p class="cta-card__desc">急な皮膚トラブルや受診前の確認事項などはお電話にて承ります（9:30〜17:45／木日祝休）。</p>
+            <a href="tel:03-0000-0000" class="cta-card__action">03-0000-0000</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 16. フッター ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__title">つむぎ皮膚科・美容皮膚科</div>
+          <p>〒152-0000 東京都目黒区自由が丘0-0-0 つむぎメディカルビル3F<br>TEL：03-0000-0000（サンプル用ダミー番号）<br>診療科：皮膚科・美容皮膚科</p>
+        </div>
+
+        <div>
+          <div class="footer__heading">診療案内・医院情報</div>
+          <ul class="footer__links">
+            <li><a href="#concerns">お悩みから探す</a></li>
+            <li><a href="#general">一般皮膚科（保険診療）</a></li>
+            <li><a href="#beauty">美容皮膚科（自費診療）</a></li>
+            <li><a href="#fee">料金表（税込）</a></li>
+            <li><a href="#first-visit">初めての方へ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__heading">院内掲示・施設基準（法定掲示枠）</div>
+          <ul class="footer__links">
+            <li><a href="#hours">診療時間・休診日</a></li>
+            <li><a href="#doctor">医師紹介・資格</a></li>
+            <li><a href="#access">アクセス・提携駐車場</a></li>
+            <li><a href="#faq">よくあるご質問</a></li>
+            <li><span style="opacity:0.82;">医療DX推進体制整備加算・明細書発行体制等（実サイト公開時に掲示）</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-notice">
+        <strong>【サンプルサイトに関するご注意】</strong>
+        本ページは、皮膚科・美容皮膚科クリニック向けWebサイト制作のための<strong>架空のサンプルサイト（デザインモックアップ）</strong>です。記載されている医院名、医師名、住所、電話番号（03-0000-0000）、診療時間、料金等はすべて仮の設定であり、実在の医療機関・人物とは一切関係ありません。医療広告ガイドラインに配慮し、誇大な表現・治療効果の断定・患者様の体験談・ビフォーアフター写真は使用していません。
+      </div>
+
+      <p class="footer__copy">&copy; 2026 Tsumugi Dermatology &amp; Aesthetic Clinic (Sample Mockup)</p>
+    </div>
+  </footer>
+
+  <!-- ========== スマホ下部固定バー（WEB予約＋電話） ========== -->
+  <div class="mobile-bar" role="navigation" aria-label="スマホ用固定予約バー">
+    <button type="button" class="mobile-bar__btn mobile-bar__btn--web" data-open-modal="web">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <span>WEB予約<small>24時間受付</small></span>
+    </button>
+    <a href="tel:03-0000-0000" class="mobile-bar__btn mobile-bar__btn--tel">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.77.65 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.48-1.22a2 2 0 0 1 2.11-.45c.83.31 1.7.53 2.6.65A2 2 0 0 1 22 16.92z"/></svg>
+      <span>電話する<small>03-0000-0000</small></span>
+    </a>
+  </div>
+
+  <!-- ========== 予約プレビューモーダル（サンプル用） ========== -->
+  <div class="modal-backdrop" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button type="button" class="modal__close" id="modalClose" aria-label="閉じる">&times;</button>
+      <div class="modal__eyebrow" id="modalEyebrow">SAMPLE PREVIEW</div>
+      <h3 class="modal__title" id="modalTitle">WEB予約・順番受付のご案内</h3>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
