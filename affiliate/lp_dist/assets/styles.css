@@ -235,13 +235,10 @@ summary:focus-visible,
   margin-bottom: 24px;
 }
 
-.section__kicker {
-  font-size: 12px;
+.emph {
+  color: #c9331f;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--cta-teal);
-  margin: 0 0 4px;
+  font-size: 1.07em;
 }
 
 .section__title {

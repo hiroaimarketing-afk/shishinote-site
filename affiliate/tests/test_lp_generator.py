@@ -9,8 +9,10 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from dataclasses import replace
 from html.parser import HTMLParser
 from pathlib import Path
+from unittest.mock import patch
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SRC_DIR = REPO_ROOT / "src"
@@ -19,6 +21,7 @@ if str(SRC_DIR) not in sys.path:
 
 from lp_generator.assets import UTM_PROPAGATION_JS, merge_utm_params, sanitize_utm_value  # noqa: E402
 from lp_generator.compliance_check import audit_generated_text, extract_visible_text  # noqa: E402
+from lp_generator.content_data import get_profile_editorial_content  # noqa: E402
 from lp_generator.generator import build_all_profiles, build_profile  # noqa: E402
 from lp_generator.loader import (  # noqa: E402
     DEFAULT_CONFIG_DIR,
@@ -110,6 +113,7 @@ class TestLpGeneratorCore(unittest.TestCase):
             html_text = (out_dir / "aga" / "index.html").read_text(encoding="utf-8")
 
         self.assertIn("大きく変わらない", html_text)
+        self.assertNotIn("section__kicker", html_text)
         self.assertIn('<h2 class="operator-box__title">運営者について</h2>', html_text)
         for title in ("総額とコスパ", "アフターフォロー", "手続きのしやすさ"):
             self.assertIn(f'<article class="axis-card"><h3>{title}</h3>', html_text)
@@ -129,6 +133,44 @@ class TestLpGeneratorCore(unittest.TestCase):
             "副作用（性欲減退）とどう向き合ったか",
         ):
             self.assertIn(f'<article class="practice-card"><h3>{title}</h3>', html_text)
+
+    def test_aga_lp_v3_renders_emphasis_and_editorial_headings(self) -> None:
+        profile = self.config.profiles["aga"]
+        offer_count = len(self.config.offers_by_profile["aga"])
+        editorial = replace(
+            get_profile_editorial_content(profile, offer_count),
+            hero_lead="**比較条件**と**<確認事項>**、末尾の ** はそのまま",
+            criteria_title="私が比較するときに見る条件",
+            criteria_desc="契約前に確認したい条件を整理します。",
+            comparison_title="候補{count}社を見比べる",
+            comparison_desc="各社の条件を確認できます。",
+            details_title="各候補の特徴と注意点",
+            faq_title="検討中によく出る疑問",
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            with patch("lp_generator.html_renderer.get_profile_editorial_content", return_value=editorial):
+                summary = build_profile("aga", output_dir=out_dir)
+            self.assertTrue(summary.compliance_passed)
+            html_text = (out_dir / "aga" / "index.html").read_text(encoding="utf-8")
+            portal_html = (out_dir / "index.html").read_text(encoding="utf-8")
+
+        self.assertNotIn("section__kicker", portal_html)
+        self.assertIn(
+            '<strong class="emph">比較条件</strong>と'
+            '<strong class="emph">&lt;確認事項&gt;</strong>、末尾の ** はそのまま',
+            html_text,
+        )
+        for title in (
+            editorial.criteria_title,
+            f"候補{offer_count}社を見比べる",
+            editorial.details_title,
+            editorial.faq_title,
+        ):
+            self.assertIn(f'<h2 class="section__title">{title}</h2>', html_text)
+        for desc in (editorial.criteria_desc, editorial.comparison_desc):
+            self.assertIn(f'<p class="section__desc">{desc}</p>', html_text)
 
     def test_build_all_profiles_isolated(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

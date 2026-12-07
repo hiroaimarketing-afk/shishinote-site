@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+import re
 from typing import Iterable
 
 from .assets import UTM_PROPAGATION_JS
@@ -18,6 +19,10 @@ PUBLIC_PRICING_NOTICE = (
 
 def _esc(value: str) -> str:
     return html.escape(str(value), quote=True)
+
+
+def _rich(value: str) -> str:
+    return re.sub(r"\*\*(.+?)\*\*", r'<strong class="emph">\1</strong>', _esc(value))
 
 
 def _format_pr_banner_text(profile: ProfileSpec) -> str:
@@ -54,7 +59,7 @@ def render_profile_lp_html(
     axes_cards_html = ""
     if editorial.selection_axes:
         axis_cards = "\n".join(
-            f'          <article class="axis-card"><h3>{_esc(axis.title)}</h3><p>{_esc(axis.detail)}</p></article>'
+            f'          <article class="axis-card"><h3>{_esc(axis.title)}</h3><p>{_rich(axis.detail)}</p></article>'
             for axis in editorial.selection_axes
         )
         axes_cards_html = f'''
@@ -67,7 +72,7 @@ def render_profile_lp_html(
         operator_html = f'''
         <div class="operator-box">
           <h2 class="operator-box__title">運営者について</h2>
-          <p>{_esc(editorial.operator_profile)}</p>
+          <p>{_rich(editorial.operator_profile)}</p>
         </div>'''
 
     practice_nav_html = ""
@@ -75,7 +80,7 @@ def render_profile_lp_html(
     if editorial.practice_notes:
         practice_nav_html = '\n        <a href="#practice">運営者の実践メモ</a>'
         practice_cards = "\n".join(
-            f'          <article class="practice-card"><h3>{_esc(note.title)}</h3><p>{_esc(note.body)}</p></article>'
+            f'          <article class="practice-card"><h3>{_esc(note.title)}</h3><p>{_rich(note.body)}</p></article>'
             for note in editorial.practice_notes
         )
         practice_html = f'''
@@ -215,38 +220,38 @@ def render_profile_lp_html(
               <span class="step-card__dur">{_esc(step.duration)}</span>
             </div>
             <h3>{_esc(step.title)}</h3>
-            <p>{_esc(step.detail)}</p>
-            <p class="step-card__check"><strong>確認ポイント:</strong> {_esc(step.checkpoint)}</p>
+            <p>{_rich(step.detail)}</p>
+            <p class="step-card__check"><strong>確認ポイント:</strong> {_rich(step.checkpoint)}</p>
           </div>"""
         for step in editorial.steps
     )
 
     checklist_html = "\n".join(
-        f"            <li>{_esc(item)}</li>" for item in editorial.consultation_checklist
+        f"            <li>{_rich(item)}</li>" for item in editorial.consultation_checklist
     )
 
     duration_cost_html = "\n".join(
-        f"              <li>{_esc(item)}</li>" for item in editorial.duration_and_cost_guide
+        f"              <li>{_rich(item)}</li>" for item in editorial.duration_and_cost_guide
     )
     side_effects_html = "\n".join(
-        f"              <li>{_esc(item)}</li>" for item in editorial.side_effects_list
+        f"              <li>{_rich(item)}</li>" for item in editorial.side_effects_list
     )
     not_suitable_html = "\n".join(
-        f"              <li>{_esc(item)}</li>" for item in editorial.not_suitable_overview
+        f"              <li>{_rich(item)}</li>" for item in editorial.not_suitable_overview
     )
 
     faqs_html = "\n".join(
         f"""          <details class="faq-item">
             <summary>Q. {_esc(faq.question)}</summary>
             <div class="faq-item__body">
-              <p>{_esc(faq.answer)}</p>
+              <p>{_rich(faq.answer)}</p>
             </div>
           </details>"""
         for faq in editorial.faqs
     )
 
     stance_html = "\n".join(
-        f'          <div class="stance-card">{_esc(point)}</div>' for point in editorial.stance_points
+        f'          <div class="stance-card">{_rich(point)}</div>' for point in editorial.stance_points
     )
 
     disclaimers_li = "\n".join(
@@ -296,7 +301,7 @@ def render_profile_lp_html(
       <div class="container">
         <span class="hero__eyebrow">{_esc(editorial.eyebrow)}</span>
         <h1>{_esc(editorial.hero_title)}</h1>
-        <p class="hero__lead">{_esc(editorial.hero_lead)}</p>{operator_html}
+        <p class="hero__lead">{_rich(editorial.hero_lead)}</p>{operator_html}
 
         <div class="stance-grid">
 {stance_html}
@@ -311,9 +316,8 @@ def render_profile_lp_html(
     <section class="section" id="criteria">
       <div class="container">
         <div class="section__header">
-          <p class="section__kicker">Selection Criteria</p>
-          <h2 class="section__title">30〜45歳男性が失敗しにくい比較の軸</h2>
-          <p class="section__desc">広告のキャッチコピーではなく、継続時の総額・相談体制・解約条件といった実務的な基準で横並び比較することが重要です。</p>
+          <h2 class="section__title">{_esc(editorial.criteria_title)}</h2>
+          <p class="section__desc">{_esc(editorial.criteria_desc)}</p>
         </div>{axes_cards_html}
         <ul class="axes-list">
 {axes_html}
@@ -324,9 +328,8 @@ def render_profile_lp_html(
     <section class="section section--alt" id="comparison">
       <div class="container">
         <div class="section__header">
-          <p class="section__kicker">Comparison Matrix</p>
-          <h2 class="section__title">主要{len(offers)}社の条件比較一覧表</h2>
-          <p class="section__desc">料金はすべて参考目安（自由診療・要公式確認）です。まずは条件を俯瞰し、気になる2社程度の公式条件を見比べるのが合理的です。</p>
+          <h2 class="section__title">{_esc(editorial.comparison_title.replace("{count}", str(len(offers))))}</h2>
+          <p class="section__desc">{_esc(editorial.comparison_desc)}</p>
         </div>
 
         <p class="table-hint">※スマートフォンでは表を左右にスクロールして全項目を確認できます。</p>
@@ -356,8 +359,7 @@ def render_profile_lp_html(
     <section class="section" id="details">
       <div class="container">
         <div class="section__header">
-          <p class="section__kicker">Detailed Breakdown</p>
-          <h2 class="section__title">各クリニックの詳細評価（強み・デメリット・合わない人）</h2>
+          <h2 class="section__title">{_esc(editorial.details_title)}</h2>
           <p class="section__desc">どの選択肢にも向き不向きがあります。メリットだけでなく、デメリット・副作用リスク・合わない人の特徴を必ず確認してください。</p>
         </div>
 
@@ -370,7 +372,6 @@ def render_profile_lp_html(
     <section class="section section--alt" id="steps">
       <div class="container">
         <div class="section__header">
-          <p class="section__kicker">Process Guide</p>
           <h2 class="section__title">{_esc(editorial.steps_heading)}</h2>
           <p class="section__desc">{_esc(editorial.steps_intro)}</p>
         </div>
@@ -391,9 +392,8 @@ def render_profile_lp_html(
     <section class="section" id="risks">
       <div class="container">
         <div class="section__header">
-          <p class="section__kicker">Risks &amp; Medical Disclosure</p>
           <h2 class="section__title">{_esc(editorial.risks_heading)}</h2>
-          <p class="section__desc">{_esc(editorial.risks_summary)}</p>
+          <p class="section__desc">{_rich(editorial.risks_summary)}</p>
         </div>
 
         <div class="risk-panel" role="note">
@@ -427,8 +427,7 @@ def render_profile_lp_html(
     <section class="section section--alt" id="faq">
       <div class="container">
         <div class="section__header">
-          <p class="section__kicker">FAQ</p>
-          <h2 class="section__title">よくある不安・疑問への回答</h2>
+          <h2 class="section__title">{_esc(editorial.faq_title)}</h2>
           <p class="section__desc">検討段階で特に多い「勧誘」「プライバシー」「副作用・解約」に関する疑問を整理しました。</p>
         </div>
 
@@ -534,7 +533,6 @@ def render_portal_index_html(
     <section class="section">
       <div class="container">
         <div class="section__header">
-          <p class="section__kicker">Published Profiles</p>
           <h2 class="section__title">公開比較LP一覧</h2>
           <p class="section__desc">1アカウント＝1メインジャンル原則に基づき、各専門比較LPへ進めます（流入時のUTMパラメータは自動で引き継がれます）。</p>
         </div>
