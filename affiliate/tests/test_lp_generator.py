@@ -184,6 +184,31 @@ class TestLpGeneratorCore(unittest.TestCase):
                 self.assertTrue((out_dir / pid / "index.html").exists())
                 self.assertTrue((out_dir / pid / "note_article.md").exists())
 
+    def test_aga_lp_v5_verdict_cards_and_compare_link(self) -> None:
+        profile = self.config.profiles["aga"]
+        offers = self.config.offers_by_profile["aga"]
+        editorial = get_profile_editorial_content(profile, len(offers))
+        with tempfile.TemporaryDirectory() as tmp:
+            build_profile("aga", output_dir=Path(tmp))
+            html_text = (Path(tmp) / "aga" / "index.html").read_text(encoding="utf-8")
+
+        verdict_start = '<section class="section verdict" id="verdict">'
+        self.assertIn(verdict_start, html_text)
+        self.assertLess(html_text.index('<section class="hero">'), html_text.index(verdict_start))
+        self.assertLess(html_text.index(verdict_start), html_text.index('<nav class="toc-box"'))
+        verdict = html_text.split(verdict_start, 1)[1].split("</section>", 1)[0]
+        cards = re.findall(r'<article class="verdict-card">(.*?)</article>', verdict, re.S)
+        self.assertEqual(len(cards), len(editorial.verdict_offer_ids))
+        collector = _LinkCollector()
+        collector.feed("".join(cards))
+        self.assertEqual([link["data-offer-id"] for link in collector.links], editorial.verdict_offer_ids)
+        for link in collector.links:
+            self.assertEqual(link["data-cta-link"], "true")
+            self.assertEqual(link["rel"], "noopener noreferrer sponsored")
+        compare_link = f'<a href="#comparison">{escape(editorial.verdict_compare_link_text)}</a>'
+        self.assertIn(escape(editorial.verdict_compare_label).replace("[[compare]]", compare_link), verdict)
+        self.assertNotIn("[[compare]]", verdict)
+
     def test_lp_v4_toc_links_match_existing_section_headings(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             out_dir = Path(tmp)
@@ -200,11 +225,14 @@ class TestLpGeneratorCore(unittest.TestCase):
                     self.assertIn('<h2 class="toc-box__title">目次</h2>', toc[1])
                     self.assertIn('<ol class="toc-box__list">', toc[1])
                     links = re.findall(r'<li><a href="#([^"]+)">([^<]+)</a></li>', toc[1])
-                    section_ids = ["criteria", "comparison", "details"]
+                    section_ids = ["criteria"]
                     if profile_id == "aga":
-                        section_ids.append("practice")
-                    section_ids.extend(("steps", "risks", "faq"))
+                        section_ids = ["verdict", "criteria", "practice"]
+                    section_ids.extend(("steps", "risks", "comparison", "details", "faq"))
                     self.assertEqual([section_id for section_id, _ in links], section_ids)
+                    self.assertEqual(re.findall(r'<section [^>]* id="([^"]+)">', html_text), section_ids)
+                    nav = html_text.split('<nav class="site-nav"', 1)[1].split("</nav>", 1)[0]
+                    self.assertEqual(re.findall(r'<a href="#([^"]+)">', nav), section_ids)
                     for section_id, title in links:
                         section = html_text.split(f'id="{section_id}">', 1)[1].split("</section>", 1)[0]
                         self.assertIn(f'<h2 class="section__title">{title}</h2>', section)

@@ -67,6 +67,12 @@ class ProfileEditorialContent:
     practice_notes_heading: str = ""
     practice_notes_intro: str = ""
     practice_notes: list[PracticeNote] = field(default_factory=list)
+    verdict_heading: str = ""
+    verdict_body: str = ""
+    verdict_offer_ids: list[str] = field(default_factory=list)
+    verdict_reasons: dict[str, str] = field(default_factory=dict)
+    verdict_compare_label: str = ""
+    verdict_compare_link_text: str = "ココ"
     operator_profile: str = ""
     criteria_title: str = "30〜45歳男性が失敗しにくい比較の軸"
     criteria_desc: str = "広告のキャッチコピーではなく、継続時の総額・相談体制・解約条件といった実務的な基準で横並び比較することが重要です。"
@@ -204,9 +210,22 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
             criteria_title="私がクリニック選びで見る3つの軸",
             criteria_desc="派手な広告コピーより、続けられる総額・相談しやすさ・手続きの楽さだけを見る。",
             comparison_title="主要{count}社の料金・条件をざっくり一覧比較",
-            comparison_desc="料金は参考目安（自由診療・要公式確認）。まずは一覧で絞って、気になる2社を公式で見てみて。",
+            comparison_desc=f"ここからは{offer_count}社ぜんぶの比較。結論だけ分かればいい人は上の2社で十分なので、他の選択肢も一通り見比べたい人だけどうぞ（料金は参考目安・自由診療・要公式確認）。",
             details_title="各社のリアルな特徴と合わない人",
             faq_title="勧誘・バレ対策・解約など気になる疑問まとめ",
+            verdict_heading="結論から言うと、迷ったらこの2社でいいと思ってます",
+            verdict_body=(
+                "処方される薬はどの院でも大きく変わらないので、**コスパと手続きの楽さ**で選ぶなら私としてはこの2社で十分だと思ってます。"
+                "長く付き合うものだからこそ、**毎月の負担と手間のかからなさ**が合えばそれでOK。"
+                "下にリンクを載せておくので、気になったほうから軽く見てみてください。"
+            ),
+            verdict_offer_ids=["aga_dmm_online", "aga_clinic_for"],
+            verdict_reasons={
+                "aga_dmm_online": "私が実際に使っているのがここで、年間プラン月約3,000円（ミノキシジル5mg＋フィナステリド1mg）かつ全部オンラインで完結するのがとにかく楽です。",
+                "aga_clinic_for": "オンライン診療の実績が多いうえに対面の院もあるので、「直接顔を見て相談したい」という人には安心感があります。",
+            },
+            verdict_compare_label=f"{offer_count}社ぜんぶをちゃんと比べたい人は [[compare]] から下の比較表で見てください。",
+            verdict_compare_link_text="ココ",
             practice_notes_heading="私の実践メモ（続けるコツと副作用の話）",
             practice_notes_intro="あくまで私個人の工夫と感想。医学的な推奨ではなく個人差あり。不安があれば自己判断せず医師に相談を。",
             selection_axes=[

@@ -370,6 +370,15 @@ summary:focus-visible,
   border-radius: 8px;
 }
 
+.verdict {
+  background-color: var(--surface);
+}
+
+.verdict-cards {
+  margin-top: 24px;
+}
+
+.verdict-cards,
 .axes-cards,
 .practice-grid {
   display: grid;
@@ -381,10 +390,12 @@ summary:focus-visible,
   margin-bottom: 24px;
 }
 
+.verdict-cards,
 .practice-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.verdict-card,
 .axis-card,
 .practice-card {
   padding: 18px 20px;
@@ -395,6 +406,7 @@ summary:focus-visible,
 }
 
 .operator-box__title,
+.verdict-card h3,
 .axis-card h3,
 .practice-card h3 {
   margin: 0 0 10px;
@@ -403,6 +415,7 @@ summary:focus-visible,
 }
 
 .operator-box p,
+.verdict-card p,
 .axis-card p,
 .practice-card p {
   margin: 0 0 12px;
@@ -1089,6 +1102,7 @@ summary:focus-visible,
 }
 
 @media (max-width: 640px) {
+  .verdict-cards,
   .axes-cards,
   .practice-grid {
     grid-template-columns: minmax(0, 1fr);

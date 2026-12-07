@@ -52,22 +52,68 @@ def render_profile_lp_html(
     col_price, col_consult, col_refund, col_delivery, col_best = editorial.table_columns
     col_cta = "公式サイト（PR）"
     comparison_title = editorial.comparison_title.replace("{count}", str(len(offers)))
-    toc_sections = [
-        ("criteria", editorial.criteria_title),
-        ("comparison", comparison_title),
-        ("details", editorial.details_title),
-    ]
+    sections = []
+    if editorial.verdict_heading:
+        sections.append(("verdict", editorial.verdict_heading, "結論"))
+    sections.append(("criteria", editorial.criteria_title, "比較の軸"))
     if editorial.practice_notes:
-        toc_sections.append(("practice", editorial.practice_notes_heading))
-    toc_sections.extend((
-        ("steps", editorial.steps_heading),
-        ("risks", editorial.risks_heading),
-        ("faq", editorial.faq_title),
+        sections.append(("practice", editorial.practice_notes_heading, "運営者の実践メモ"))
+    sections.extend((
+        ("steps", editorial.steps_heading, "受診の流れ"),
+        ("risks", editorial.risks_heading, "デメリット・副作用"),
+        ("comparison", comparison_title, "比較表"),
+        ("details", editorial.details_title, "各社詳細"),
+        ("faq", editorial.faq_title, "よくある質問"),
     ))
     toc_links_html = "\n".join(
         f'          <li><a href="#{section_id}">{_esc(title)}</a></li>'
-        for section_id, title in toc_sections
+        for section_id, title, _ in sections
     )
+    nav_links_html = "\n".join(
+        f'        <a href="#{section_id}">{label}</a>'
+        for section_id, _, label in sections
+    )
+
+    verdict_html = ""
+    if editorial.verdict_heading:
+        offers_by_id = {offer.offer_id: offer for offer in offers}
+        verdict_cards = []
+        for offer_id in editorial.verdict_offer_ids:
+            offer = offers_by_id.get(offer_id)
+            if offer is None:
+                continue
+            meta = resolve_offer_display_meta(offer)
+            verdict_cards.append(
+                f"""          <article class="verdict-card">
+            <h3>{_esc(offer.name)}</h3>
+            <span class="pill">{_esc(meta.provider_label)}</span>
+            <p>{_esc(offer.price_placeholder)}</p>
+            <p>{_esc(editorial.verdict_reasons.get(offer_id, ""))}</p>
+            <a class="cta-btn" href="{_esc(offer.affiliate_url_placeholder)}" data-cta-link="true" data-offer-id="{_esc(offer_id)}" target="_blank" rel="noopener noreferrer sponsored">公式サイトで最新条件を確認（PR）</a>
+          </article>"""
+            )
+
+        compare_html = ""
+        if editorial.verdict_compare_label:
+            compare_link = f'<a href="#comparison">{_esc(editorial.verdict_compare_link_text)}</a>'
+            compare_label = _esc(editorial.verdict_compare_label).replace("[[compare]]", compare_link)
+            compare_html = f'\n        <p>{compare_label}</p>'
+
+        verdict_cards_html = ""
+        if verdict_cards:
+            cards = "\n".join(verdict_cards)
+            verdict_cards_html = f"""
+        <div class="verdict-cards">
+{cards}
+        </div>"""
+        verdict_html = f"""
+
+    <section class="section verdict" id="verdict">
+      <div class="container">
+        <h2 class="section__title">{_esc(editorial.verdict_heading)}</h2>
+        <p>{_rich(editorial.verdict_body)}</p>{compare_html}{verdict_cards_html}
+      </div>
+    </section>"""
 
     # 比較軸
     axes_html = "\n".join(
@@ -93,10 +139,8 @@ def render_profile_lp_html(
           <p>{_rich(editorial.operator_profile)}</p>
         </div>'''
 
-    practice_nav_html = ""
     practice_html = ""
     if editorial.practice_notes:
-        practice_nav_html = '\n        <a href="#practice">運営者の実践メモ</a>'
         practice_cards = "\n".join(
             f'          <article class="practice-card"><h3>{_esc(note.title)}</h3><p>{_rich(note.body)}</p></article>'
             for note in editorial.practice_notes
@@ -304,11 +348,7 @@ def render_profile_lp_html(
         <span>{_esc(profile.short_name)}</span>
       </a>
       <nav class="site-nav" aria-label="ページ内ナビゲーション">
-        <a href="#comparison">比較表</a>
-        <a href="#details">各社詳細</a>{practice_nav_html}
-        <a href="#steps">受診の流れ</a>
-        <a href="#risks">デメリット・副作用</a>
-        <a href="#faq">よくある質問</a>
+{nav_links_html}
         <a href="{_esc(portal_href)}" data-utm-passthrough="true">ジャンル一覧</a>
       </nav>
     </div>
@@ -329,7 +369,7 @@ def render_profile_lp_html(
           <strong>【参考料金・最新情報確認のお願い】</strong> {_esc(PUBLIC_PRICING_NOTICE)}
         </div>
       </div>
-    </section>
+    </section>{verdict_html}
 
     <div class="container">
       <nav class="toc-box" aria-label="目次">
@@ -349,50 +389,6 @@ def render_profile_lp_html(
         <ul class="axes-list">
 {axes_html}
         </ul>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="comparison">
-      <div class="container">
-        <div class="section__header">
-          <h2 class="section__title">{_esc(comparison_title)}</h2>
-          <p class="section__desc">{_esc(editorial.comparison_desc)}</p>
-        </div>
-
-        <p class="table-hint">※スマートフォンでは表を左右にスクロールして全項目を確認できます。</p>
-        <div class="table-scroll" role="region" aria-label="主要クリニック比較表" tabindex="0">
-          <table class="compare-table" role="table">
-            <caption>{_esc(profile.display_name)} 主要{len(offers)}社比較表</caption>
-            <thead role="rowgroup">
-              <tr role="row">
-                <th scope="col" role="columnheader">クリニック / サービス</th>
-                <th scope="col" role="columnheader">{_esc(col_price)}</th>
-                <th scope="col" role="columnheader">{_esc(col_consult)}</th>
-                <th scope="col" role="columnheader">{_esc(col_refund)}</th>
-                <th scope="col" role="columnheader">{_esc(col_delivery)}</th>
-                <th scope="col" role="columnheader">{_esc(col_best)}</th>
-                <th scope="col" role="columnheader">{_esc(col_cta)}</th>
-              </tr>
-            </thead>
-            <tbody role="rowgroup">
-{table_rows_html}
-            </tbody>
-          </table>
-        </div>
-        <p class="table-footnote">※上記料金・診察料・全額返金保証等の条件は参考目安です。キャンペーンやプラン改定により変動するため、申込前に必ず各公式サイトで最新条件をご確認ください。</p>
-      </div>
-    </section>
-
-    <section class="section" id="details">
-      <div class="container">
-        <div class="section__header">
-          <h2 class="section__title">{_esc(editorial.details_title)}</h2>
-          <p class="section__desc">どの選択肢にも向き不向きがあります。メリットだけでなく、デメリット・副作用リスク・合わない人の特徴を必ず確認してください。</p>
-        </div>
-
-        <div class="offer-stack">
-{offer_cards_html}
-        </div>
       </div>
     </section>{practice_html}
 
@@ -447,6 +443,50 @@ def render_profile_lp_html(
 {not_suitable_html}
             </ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="comparison">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">{_esc(comparison_title)}</h2>
+          <p class="section__desc">{_esc(editorial.comparison_desc)}</p>
+        </div>
+
+        <p class="table-hint">※スマートフォンでは表を左右にスクロールして全項目を確認できます。</p>
+        <div class="table-scroll" role="region" aria-label="主要クリニック比較表" tabindex="0">
+          <table class="compare-table" role="table">
+            <caption>{_esc(profile.display_name)} 主要{len(offers)}社比較表</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">クリニック / サービス</th>
+                <th scope="col" role="columnheader">{_esc(col_price)}</th>
+                <th scope="col" role="columnheader">{_esc(col_consult)}</th>
+                <th scope="col" role="columnheader">{_esc(col_refund)}</th>
+                <th scope="col" role="columnheader">{_esc(col_delivery)}</th>
+                <th scope="col" role="columnheader">{_esc(col_best)}</th>
+                <th scope="col" role="columnheader">{_esc(col_cta)}</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+{table_rows_html}
+            </tbody>
+          </table>
+        </div>
+        <p class="table-footnote">※上記料金・診察料・全額返金保証等の条件は参考目安です。キャンペーンやプラン改定により変動するため、申込前に必ず各公式サイトで最新条件をご確認ください。</p>
+      </div>
+    </section>
+
+    <section class="section" id="details">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">{_esc(editorial.details_title)}</h2>
+          <p class="section__desc">どの選択肢にも向き不向きがあります。メリットだけでなく、デメリット・副作用リスク・合わない人の特徴を必ず確認してください。</p>
+        </div>
+
+        <div class="offer-stack">
+{offer_cards_html}
         </div>
       </div>
     </section>

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "project": "sns-affiliate-ops",
-  "next_id": 21,
-  "updated_at": "2026-12-07T06:01:36Z",
+  "next_id": 22,
+  "updated_at": "2026-12-07T06:24:57Z",
   "issues": [
     {
       "id": 1,
@@ -554,6 +554,32 @@
       "completion_summary": "ガイド要点を反映: Geminiが行間1.8・余白拡大・リストドット化・注意ボックス独立化と赤字強調の厳選（15→7か所）を実施。Codexが目次ボックスと比較表のスマホ向けカード表示（data-label×30）を実装。unittest 103件全合格、build成功、全プロファイルcompliance PASS、PC/スマホのスクショで目視確認済み。",
       "reviewed_by": "qa-reviewer",
       "landed_at": "2026-12-07T06:01:36Z",
+      "last_test_cmd": "python -m unittest discover -s tests"
+    },
+    {
+      "id": 21,
+      "file": "021_lp_v5_verdict_first_structure.md",
+      "title": "LP v5: 結論ファースト構成（上部で2社提示・5社比較は末尾へ・体験中心の導線）",
+      "priority": "P1",
+      "status": "done",
+      "area": "area:web-lp",
+      "labels": [
+        "P1",
+        "area:web-lp",
+        "claimed:lp-launch",
+        "status:done"
+      ],
+      "blocked_by": [],
+      "claimed_by": "lp-launch",
+      "created_by": "fran",
+      "created_at": "2026-12-07T06:24:43Z",
+      "updated_at": "2026-12-07T06:24:57Z",
+      "claimed_at": "2026-12-07T06:24:46Z",
+      "completed_by": "lp-launch",
+      "completed_at": "2026-12-07T06:24:46Z",
+      "completion_summary": "結論セクション（DMM/クリフォアの2社カード＋『ココ』アンカーで下部比較表へ）を新設し、セクション順を 結論→軸→実践メモ→流れ→リスク→比較表→各社詳細→FAQ へ再編。文案はGemini執筆。unittest 104件全合格、build成功、全プロファイルcompliance PASS、生成HTMLで順序とリンク変換を検証、スクショ目視確認済み。",
+      "reviewed_by": "qa-reviewer",
+      "landed_at": "2026-12-07T06:24:57Z",
       "last_test_cmd": "python -m unittest discover -s tests"
     }
   ]
