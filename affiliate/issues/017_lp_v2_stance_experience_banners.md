@@ -1,13 +1,13 @@
 # #017 比較LP v2: スタンス転換（薬ではなく料金・フォロー・手続きで選ぶ）＋実体験セクション＋各社バナー枠の追加
 
 - **ID**: `#017`
-- **Status**: `open`
+- **Status**: `done`
 - **Priority**: `P1`
-- **Claimed By**: `unassigned`
-- **Labels**: `P1`, `area:web-lp`
+- **Claimed By**: `lp-launch`
+- **Labels**: `P1`, `area:web-lp`, `claimed:lp-launch`, `status:done`
 - **Blocked By**: None
 - **Created By**: `fran`
-- **Updated At**: `2026-12-07T04:18:11Z`
+- **Updated At**: `2026-12-07T04:24:01Z`
 
 ## Description
 
@@ -15,3 +15,8 @@
 
 ## Activity Log
 - `2026-12-07T04:18:11Z` **CREATED** by `fran`
+- `2026-12-07T04:20:12Z` **CLAIMED** by `lp-launch` (`status: in_progress`)
+- `2026-12-07T04:23:49Z` **COMPLETED -> IN_REVIEW** by `lp-launch`
+  - Summary: LP v2実装: AGAのFV・スタンスを『薬はどの院でも大きく変わらない、選定軸は料金/フォロー/手続き』へ転換。運営者プロフィールBox、選定軸3カード、各社カードへのバナー枠（data-banner-slot×5・提携後差替用）とフォロー/手続きspec、実践メモ4件のセクションを追加。他プロファイルとnote原稿は無変更。unittest 100件全合格、build --all成功・全プロファイルcompliance PASS、生成LPをスクリーンショットで目視確認済み。
+- `2026-12-07T04:24:01Z` **APPROVED & LANDED** by `qa-reviewer` (`status: done`)
+  - Test Command: `python -m unittest discover -s tests` -> PASS

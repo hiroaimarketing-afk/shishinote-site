@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .loader import OfferSpec, ProfileSpec
 
@@ -28,6 +28,20 @@ class OfferDisplayMeta:
     online_delivery: str
     best_for: str
     provider_label: str
+    followup_support: str = ""
+    procedure_ease: str = ""
+
+
+@dataclass(frozen=True)
+class SelectionAxis:
+    title: str
+    detail: str
+
+
+@dataclass(frozen=True)
+class PracticeNote:
+    title: str
+    body: str
 
 
 @dataclass(frozen=True)
@@ -49,6 +63,11 @@ class ProfileEditorialContent:
     side_effects_list: list[str]
     not_suitable_overview: list[str]
     faqs: list[FaqItem]
+    selection_axes: list[SelectionAxis] = field(default_factory=list)
+    practice_notes_heading: str = ""
+    practice_notes_intro: str = ""
+    practice_notes: list[PracticeNote] = field(default_factory=list)
+    operator_profile: str = ""
 
 
 # 案件ごとの比較表向け補足メタデータ（未知案件は安全デフォルトへ自動フォールバック）
@@ -58,30 +77,40 @@ OFFER_META_OVERRIDES: dict[str, OfferDisplayMeta] = {
         online_delivery="オンライン完結・24時間診療対応・プライバシー梱包配送（要公式確認）",
         best_for="多忙で夜や早朝にオンライン完結で受診し、まとめ買いも含め比較したい人",
         provider_label="オンライン専門クリニック",
+        followup_support="オンラインで再診・相談に対応（要公式確認）",
+        procedure_ease="予約〜診察〜配送までオンライン完結・定期便はマイページ管理（要公式確認）",
     ),
     "aga_clinic_for": OfferDisplayMeta(
         refund_policy="全額返金制度あり（初回適用条件・診察要件は公式要確認）",
         online_delivery="オンライン完結可・対面院あり・プライバシー配慮配送（要公式確認）",
         best_for="オンライン診療実績と対面クリニック併設の安心感を両立したい人",
         provider_label="オンライン＋対面クリニック",
+        followup_support="オンライン・対面の両方で相談可能（要公式確認）",
+        procedure_ease="マイページで定期の休止・解約手続きに対応（要公式確認）",
     ),
     "aga_levcli": OfferDisplayMeta(
         refund_policy="全額返金保証制度あり（条件・対象プランは公式要確認）",
         online_delivery="オンライン完結・最短15分目安診察・無地梱包配送配慮（要公式確認）",
         best_for="オンライン完結の手軽さと長期定期配送時の月額目安を重視する人",
         provider_label="オンライン専門クリニック",
+        followup_support="オンラインで再診・相談に対応（要公式確認）",
+        procedure_ease="予約〜診察までオンライン完結・最短15分目安（要公式確認）",
     ),
     "aga_hair_clinic": OfferDisplayMeta(
         refund_policy="条件付き返金制度等あり（対象プラン・条件は公式要確認）",
         online_delivery="専用アプリでオンライン＋対面使い分け・プライバシー配慮配送（要公式確認）",
         best_for="副作用フォローや体調管理を重視し、都度払い中心で検討したい人",
         provider_label="AGA専門（オンライン＋対面）",
+        followup_support="副作用フォロー・体調管理の相談体制を掲げる（要公式確認）",
+        procedure_ease="専用アプリでオンラインと対面を使い分け（要公式確認）",
     ),
     "aga_gorilla_clinic": OfferDisplayMeta(
         refund_policy="返金・解約規約あり（コース別規定は公式要確認）",
         online_delivery="対面通院ベース（男性専門院）・院内処方/相談",
         best_for="男性専用の対面環境で頭皮診断や注入治療も含めて相談したい人",
         provider_label="男性専門・対面クリニック",
+        followup_support="対面で頭皮診断・相談が可能（要公式確認）",
+        procedure_ease="対面通院ベース・院で予約と処方を完結（要公式確認）",
     ),
     "hr_gorilla_clinic": OfferDisplayMeta(
         refund_policy="中途解約規定あり（法令・院内規約は公式要確認）",
@@ -147,17 +176,85 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
     if profile.profile_id == "aga":
         return ProfileEditorialContent(
             eyebrow="30〜45歳男性向け｜一次条件整理・比較ガイド",
-            hero_title=f"オンラインAGAクリニック主要{offer_count}社を比較｜料金目安・診察料・返金条件と注意点を整理",
+            hero_title=f"AGAの薬はどの院でも大きく変わらない。だから「料金・フォロー・手続き」で選ぶ｜主要{offer_count}社の比較と運営者の実体験",
             hero_lead=(
-                "「生え際や頭頂部が気になり始めたが、仕事が忙しく通院できない」「高額な営業や副作用が不安」"
-                "という30〜45歳男性向けに、主要クリニックの料金目安・診察料・全額返金保証の条件・配送プライバシーを横並びで整理しました。"
-                "良い面だけでなく、デメリット・副作用リスク・合わない人の特徴までフラットに記載しています。"
+                "フィナステリドとミノキシジルが治療の軸になるのは、どのクリニックでも共通です。"
+                "用量や配合、オリジナル処方の有無に違いはあっても、薬の名前だけで選んでも大きな差はつきにくい。"
+                f"だからこのページでは、総額とコスパ、アフターフォロー、手続きのしやすさの3つで主要{offer_count}社を比較します。"
+                "運営者自身も24歳で生え際に気づき、市販育毛剤に約3万円を使い、月1万円超のクリニックで一度挫折した経験があります。"
+                "その遠回りを踏まえた実額・実体験ベースの整理です。"
             ),
             note_title=f"【30〜45歳男性向け】オンラインAGAクリニック主要{offer_count}社をフラットに比較｜料金目安・解約条件・副作用の注意点まとめ",
             stance_points=[
-                "結論ファースト：月額単価だけでなく「診察料・配送料・まとめ購入条件・解約しやすさ」を含めた総額視点で比較",
+                "薬で選ばない：主要成分は共通。選定の差がつくのは料金体系・フォロー体制・手続きの3軸と整理",
                 "デメリット併記：副作用リスク・初期脱毛・自由診療（保険適用外）の注意点・合わない人の特徴を省略せず記載",
                 "一次確認前提：料金や返金制度の適用条件は変動するため、申込前に必ず各公式サイトと医師説明で最新条件を確認",
+            ],
+            operator_profile=(
+                "運営者プロフィール：30代前半・元コンサル。"
+                "24歳で生え際の後退に気づき、市販育毛剤を約半年試して約3万円を無駄にした実感。"
+                "25歳で始めた最初のクリニックは月1万円超で、コスパに納得できず一度中断。"
+                "進行が気になり30歳でオンライン診療に切り替えて再開し、現在は年間プランで月約3,000円を継続中。"
+                "実額と実体験はプロフィール・運営者メモの範囲で開示し、個人が特定できる情報は掲載しません。"
+            ),
+            practice_notes_heading="運営者の実践メモ（継続の工夫と、副作用との向き合い方）",
+            practice_notes_intro="以下は運営者本人の実践と感想です。医学的な推奨ではなく、効果や感じ方には個人差があります。体調に不安がある場合は自己判断せず、処方を受けたクリニックの医師へ相談してください。",
+            selection_axes=[
+                SelectionAxis(
+                    title="総額とコスパ",
+                    detail=(
+                        "月額の安さではなく、診察料・配送料・2ヶ月目以降の通常価格・まとめ買いの解約条件まで含めた総額で比べる。"
+                        "運営者が月1万円超の院で挫折した理由もここにある。"
+                    ),
+                ),
+                SelectionAxis(
+                    title="アフターフォロー",
+                    detail=(
+                        "初期脱毛や副作用が出たときに、再診・相談窓口へすぐ繋がるか。"
+                        "治療は継続が前提だからこそ、困ったときの相談体制が院選びの差になる。"
+                    ),
+                ),
+                SelectionAxis(
+                    title="手続きのしやすさ",
+                    detail=(
+                        "予約の取りやすさ、診察のオンライン完結度、配送の梱包配慮、休止・解約がマイページで完結するか。"
+                        "忙しい人ほどこの差が継続率を左右する。"
+                    ),
+                ),
+            ],
+            practice_notes=[
+                PracticeNote(
+                    title="ピルケースを2か所に常備",
+                    body=(
+                        "飲み忘れがいちばんの敵だったので、ピルケースをカバンの中と机の上の両方に同じものを用意した。"
+                        "『置き場所を決める』だけで継続のハードルが下がったというのが本人の実感。"
+                    ),
+                ),
+                PracticeNote(
+                    title="睡眠は最低7時間を確保",
+                    body=(
+                        "気づいた当時は睡眠4時間の日も多かった。"
+                        "転職して労働時間を調整しやすい環境に移り、最低7時間の睡眠を確保するようにした。"
+                        "治療以前に、生活側の土台を整えることも継続の一部だと考えている。"
+                    ),
+                ),
+                PracticeNote(
+                    title="頭皮マッサージを欠かさない",
+                    body=(
+                        "薬の成分は血液で運ばれる、という考えから、頭皮が固くならないよう毎日のマッサージを習慣にしている。"
+                        "これは本人の考えに基づく実践であり、効果を保証するものではない。"
+                        "少なくとも『自分の頭皮の状態を毎日触って確認する』習慣として意味があったと感じている。"
+                    ),
+                ),
+                PracticeNote(
+                    title="副作用（性欲減退）とどう向き合ったか",
+                    body=(
+                        "服用中に性欲の減退を経験した。"
+                        "本人は亜鉛・アルギニン・シトルリンのサプリや下半身のトレーニングで、ある程度対応できたという実感がある（あくまで本人の対処であり、医学的な推奨ではない）。"
+                        "大事なのは、こうした変化が出たときに相談できる窓口があること。"
+                        "不安を抱えたまま自己判断でやめたり続けたりせず、診察で相談できる体制の院を選ぶべき、というのが実体験からの結論。"
+                    ),
+                ),
             ],
             table_columns=(
                 "月額料金目安（要公式確認）",

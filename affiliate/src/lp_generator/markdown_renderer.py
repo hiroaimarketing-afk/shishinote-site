@@ -35,6 +35,19 @@ def render_note_markdown(
 ) -> str:
     """note.com へそのまま貼り付けて公開できる比較記事 Markdown を生成する."""
     editorial = get_profile_editorial_content(profile, len(offers))
+    intro = editorial.hero_lead
+    stance_points = editorial.stance_points
+    # note記事はLP v2導入前の文案を維持する。
+    if profile.profile_id == "aga":
+        intro = (
+            "「生え際や頭頂部が気になり始めたが、仕事が忙しく通院できない」「高額な営業や副作用が不安」"
+            "という30〜45歳男性向けに、主要クリニックの料金目安・診察料・全額返金保証の条件・配送プライバシーを横並びで整理しました。"
+            "良い面だけでなく、デメリット・副作用リスク・合わない人の特徴までフラットに記載しています。"
+        )
+        stance_points = [
+            "結論ファースト：月額単価だけでなく「診察料・配送料・まとめ購入条件・解約しやすさ」を含めた総額視点で比較",
+            *stance_points[1:],
+        ]
     pr_callout = _format_pr_callout(profile)
     col_price, col_consult, col_refund, col_delivery, col_best = editorial.table_columns
 
@@ -46,13 +59,13 @@ def render_note_markdown(
         "",
         "## はじめに（この記事の結論とスタンス）",
         "",
-        editorial.hero_lead,
+        intro,
         "",
         "本記事は、同じ悩みを抱える30〜45歳男性の視点から、以下の3基準でフラットに整理しています。",
         "",
     ]
 
-    for point in editorial.stance_points:
+    for point in stance_points:
         lines.append(f"- {point}")
 
     lines.extend(

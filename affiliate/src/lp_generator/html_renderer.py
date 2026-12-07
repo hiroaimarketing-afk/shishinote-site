@@ -51,6 +51,46 @@ def render_profile_lp_html(
         f'          <li><span class="axes-list__num">{idx:02d}</span>{_esc(axis)}</li>'
         for idx, axis in enumerate(profile.comparison_axes, start=1)
     )
+    axes_cards_html = ""
+    if editorial.selection_axes:
+        axis_cards = "\n".join(
+            f'          <article class="axis-card"><h3>{_esc(axis.title)}</h3><p>{_esc(axis.detail)}</p></article>'
+            for axis in editorial.selection_axes
+        )
+        axes_cards_html = f'''
+        <div class="axes-cards">
+{axis_cards}
+        </div>'''
+
+    operator_html = ""
+    if editorial.operator_profile:
+        operator_html = f'''
+        <div class="operator-box">
+          <h2 class="operator-box__title">運営者について</h2>
+          <p>{_esc(editorial.operator_profile)}</p>
+        </div>'''
+
+    practice_nav_html = ""
+    practice_html = ""
+    if editorial.practice_notes:
+        practice_nav_html = '\n        <a href="#practice">運営者の実践メモ</a>'
+        practice_cards = "\n".join(
+            f'          <article class="practice-card"><h3>{_esc(note.title)}</h3><p>{_esc(note.body)}</p></article>'
+            for note in editorial.practice_notes
+        )
+        practice_html = f'''
+
+    <section class="section section--alt" id="practice">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">{_esc(editorial.practice_notes_heading)}</h2>
+          <p class="section__desc">{_esc(editorial.practice_notes_intro)}</p>
+        </div>
+        <div class="practice-grid">
+{practice_cards}
+        </div>
+      </div>
+    </section>'''
 
     # 比較テーブル行
     table_rows: list[str] = []
@@ -87,8 +127,25 @@ def render_profile_lp_html(
         if not disclaimers_str:
             disclaimers_str = "自由診療・最新条件は公式サイト要確認 / 効果・副作用には個人差あり"
 
+        banner_html = ""
+        if profile.profile_id == "aga":
+            banner_html = f'''
+            <div class="offer-banner" data-banner-slot="{_esc(offer.offer_id)}" role="img" aria-label="{_esc(offer.name)} 公式バナー掲載予定枠"><span class="offer-banner__name">{_esc(offer.name)}</span><span class="offer-banner__note">公式バナー（提携後に掲載）</span></div>'''
+        additional_specs_html = "".join(
+            f'''
+              <div class="spec-item">
+                <span class="spec-item__label">{_esc(label)}</span>
+                <div class="spec-item__val">{_esc(value)}</div>
+              </div>'''
+            for label, value in (
+                ("アフターフォロー", meta.followup_support),
+                ("手続きのしやすさ", meta.procedure_ease),
+            )
+            if value
+        )
+
         offer_cards.append(
-            f"""          <article class="offer-card" id="{_esc(offer.lp_anchor)}">
+            f"""          <article class="offer-card" id="{_esc(offer.lp_anchor)}">{banner_html}
             <div class="offer-card__head">
               <div>
                 <h3 class="offer-card__title">{idx}. {_esc(offer.name)}</h3>
@@ -118,7 +175,7 @@ def render_profile_lp_html(
               <div class="spec-item">
                 <span class="spec-item__label">{_esc(col_delivery)}</span>
                 <div class="spec-item__val">{_esc(meta.online_delivery)}</div>
-              </div>
+              </div>{additional_specs_html}
             </div>
 
             <div class="pros-cons-grid">
@@ -225,7 +282,7 @@ def render_profile_lp_html(
       </a>
       <nav class="site-nav" aria-label="ページ内ナビゲーション">
         <a href="#comparison">比較表</a>
-        <a href="#details">各社詳細</a>
+        <a href="#details">各社詳細</a>{practice_nav_html}
         <a href="#steps">受診の流れ</a>
         <a href="#risks">デメリット・副作用</a>
         <a href="#faq">よくある質問</a>
@@ -239,7 +296,7 @@ def render_profile_lp_html(
       <div class="container">
         <span class="hero__eyebrow">{_esc(editorial.eyebrow)}</span>
         <h1>{_esc(editorial.hero_title)}</h1>
-        <p class="hero__lead">{_esc(editorial.hero_lead)}</p>
+        <p class="hero__lead">{_esc(editorial.hero_lead)}</p>{operator_html}
 
         <div class="stance-grid">
 {stance_html}
@@ -257,7 +314,7 @@ def render_profile_lp_html(
           <p class="section__kicker">Selection Criteria</p>
           <h2 class="section__title">30〜45歳男性が失敗しにくい比較の軸</h2>
           <p class="section__desc">広告のキャッチコピーではなく、継続時の総額・相談体制・解約条件といった実務的な基準で横並び比較することが重要です。</p>
-        </div>
+        </div>{axes_cards_html}
         <ul class="axes-list">
 {axes_html}
         </ul>
@@ -308,7 +365,7 @@ def render_profile_lp_html(
 {offer_cards_html}
         </div>
       </div>
-    </section>
+    </section>{practice_html}
 
     <section class="section section--alt" id="steps">
       <div class="container">

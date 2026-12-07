@@ -102,6 +102,34 @@ class TestLpGeneratorCore(unittest.TestCase):
             self.assertIn("./aga/index.html", portal_html)
             self.assertIn("./hair_removal/index.html", portal_html)
 
+    def test_aga_lp_v2_editorial_content_and_offer_banners(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            summary = build_profile("aga", output_dir=out_dir)
+            self.assertTrue(summary.compliance_passed)
+            html_text = (out_dir / "aga" / "index.html").read_text(encoding="utf-8")
+
+        self.assertIn("大きく変わらない", html_text)
+        self.assertIn('<h2 class="operator-box__title">運営者について</h2>', html_text)
+        for title in ("総額とコスパ", "アフターフォロー", "手続きのしやすさ"):
+            self.assertIn(f'<article class="axis-card"><h3>{title}</h3>', html_text)
+
+        self.assertEqual(html_text.count("data-banner-slot="), 5)
+        for offer in self.config.offers_by_profile["aga"]:
+            self.assertIn(f'data-banner-slot="{offer.offer_id}"', html_text)
+        for label in ("アフターフォロー", "手続きのしやすさ"):
+            self.assertEqual(html_text.count(f'<span class="spec-item__label">{label}</span>'), 5)
+
+        self.assertIn('<a href="#practice">運営者の実践メモ</a>', html_text)
+        self.assertIn('<section class="section section--alt" id="practice">', html_text)
+        for title in (
+            "ピルケースを2か所に常備",
+            "睡眠は最低7時間を確保",
+            "頭皮マッサージを欠かさない",
+            "副作用（性欲減退）とどう向き合ったか",
+        ):
+            self.assertIn(f'<article class="practice-card"><h3>{title}</h3>', html_text)
+
     def test_build_all_profiles_isolated(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             out_dir = Path(tmp) / "dist_all"

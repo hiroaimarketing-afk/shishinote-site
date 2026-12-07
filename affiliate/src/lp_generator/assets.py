@@ -318,6 +318,54 @@ summary:focus-visible,
 }
 
 /* 選び方（比較軸） */
+.operator-box {
+  margin: 20px 0;
+  padding: 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--brand-navy);
+  border-radius: var(--radius-md);
+}
+
+.axes-cards,
+.practice-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.axes-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.practice-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.axis-card,
+.practice-card {
+  padding: 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.operator-box__title,
+.axis-card h3,
+.practice-card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  color: var(--brand-navy);
+}
+
+.operator-box p,
+.axis-card p,
+.practice-card p {
+  margin: 0;
+  color: var(--ink-secondary);
+}
+
 .axes-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -485,6 +533,30 @@ summary:focus-visible,
   border-radius: var(--radius-lg);
   padding: 24px;
   box-shadow: var(--shadow-sm);
+}
+
+.offer-banner {
+  display: grid;
+  place-content: center;
+  gap: 4px;
+  aspect-ratio: 4 / 1;
+  margin-bottom: 16px;
+  padding: 12px;
+  text-align: center;
+  background-color: var(--surface-subtle);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.offer-banner__name {
+  color: var(--brand-navy);
+  font-size: clamp(18px, 3vw, 26px);
+  font-weight: 700;
+}
+
+.offer-banner__note {
+  color: var(--ink-muted);
+  font-size: 12px;
 }
 
 .offer-card__head {
@@ -878,6 +950,10 @@ summary:focus-visible,
 }
 
 @media (max-width: 640px) {
+  .axes-cards,
+  .practice-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .hero {
     padding: 28px 0 24px;
   }
