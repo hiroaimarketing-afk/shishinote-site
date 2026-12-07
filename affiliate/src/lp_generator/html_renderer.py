@@ -50,6 +50,24 @@ def render_profile_lp_html(
     editorial = get_profile_editorial_content(profile, len(offers))
     pr_text = _format_pr_banner_text(profile)
     col_price, col_consult, col_refund, col_delivery, col_best = editorial.table_columns
+    col_cta = "公式サイト（PR）"
+    comparison_title = editorial.comparison_title.replace("{count}", str(len(offers)))
+    toc_sections = [
+        ("criteria", editorial.criteria_title),
+        ("comparison", comparison_title),
+        ("details", editorial.details_title),
+    ]
+    if editorial.practice_notes:
+        toc_sections.append(("practice", editorial.practice_notes_heading))
+    toc_sections.extend((
+        ("steps", editorial.steps_heading),
+        ("risks", editorial.risks_heading),
+        ("faq", editorial.faq_title),
+    ))
+    toc_links_html = "\n".join(
+        f'          <li><a href="#{section_id}">{_esc(title)}</a></li>'
+        for section_id, title in toc_sections
+    )
 
     # 比較軸
     axes_html = "\n".join(
@@ -102,18 +120,18 @@ def render_profile_lp_html(
     for offer in offers:
         meta = resolve_offer_display_meta(offer)
         table_rows.append(
-            f"""            <tr>
-              <th scope="row" class="compare-table__clinic">
+            f"""            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>{_esc(offer.name)}</div>
                 <span class="compare-table__tag">{_esc(meta.provider_label)}</span><br>
                 <a class="compare-table__anchor" href="#{_esc(offer.lp_anchor)}">詳細・注意点を見る</a>
               </th>
-              <td>{_esc(offer.price_placeholder)}</td>
-              <td>{_esc(offer.consultation_fee_placeholder)}</td>
-              <td>{_esc(meta.refund_policy)}</td>
-              <td>{_esc(meta.online_delivery)}</td>
-              <td>{_esc(meta.best_for)}</td>
-              <td>
+              <td data-label="{_esc(col_price)}" role="cell">{_esc(offer.price_placeholder)}</td>
+              <td data-label="{_esc(col_consult)}" role="cell">{_esc(offer.consultation_fee_placeholder)}</td>
+              <td data-label="{_esc(col_refund)}" role="cell">{_esc(meta.refund_policy)}</td>
+              <td data-label="{_esc(col_delivery)}" role="cell">{_esc(meta.online_delivery)}</td>
+              <td data-label="{_esc(col_best)}" role="cell">{_esc(meta.best_for)}</td>
+              <td data-label="{_esc(col_cta)}" role="cell">
                 <a class="cta-btn" href="{_esc(offer.affiliate_url_placeholder)}" data-cta-link="true" data-offer-id="{_esc(offer.offer_id)}" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
@@ -313,6 +331,15 @@ def render_profile_lp_html(
       </div>
     </section>
 
+    <div class="container">
+      <nav class="toc-box" aria-label="目次">
+        <h2 class="toc-box__title">目次</h2>
+        <ol class="toc-box__list">
+{toc_links_html}
+        </ol>
+      </nav>
+    </div>
+
     <section class="section" id="criteria">
       <div class="container">
         <div class="section__header">
@@ -328,26 +355,26 @@ def render_profile_lp_html(
     <section class="section section--alt" id="comparison">
       <div class="container">
         <div class="section__header">
-          <h2 class="section__title">{_esc(editorial.comparison_title.replace("{count}", str(len(offers))))}</h2>
+          <h2 class="section__title">{_esc(comparison_title)}</h2>
           <p class="section__desc">{_esc(editorial.comparison_desc)}</p>
         </div>
 
         <p class="table-hint">※スマートフォンでは表を左右にスクロールして全項目を確認できます。</p>
         <div class="table-scroll" role="region" aria-label="主要クリニック比較表" tabindex="0">
-          <table class="compare-table">
+          <table class="compare-table" role="table">
             <caption>{_esc(profile.display_name)} 主要{len(offers)}社比較表</caption>
-            <thead>
-              <tr>
-                <th scope="col">クリニック / サービス</th>
-                <th scope="col">{_esc(col_price)}</th>
-                <th scope="col">{_esc(col_consult)}</th>
-                <th scope="col">{_esc(col_refund)}</th>
-                <th scope="col">{_esc(col_delivery)}</th>
-                <th scope="col">{_esc(col_best)}</th>
-                <th scope="col">公式サイト（PR）</th>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">クリニック / サービス</th>
+                <th scope="col" role="columnheader">{_esc(col_price)}</th>
+                <th scope="col" role="columnheader">{_esc(col_consult)}</th>
+                <th scope="col" role="columnheader">{_esc(col_refund)}</th>
+                <th scope="col" role="columnheader">{_esc(col_delivery)}</th>
+                <th scope="col" role="columnheader">{_esc(col_best)}</th>
+                <th scope="col" role="columnheader">{_esc(col_cta)}</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup">
 {table_rows_html}
             </tbody>
           </table>

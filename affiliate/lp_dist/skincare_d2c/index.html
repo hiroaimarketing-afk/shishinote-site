@@ -52,6 +52,20 @@
       </div>
     </section>
 
+    <div class="container">
+      <nav class="toc-box" aria-label="目次">
+        <h2 class="toc-box__title">目次</h2>
+        <ol class="toc-box__list">
+          <li><a href="#criteria">30〜45歳男性が失敗しにくい比較の軸</a></li>
+          <li><a href="#comparison">主要1社の条件比較一覧表</a></li>
+          <li><a href="#details">各クリニックの詳細評価（強み・デメリット・合わない人）</a></li>
+          <li><a href="#steps">選び方〜トライアル購入〜肌適合確認・継続判断までのステップ</a></li>
+          <li><a href="#risks">購入前に確認すべきデメリット・肌トラブルリスク・化粧品の位置づけ</a></li>
+          <li><a href="#faq">よくある不安・疑問への回答</a></li>
+        </ol>
+      </nav>
+    </div>
+
     <section class="section" id="criteria">
       <div class="container">
         <div class="section__header">
@@ -75,32 +89,32 @@
 
         <p class="table-hint">※スマートフォンでは表を左右にスクロールして全項目を確認できます。</p>
         <div class="table-scroll" role="region" aria-label="主要クリニック比較表" tabindex="0">
-          <table class="compare-table">
+          <table class="compare-table" role="table">
             <caption>メンズ美容D2C・スキンケア特化（エイジングケア検証） 主要1社比較表</caption>
-            <thead>
-              <tr>
-                <th scope="col">クリニック / サービス</th>
-                <th scope="col">料金目安（要公式確認）</th>
-                <th scope="col">定期・解約条件目安</th>
-                <th scope="col">返金保証・解約ルール</th>
-                <th scope="col">購入形態・受け取り</th>
-                <th scope="col">向いている人</th>
-                <th scope="col">公式サイト（PR）</th>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">クリニック / サービス</th>
+                <th scope="col" role="columnheader">料金目安（要公式確認）</th>
+                <th scope="col" role="columnheader">定期・解約条件目安</th>
+                <th scope="col" role="columnheader">返金保証・解約ルール</th>
+                <th scope="col" role="columnheader">購入形態・受け取り</th>
+                <th scope="col" role="columnheader">向いている人</th>
+                <th scope="col" role="columnheader">公式サイト（PR）</th>
               </tr>
             </thead>
-            <tbody>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>メンズエイジングケアD2C（設定切替検証用サンプル）</div>
                 <span class="compare-table__tag">オンラインD2Cスキンケア</span><br>
                 <a class="compare-table__anchor" href="#mens-d2c-sample">詳細・注意点を見る</a>
               </th>
-              <td>初回目安: 約1,980円 / 2回目以降約4,000円台（要公式確認）</td>
-              <td>該当なし（定期解約条件・回数縛り要確認）</td>
-              <td>返金保証・解約締切ルールあり（次回発送前期限は公式要確認）</td>
-              <td>オンライン通販完結・自宅/宅配便受け取り</td>
-              <td>洗顔＋オールインワンの2ステップで無理なく日常保湿を始めたい人</td>
-              <td>
+              <td data-label="料金目安（要公式確認）" role="cell">初回目安: 約1,980円 / 2回目以降約4,000円台（要公式確認）</td>
+              <td data-label="定期・解約条件目安" role="cell">該当なし（定期解約条件・回数縛り要確認）</td>
+              <td data-label="返金保証・解約ルール" role="cell">返金保証・解約締切ルールあり（次回発送前期限は公式要確認）</td>
+              <td data-label="購入形態・受け取り" role="cell">オンライン通販完結・自宅/宅配便受け取り</td>
+              <td data-label="向いている人" role="cell">洗顔＋オールインワンの2ステップで無理なく日常保湿を始めたい人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/sc_mens_d2c_sample" data-cta-link="true" data-offer-id="sc_mens_d2c_sample" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>

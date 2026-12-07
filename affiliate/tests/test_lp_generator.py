@@ -5,11 +5,13 @@ from __future__ import annotations
 import copy
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
 import unittest
 from dataclasses import replace
+from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from unittest.mock import patch
@@ -181,6 +183,50 @@ class TestLpGeneratorCore(unittest.TestCase):
             for pid in ("aga", "hair_removal", "skincare_d2c"):
                 self.assertTrue((out_dir / pid / "index.html").exists())
                 self.assertTrue((out_dir / pid / "note_article.md").exists())
+
+    def test_lp_v4_toc_links_match_existing_section_headings(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            summary = build_all_profiles(output_dir=out_dir)
+            self.assertIn("aga", [result.profile_id for result in summary.built_profiles])
+            for result in summary.built_profiles:
+                profile_id = result.profile_id
+                with self.subTest(profile_id=profile_id):
+                    html_text = (out_dir / profile_id / "index.html").read_text(encoding="utf-8")
+                    after_hero = html_text.split('<section class="hero">', 1)[1].split("</section>", 1)[1]
+                    before_criteria = after_hero.split('<section class="section" id="criteria">', 1)[0]
+                    toc = re.search(r'<nav class="toc-box" aria-label="目次">(.*?)</nav>', before_criteria, re.S)
+                    self.assertIsNotNone(toc)
+                    self.assertIn('<h2 class="toc-box__title">目次</h2>', toc[1])
+                    self.assertIn('<ol class="toc-box__list">', toc[1])
+                    links = re.findall(r'<li><a href="#([^"]+)">([^<]+)</a></li>', toc[1])
+                    section_ids = ["criteria", "comparison", "details"]
+                    if profile_id == "aga":
+                        section_ids.append("practice")
+                    section_ids.extend(("steps", "risks", "faq"))
+                    self.assertEqual([section_id for section_id, _ in links], section_ids)
+                    for section_id, title in links:
+                        section = html_text.split(f'id="{section_id}">', 1)[1].split("</section>", 1)[0]
+                        self.assertIn(f'<h2 class="section__title">{title}</h2>', section)
+
+    def test_lp_v4_comparison_cells_match_column_headings(self) -> None:
+        profile = self.config.profiles["aga"]
+        offer_count = len(self.config.offers_by_profile["aga"])
+        editorial = get_profile_editorial_content(profile, offer_count)
+        expected_labels = [escape(label) for label in (*editorial.table_columns, "公式サイト（PR）")]
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            build_profile("aga", output_dir=out_dir)
+            html_text = (out_dir / "aga" / "index.html").read_text(encoding="utf-8")
+
+        table = html_text.split('<table class="compare-table"', 1)[1].split("</table>", 1)[0]
+        headers = re.findall(r'<th scope="col"[^>]*>([^<]+)</th>', table)
+        self.assertEqual(headers[1:], expected_labels)
+        rows = re.findall(r'<tr[^>]*>(.*?)</tr>', table.split("<tbody", 1)[1], re.S)
+        self.assertEqual(len(rows), offer_count)
+        for row in rows:
+            self.assertEqual(re.findall(r'<td[^>]*\bdata-label="([^"]*)"', row), expected_labels)
+            self.assertEqual(len(re.findall(r"<td\b", row)), len(expected_labels))
 
     def test_cli_invocation_and_error_handling(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

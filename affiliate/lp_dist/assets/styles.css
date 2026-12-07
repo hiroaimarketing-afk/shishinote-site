@@ -48,8 +48,16 @@ body {
   color: var(--ink-primary);
   font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", system-ui, -apple-system, sans-serif;
   font-size: 16px;
-  line-height: 1.75;
+  line-height: 1.8;
   font-variant-numeric: tabular-nums;
+}
+
+p {
+  margin: 0 0 1.15em;
+}
+
+p:last-child {
+  margin-bottom: 0;
 }
 
 a {
@@ -163,7 +171,7 @@ summary:focus-visible,
 .hero {
   background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
   border-bottom: 1px solid var(--border);
-  padding: 40px 0 36px;
+  padding: 48px 0 44px;
 }
 
 .hero__eyebrow {
@@ -178,7 +186,7 @@ summary:focus-visible,
 }
 
 .hero h1 {
-  margin: 0 0 16px;
+  margin: 0 0 18px;
   font-size: clamp(24px, 3.2vw, 34px);
   line-height: 1.35;
   color: var(--ink-primary);
@@ -186,17 +194,18 @@ summary:focus-visible,
 }
 
 .hero__lead {
-  margin: 0 0 22px;
+  margin: 0 0 26px;
   max-width: 76ch;
   color: var(--ink-secondary);
   font-size: 15.5px;
+  line-height: 1.8;
 }
 
 .stance-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 12px;
-  margin: 20px 0;
+  gap: 14px;
+  margin: 24px 0;
 }
 
 .stance-card {
@@ -204,25 +213,61 @@ summary:focus-visible,
   border: 1px solid var(--border);
   border-left: 3px solid var(--brand-navy);
   border-radius: var(--radius-sm);
-  padding: 12px 14px;
+  padding: 14px 16px;
   font-size: 13.5px;
+  line-height: 1.8;
   color: var(--ink-secondary);
   box-shadow: var(--shadow-sm);
 }
 
 .notice-box {
-  margin-top: 16px;
-  padding: 12px 14px;
-  border-radius: var(--radius-sm);
-  background-color: var(--surface);
-  border: 1px solid var(--border-strong);
-  font-size: 13px;
-  color: var(--ink-muted);
+  margin: 20px 0;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background-color: rgba(30, 58, 95, 0.08);
+  border: 1px solid rgba(30, 58, 95, 0.18);
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: var(--ink-secondary);
+}
+
+.notice-box > strong:first-child {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--brand-navy);
+  font-weight: 700;
+}
+
+.toc-box {
+  margin: 20px 0;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background-color: var(--surface-subtle);
+}
+
+.toc-box__title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: var(--brand-navy);
+}
+
+.toc-box__list {
+  margin: 0;
+  padding-inline-start: 1.5em;
+}
+
+.toc-box__list li::marker {
+  color: var(--brand-navy);
+  font-weight: 700;
 }
 
 /* セクション共通 */
 .section {
-  padding: 44px 0;
+  padding: 60px 0;
+}
+
+#criteria {
+  padding-top: 0;
 }
 
 .section--alt {
@@ -232,7 +277,7 @@ summary:focus-visible,
 }
 
 .section__header {
-  margin-bottom: 24px;
+  margin-bottom: 30px;
 }
 
 .emph {
@@ -242,7 +287,7 @@ summary:focus-visible,
 }
 
 .section__title {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-size: clamp(20px, 2.5vw, 26px);
   line-height: 1.35;
   color: var(--ink-primary);
@@ -253,27 +298,28 @@ summary:focus-visible,
   color: var(--ink-secondary);
   max-width: 76ch;
   font-size: 15px;
+  line-height: 1.8;
 }
 
 /* 選び方（比較軸） */
 .operator-box {
-  margin: 20px 0;
-  padding: 16px;
+  margin: 24px 0;
+  padding: 18px 20px;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-left: 3px solid var(--brand-navy);
-  border-radius: var(--radius-md);
+  border-radius: 8px;
 }
 
 .axes-cards,
 .practice-grid {
   display: grid;
-  gap: 16px;
+  gap: 18px;
 }
 
 .axes-cards {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-bottom: 16px;
+  margin-bottom: 24px;
 }
 
 .practice-grid {
@@ -282,7 +328,7 @@ summary:focus-visible,
 
 .axis-card,
 .practice-card {
-  padding: 16px;
+  padding: 18px 20px;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -292,7 +338,7 @@ summary:focus-visible,
 .operator-box__title,
 .axis-card h3,
 .practice-card h3 {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-size: 17px;
   color: var(--brand-navy);
 }
@@ -300,42 +346,64 @@ summary:focus-visible,
 .operator-box p,
 .axis-card p,
 .practice-card p {
-  margin: 0;
+  margin: 0 0 12px;
   color: var(--ink-secondary);
+  line-height: 1.8;
+}
+
+.operator-box p:last-child,
+.axis-card p:last-child,
+.practice-card p:last-child {
+  margin-bottom: 0;
 }
 
 .axes-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 12px;
+  gap: 14px;
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
 .axes-list li {
+  position: relative;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 14px 16px;
+  padding: 14px 16px 14px 32px;
   font-size: 14.5px;
   font-weight: 600;
+  line-height: 1.8;
   color: var(--ink-primary);
   box-shadow: var(--shadow-sm);
+}
+
+.axes-list li::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: calc(14px + (1.8em - 7px) / 2);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--brand-navy);
 }
 
 .axes-list__num {
   display: inline-block;
   margin-right: 8px;
   color: var(--cta-teal);
+  font-size: 12.5px;
   font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 /* 比較テーブル */
 .table-hint {
   font-size: 13px;
   color: var(--ink-muted);
-  margin: 0 0 8px;
+  margin: 0 0 10px;
 }
 
 .table-scroll {
@@ -420,8 +488,9 @@ summary:focus-visible,
 }
 
 .table-footnote {
-  margin-top: 12px;
+  margin: 14px 0 0;
   font-size: 13px;
+  line-height: 1.75;
   color: var(--ink-muted);
 }
 
@@ -462,7 +531,7 @@ summary:focus-visible,
 /* 詳細カード */
 .offer-stack {
   display: grid;
-  gap: 24px;
+  gap: 28px;
 }
 
 .offer-card {
@@ -554,6 +623,7 @@ summary:focus-visible,
 
 .spec-item__val {
   font-size: 14px;
+  line-height: 1.75;
   color: var(--ink-primary);
 }
 
@@ -592,14 +662,32 @@ summary:focus-visible,
 }
 
 .eval-box ul {
+  list-style: none;
   margin: 0;
-  padding-left: 18px;
+  padding: 0;
   font-size: 14px;
+  line-height: 1.8;
   color: var(--ink-secondary);
 }
 
+.eval-box li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.eval-box li::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: calc((1.8em - 6px) / 2);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--brand-navy);
+}
+
 .eval-box li + li {
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 .offer-card__foot {
@@ -615,6 +703,7 @@ summary:focus-visible,
 .offer-card__disclaimers {
   margin: 0;
   font-size: 12.5px;
+  line-height: 1.75;
   color: var(--ink-muted);
 }
 
@@ -622,15 +711,15 @@ summary:focus-visible,
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 16px;
-  margin-top: 20px;
+  gap: 18px;
+  margin-top: 24px;
 }
 
 .step-card {
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 18px;
+  padding: 20px;
   box-shadow: var(--shadow-sm);
 }
 
@@ -658,49 +747,70 @@ summary:focus-visible,
 }
 
 .step-card h3 {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-size: 16px;
   line-height: 1.4;
 }
 
 .step-card p {
-  margin: 0 0 10px;
+  margin: 0 0 14px;
   font-size: 14px;
+  line-height: 1.8;
   color: var(--ink-secondary);
 }
 
 .step-card__check {
   margin: 0;
-  padding: 8px 10px;
+  padding: 10px 12px;
   border-radius: var(--radius-sm);
   background-color: var(--surface-subtle);
   font-size: 12.5px;
+  line-height: 1.75;
   color: var(--ink-primary);
 }
 
 .checklist-box {
-  margin-top: 24px;
-  background-color: var(--surface);
-  border: 1px solid var(--border-strong);
+  margin: 24px 0 0;
+  background-color: rgba(30, 58, 95, 0.06);
+  border: 1px solid rgba(30, 58, 95, 0.18);
   border-left: 4px solid var(--brand-navy);
-  border-radius: var(--radius-md);
-  padding: 18px 20px;
+  border-radius: 8px;
+  padding: 16px 20px;
 }
 
 .checklist-box h3 {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-size: 16px;
+  color: var(--brand-navy);
 }
 
 .checklist-box ul {
+  list-style: none;
   margin: 0;
-  padding-left: 20px;
+  padding: 0;
   font-size: 14.5px;
+  line-height: 1.8;
   color: var(--ink-secondary);
 }
 
+.checklist-box li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.checklist-box li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: calc((1.8em - 7px) / 2);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--brand-navy);
+}
+
 .checklist-box li + li {
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 /* リスク・副作用・自由診療セクション */
@@ -708,9 +818,9 @@ summary:focus-visible,
   background-color: var(--risk-bg);
   border: 1px solid #fcd34d;
   border-left: 5px solid var(--risk-border);
-  border-radius: var(--radius-md);
-  padding: 20px 22px;
-  margin-bottom: 20px;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 20px 0 24px;
 }
 
 .risk-panel h3 {
@@ -722,43 +832,62 @@ summary:focus-visible,
 .risk-panel p {
   margin: 0;
   font-size: 14.5px;
+  line-height: 1.8;
   color: var(--ink-secondary);
 }
 
 .risk-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 16px;
+  gap: 18px;
 }
 
 .risk-card {
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 18px 20px;
+  padding: 20px;
 }
 
 .risk-card h3 {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-size: 16px;
   color: var(--ink-primary);
 }
 
 .risk-card ul {
+  list-style: none;
   margin: 0;
-  padding-left: 18px;
+  padding: 0;
   font-size: 14px;
+  line-height: 1.8;
   color: var(--ink-secondary);
 }
 
+.risk-card li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.risk-card li::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: calc((1.8em - 6px) / 2);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--brand-navy);
+}
+
 .risk-card li + li {
-  margin-top: 8px;
+  margin-top: 10px;
 }
 
 /* FAQ アコーディオン（ネイティブ details/summary） */
 .faq-list {
   display: grid;
-  gap: 12px;
+  gap: 14px;
 }
 
 .faq-item {
@@ -799,11 +928,19 @@ summary:focus-visible,
 }
 
 .faq-item__body {
-  padding: 0 20px 18px;
+  padding: 14px 20px 18px;
   font-size: 14.5px;
+  line-height: 1.8;
   color: var(--ink-secondary);
   border-top: 1px solid var(--border);
-  padding-top: 14px;
+}
+
+.faq-item__body p {
+  margin: 0 0 12px;
+}
+
+.faq-item__body p:last-child {
+  margin-bottom: 0;
 }
 
 /* ポータル（トップページ）カード */
@@ -837,9 +974,14 @@ summary:focus-visible,
 }
 
 .portal-card p {
-  margin: 0;
+  margin: 0 0 10px;
   font-size: 14px;
+  line-height: 1.8;
   color: var(--ink-secondary);
+}
+
+.portal-card p:last-child {
+  margin-bottom: 0;
 }
 
 .portal-card__actions {
@@ -893,10 +1035,10 @@ summary:focus-visible,
     grid-template-columns: minmax(0, 1fr);
   }
   .hero {
-    padding: 28px 0 24px;
+    padding: 34px 0 28px;
   }
   .section {
-    padding: 32px 0;
+    padding: 40px 0;
   }
   .offer-card {
     padding: 18px;
@@ -904,5 +1046,77 @@ summary:focus-visible,
   .site-nav {
     gap: 12px;
     font-size: 13px;
+  }
+}
+
+@media (max-width: 600px) {
+  .table-hint {
+    display: none;
+  }
+
+  .table-scroll {
+    overflow: visible;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .compare-table,
+  .compare-table tbody,
+  .compare-table tbody tr,
+  .compare-table__clinic {
+    display: block;
+    min-width: 0;
+  }
+
+  .compare-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .compare-table tbody tr,
+  .compare-table tbody tr:nth-child(even) {
+    margin-bottom: 12px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .compare-table tbody td {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 4px 12px;
+    align-items: start;
+    overflow-wrap: anywhere;
+  }
+
+  .compare-table tbody td::before {
+    content: attr(data-label);
+    color: var(--brand-navy);
+    font-weight: 700;
+  }
+
+  .compare-table tbody tr:last-child > :not(:last-child) {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .compare-table tbody td:last-child {
+    border-bottom: 0;
+  }
+
+  .compare-table td .cta-btn {
+    justify-self: start;
+    white-space: normal;
+  }
+
+  .compare-table td .cta-meta {
+    grid-column: 2;
   }
 }

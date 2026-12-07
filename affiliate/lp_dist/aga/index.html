@@ -42,7 +42,7 @@
         <p class="hero__lead">処方される軸はだいたいフィナステリドとミノキシジル。正直、<strong class="emph">薬の名前だけで選ぶのはムリがある</strong>と思う。私自身の遠回りをもとに、料金・フォロー・手続きの3つで主要5社を整理した。</p>
         <div class="operator-box">
           <h2 class="operator-box__title">運営者について</h2>
-          <p>30代前半・元コンサル。24歳で生え際が気になり市販育毛剤に約3万円溶かして手応えなし。25歳で始めた院は<strong class="emph">正直、月1万円超は痛すぎた</strong>、、すぐ挫折。30歳でオンライン診療に切替え、年間プラン<strong class="emph">月約3,000円</strong>（ミノキシジル5mg＋フィナステリド1mg）を継続中。私の場合は初期脱毛が1ヶ月ちょっと。あくまで個人の体験メモ。</p>
+          <p>30代前半・元コンサル。24歳で生え際が気になり市販育毛剤に約3万円溶かして手応えなし。25歳で始めた院は正直、<strong class="emph">月1万円超は痛すぎた</strong>、、すぐ挫折。30歳でオンライン診療に切替え、年間プラン<strong class="emph">月約3,000円</strong>（ミノキシジル5mg＋フィナステリド1mg）を継続中。私の場合は初期脱毛が1ヶ月ちょっと。あくまで個人の体験メモ。</p>
         </div>
 
         <div class="stance-grid">
@@ -57,16 +57,31 @@
       </div>
     </section>
 
+    <div class="container">
+      <nav class="toc-box" aria-label="目次">
+        <h2 class="toc-box__title">目次</h2>
+        <ol class="toc-box__list">
+          <li><a href="#criteria">私がクリニック選びで見る3つの軸</a></li>
+          <li><a href="#comparison">主要5社の料金・条件をざっくり一覧比較</a></li>
+          <li><a href="#details">各社のリアルな特徴と合わない人</a></li>
+          <li><a href="#practice">私の実践メモ（続けるコツと副作用の話）</a></li>
+          <li><a href="#steps">オンライン予約〜受け取りの流れ（4つだけ）</a></li>
+          <li><a href="#risks">始める前に知っておくデメリットと副作用</a></li>
+          <li><a href="#faq">勧誘・バレ対策・解約など気になる疑問まとめ</a></li>
+        </ol>
+      </nav>
+    </div>
+
     <section class="section" id="criteria">
       <div class="container">
         <div class="section__header">
-          <h2 class="section__title">私が比べるときに見る3つの軸</h2>
+          <h2 class="section__title">私がクリニック選びで見る3つの軸</h2>
           <p class="section__desc">派手な広告コピーより、続けられる総額・相談しやすさ・手続きの楽さだけを見る。</p>
         </div>
         <div class="axes-cards">
           <article class="axis-card"><h3>総額とコスパ</h3><p>初月の安さより<strong class="emph">2ヶ月目以降の総額</strong>を見る。私が月1万円超で挫折したのもここ。</p></article>
-          <article class="axis-card"><h3>アフターフォロー</h3><p>初期脱毛や副作用が出たとき、すぐ相談できるか。続ける前提だから窓口はマジで大事。</p></article>
-          <article class="axis-card"><h3>手続きのしやすさ</h3><p>予約・無地梱包・<strong class="emph">マイページ解約</strong>。忙しいほどこの手軽さが継続を左右する。</p></article>
+          <article class="axis-card"><h3>アフターフォロー</h3><p>初期脱毛や<strong class="emph">副作用が出たとき、すぐ相談できるか</strong>。続ける前提だから窓口はマジで大事。</p></article>
+          <article class="axis-card"><h3>手続きのしやすさ</h3><p>予約・無地梱包・マイページ解約。忙しいほどこの手軽さが継続を左右する。</p></article>
         </div>
         <ul class="axes-list">
           <li><span class="axes-list__num">01</span>診察料・配送料の有無</li>
@@ -81,102 +96,102 @@
     <section class="section section--alt" id="comparison">
       <div class="container">
         <div class="section__header">
-          <h2 class="section__title">主要5社の条件をざっくり比較</h2>
+          <h2 class="section__title">主要5社の料金・条件をざっくり一覧比較</h2>
           <p class="section__desc">料金は参考目安（自由診療・要公式確認）。まずは一覧で絞って、気になる2社を公式で見てみて。</p>
         </div>
 
         <p class="table-hint">※スマートフォンでは表を左右にスクロールして全項目を確認できます。</p>
         <div class="table-scroll" role="region" aria-label="主要クリニック比較表" tabindex="0">
-          <table class="compare-table">
+          <table class="compare-table" role="table">
             <caption>AGA治療特化（オンラインAGAクリニック比較・検証） 主要5社比較表</caption>
-            <thead>
-              <tr>
-                <th scope="col">クリニック / サービス</th>
-                <th scope="col">月額料金目安（要公式確認）</th>
-                <th scope="col">診察料目安</th>
-                <th scope="col">全額返金保証・条件</th>
-                <th scope="col">オンライン完結・プライバシー配送</th>
-                <th scope="col">向いている人</th>
-                <th scope="col">公式サイト（PR）</th>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">クリニック / サービス</th>
+                <th scope="col" role="columnheader">月額料金目安（要公式確認）</th>
+                <th scope="col" role="columnheader">診察料目安</th>
+                <th scope="col" role="columnheader">全額返金保証・条件</th>
+                <th scope="col" role="columnheader">オンライン完結・プライバシー配送</th>
+                <th scope="col" role="columnheader">向いている人</th>
+                <th scope="col" role="columnheader">公式サイト（PR）</th>
               </tr>
             </thead>
-            <tbody>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>DMMオンラインクリニック（AGA診療）</div>
                 <span class="compare-table__tag">オンライン専門クリニック</span><br>
                 <a class="compare-table__anchor" href="#dmm-online-aga">詳細・注意点を見る</a>
               </th>
-              <td>予防プラン月額目安: 約2,000円〜（まとめ買いプラン等・要公式確認）</td>
-              <td>診察料: 0円目安（配送料別途・要公式確認）</td>
-              <td>全額返金保証制度あり（適用条件・期限は公式要確認）</td>
-              <td>オンライン完結・24時間診療対応・プライバシー梱包配送（要公式確認）</td>
-              <td>多忙で夜や早朝にオンライン完結で受診し、まとめ買いも含め比較したい人</td>
-              <td>
+              <td data-label="月額料金目安（要公式確認）" role="cell">予防プラン月額目安: 約2,000円〜（まとめ買いプラン等・要公式確認）</td>
+              <td data-label="診察料目安" role="cell">診察料: 0円目安（配送料別途・要公式確認）</td>
+              <td data-label="全額返金保証・条件" role="cell">全額返金保証制度あり（適用条件・期限は公式要確認）</td>
+              <td data-label="オンライン完結・プライバシー配送" role="cell">オンライン完結・24時間診療対応・プライバシー梱包配送（要公式確認）</td>
+              <td data-label="向いている人" role="cell">多忙で夜や早朝にオンライン完結で受診し、まとめ買いも含め比較したい人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/aga_dmm_online" data-cta-link="true" data-offer-id="aga_dmm_online" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>クリニックフォア（オンラインAGA診療）</div>
                 <span class="compare-table__tag">オンライン＋対面クリニック</span><br>
                 <a class="compare-table__anchor" href="#clinic-for-aga">詳細・注意点を見る</a>
               </th>
-              <td>予防プラン初回/定期目安: 約1,700円〜4,000円台（クーポン条件等・要公式確認）</td>
-              <td>診察料: 処方ありで0円目安（処方なし時は診察料発生の場合あり・要公式確認）</td>
-              <td>全額返金制度あり（初回適用条件・診察要件は公式要確認）</td>
-              <td>オンライン完結可・対面院あり・プライバシー配慮配送（要公式確認）</td>
-              <td>オンライン診療実績と対面クリニック併設の安心感を両立したい人</td>
-              <td>
+              <td data-label="月額料金目安（要公式確認）" role="cell">予防プラン初回/定期目安: 約1,700円〜4,000円台（クーポン条件等・要公式確認）</td>
+              <td data-label="診察料目安" role="cell">診察料: 処方ありで0円目安（処方なし時は診察料発生の場合あり・要公式確認）</td>
+              <td data-label="全額返金保証・条件" role="cell">全額返金制度あり（初回適用条件・診察要件は公式要確認）</td>
+              <td data-label="オンライン完結・プライバシー配送" role="cell">オンライン完結可・対面院あり・プライバシー配慮配送（要公式確認）</td>
+              <td data-label="向いている人" role="cell">オンライン診療実績と対面クリニック併設の安心感を両立したい人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/aga_clinic_for" data-cta-link="true" data-offer-id="aga_clinic_for" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>レバクリ（オンラインAGA診療）</div>
                 <span class="compare-table__tag">オンライン専門クリニック</span><br>
                 <a class="compare-table__anchor" href="#levcli-aga">詳細・注意点を見る</a>
               </th>
-              <td>育毛・発毛プラン目安: 月額1,300円〜（定期まとめ配送条件・要公式確認）</td>
-              <td>初診料・診察料: 0円目安（配送料別途・要公式確認）</td>
-              <td>全額返金保証制度あり（条件・対象プランは公式要確認）</td>
-              <td>オンライン完結・最短15分目安診察・無地梱包配送配慮（要公式確認）</td>
-              <td>オンライン完結の手軽さと長期定期配送時の月額目安を重視する人</td>
-              <td>
+              <td data-label="月額料金目安（要公式確認）" role="cell">育毛・発毛プラン目安: 月額1,300円〜（定期まとめ配送条件・要公式確認）</td>
+              <td data-label="診察料目安" role="cell">初診料・診察料: 0円目安（配送料別途・要公式確認）</td>
+              <td data-label="全額返金保証・条件" role="cell">全額返金保証制度あり（条件・対象プランは公式要確認）</td>
+              <td data-label="オンライン完結・プライバシー配送" role="cell">オンライン完結・最短15分目安診察・無地梱包配送配慮（要公式確認）</td>
+              <td data-label="向いている人" role="cell">オンライン完結の手軽さと長期定期配送時の月額目安を重視する人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/aga_levcli" data-cta-link="true" data-offer-id="aga_levcli" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>AGAヘアクリニック</div>
                 <span class="compare-table__tag">AGA専門（オンライン＋対面）</span><br>
                 <a class="compare-table__anchor" href="#aga-hair-clinic">詳細・注意点を見る</a>
               </th>
-              <td>維持予防プラン目安: 初月1,800円〜 / 2ヶ月目以降数千円台〜（要公式確認）</td>
-              <td>診察・カウンセリング料: 0円目安（血液検査は別途・要公式確認）</td>
-              <td>条件付き返金制度等あり（対象プラン・条件は公式要確認）</td>
-              <td>専用アプリでオンライン＋対面使い分け・プライバシー配慮配送（要公式確認）</td>
-              <td>副作用フォローや体調管理を重視し、都度払い中心で検討したい人</td>
-              <td>
+              <td data-label="月額料金目安（要公式確認）" role="cell">維持予防プラン目安: 初月1,800円〜 / 2ヶ月目以降数千円台〜（要公式確認）</td>
+              <td data-label="診察料目安" role="cell">診察・カウンセリング料: 0円目安（血液検査は別途・要公式確認）</td>
+              <td data-label="全額返金保証・条件" role="cell">条件付き返金制度等あり（対象プラン・条件は公式要確認）</td>
+              <td data-label="オンライン完結・プライバシー配送" role="cell">専用アプリでオンライン＋対面使い分け・プライバシー配慮配送（要公式確認）</td>
+              <td data-label="向いている人" role="cell">副作用フォローや体調管理を重視し、都度払い中心で検討したい人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/aga_hair_clinic" data-cta-link="true" data-offer-id="aga_hair_clinic" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>ゴリラクリニック（AGA治療）</div>
                 <span class="compare-table__tag">男性専門・対面クリニック</span><br>
                 <a class="compare-table__anchor" href="#gorilla-clinic-aga">詳細・注意点を見る</a>
               </th>
-              <td>内服プラン目安: 初回トライアル/月額数千円〜（プラン別・要公式確認）</td>
-              <td>カウンセリング・初診料: 0円目安（要公式確認）</td>
-              <td>返金・解約規約あり（コース別規定は公式要確認）</td>
-              <td>対面通院ベース（男性専門院）・院内処方/相談</td>
-              <td>男性専用の対面環境で頭皮診断や注入治療も含めて相談したい人</td>
-              <td>
+              <td data-label="月額料金目安（要公式確認）" role="cell">内服プラン目安: 初回トライアル/月額数千円〜（プラン別・要公式確認）</td>
+              <td data-label="診察料目安" role="cell">カウンセリング・初診料: 0円目安（要公式確認）</td>
+              <td data-label="全額返金保証・条件" role="cell">返金・解約規約あり（コース別規定は公式要確認）</td>
+              <td data-label="オンライン完結・プライバシー配送" role="cell">対面通院ベース（男性専門院）・院内処方/相談</td>
+              <td data-label="向いている人" role="cell">男性専用の対面環境で頭皮診断や注入治療も含めて相談したい人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/aga_gorilla_clinic" data-cta-link="true" data-offer-id="aga_gorilla_clinic" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
@@ -573,9 +588,9 @@
         </div>
         <div class="practice-grid">
           <article class="practice-card"><h3>ピルケースを2か所に常備</h3><p><strong class="emph">飲み忘れがマジで多かった、、！</strong>同じピルケースをカバンと机に二重常備したら一気に習慣化。地味に効くのはこれ。</p></article>
-          <article class="practice-card"><h3>睡眠は最低7時間を確保</h3><p>24歳頃は睡眠4時間の日もざら、、。働き方を見直して<strong class="emph">最低7時間</strong>は寝るようにした。薬の前に生活の土台も大事。</p></article>
+          <article class="practice-card"><h3>睡眠は最低7時間を確保</h3><p>24歳頃は睡眠4時間の日もざら、、。働き方を見直して最低7時間は寝るようにした。薬の前に生活の土台も大事。</p></article>
           <article class="practice-card"><h3>頭皮マッサージを欠かさない</h3><p>頭皮が固くならないよう毎日マッサージしてる。あくまで私の習慣で医学的根拠はないけど、毎日触ると変化に気づきやすいのがいい。</p></article>
-          <article class="practice-card"><h3>副作用（性欲減退）とどう向き合ったか</h3><p>私の場合は<strong class="emph">性欲減退</strong>が出た。正直ちょっと焦ったけど、亜鉛・アルギニン・シトルリンと下半身トレで対処（個人体験で推奨ではない）。一人で抱えず、不安なら医師に相談を。</p></article>
+          <article class="practice-card"><h3>副作用（性欲減退）とどう向き合ったか</h3><p>私の場合は性欲減退が出た。正直ちょっと焦ったけど、亜鉛・アルギニン・シトルリンと下半身トレで対処（個人体験で推奨ではない）。一人で抱えず、不安なら医師に相談を。</p></article>
         </div>
       </div>
     </section>
@@ -583,7 +598,7 @@
     <section class="section section--alt" id="steps">
       <div class="container">
         <div class="section__header">
-          <h2 class="section__title">予約〜受け取りの流れ（4つだけ）</h2>
+          <h2 class="section__title">オンライン予約〜受け取りの流れ（4つだけ）</h2>
           <p class="section__desc">オンライン診察は話を聞くだけでもOK。費用と副作用に納得できたら進むくらいで気楽に。</p>
         </div>
 
@@ -604,7 +619,7 @@
             </div>
             <h3>オンライン診察</h3>
             <p>医師が進行度と体調を見て、フィナステリド・デュタステリド・ミノキシジル等の候補と副作用を説明してくれる。</p>
-            <p class="step-card__check"><strong>確認ポイント:</strong> <strong class="emph">送料込の総額</strong>と初期脱毛・副作用のことは遠慮なく聞こう。</p>
+            <p class="step-card__check"><strong>確認ポイント:</strong> 送料込の総額と初期脱毛・副作用のことは遠慮なく聞こう。</p>
           </div>
           <div class="step-card">
             <div class="step-card__meta">
@@ -654,7 +669,7 @@
           <div class="risk-card">
             <h3>治療期間・継続費用の目安と注意点</h3>
             <ul>
-              <li>期間の目安：すぐには変わらない。判断まで<strong class="emph">3〜6ヶ月以上</strong>の継続が目安（個人差あり）。</li>
+              <li>期間の目安：すぐには変わらない。判断まで3〜6ヶ月以上の継続が目安（個人差あり）。</li>
               <li>費用の目安：予防は月数千円台、発毛は月1万円前後〜が多く年間数万〜十数万円（公式要確認）。</li>
               <li>やめるとどうなる：AGAは進行性なので、やめると数ヶ月〜1年で元のペースに戻る可能性がある。</li>
             </ul>
@@ -662,7 +677,7 @@
           <div class="risk-card">
             <h3>主な副作用・肌トラブル等のリスク</h3>
             <ul>
-              <li>初期脱毛：開始1〜2ヶ月頃に一時的に抜け毛が増えることがある（<strong class="emph">私の場合は1ヶ月ちょっと</strong>。不安なら医師へ）。</li>
+              <li>初期脱毛：開始1〜2ヶ月頃に一時的に抜け毛が増えることがある（私の場合は1ヶ月ちょっと。不安なら医師へ）。</li>
               <li>フィナステリド・デュタステリド系：性欲減退、勃起機能低下、肝機能数値の変化、抑うつ感など（個人差あり）。</li>
               <li>ミノキシジル内服・外用：動悸、息切れ、むくみ、めまい、多毛症、頭皮のかゆみ・かぶれなど。</li>
               <li>持病・併用薬：肝機能障害・心疾患・低血圧・降圧剤服用中、妊活中のパートナーがいる場合は事前申告を。</li>
@@ -684,7 +699,7 @@
     <section class="section section--alt" id="faq">
       <div class="container">
         <div class="section__header">
-          <h2 class="section__title">気になる疑問まとめ</h2>
+          <h2 class="section__title">勧誘・バレ対策・解約など気になる疑問まとめ</h2>
           <p class="section__desc">検討段階で特に多い「勧誘」「プライバシー」「副作用・解約」に関する疑問を整理しました。</p>
         </div>
 
@@ -692,7 +707,7 @@
           <details class="faq-item">
             <summary>Q. 無料診察で強引な勧誘とか高額ローンない？</summary>
             <div class="faq-item__body">
-              <p>主要オンライン院は料金表が公開されていて、対面の高額ローン型とは別物。上位プランを提案されても、<strong class="emph">予算オーバーなら保留でOK</strong>。</p>
+              <p>主要オンライン院は料金表が公開されていて、対面の高額ローン型とは別物。上位プランを提案されても、予算オーバーなら保留でOK。</p>
             </div>
           </details>
           <details class="faq-item">
@@ -704,13 +719,13 @@
           <details class="faq-item">
             <summary>Q. 初期脱毛や副作用が出たらどうする？</summary>
             <div class="faq-item__body">
-              <p>私の場合は<strong class="emph">初期脱毛が1ヶ月ちょっと</strong>続き、性欲減退も出た。動悸・むくみ・だるさを含め、異変が出たら自己判断せず医師に相談しよう。</p>
+              <p>私の場合は初期脱毛が1ヶ月ちょっと続き、性欲減退も出た。動悸・むくみ・だるさを含め、異変が出たら自己判断せず医師に相談しよう。</p>
             </div>
           </details>
           <details class="faq-item">
             <summary>Q. 市販の育毛剤と処方薬って何が違う？</summary>
             <div class="faq-item__body">
-              <p>市販の育毛剤は頭皮ケア用の医薬部外品、フィナステリド等は診察が必要な医療用医薬品。私も<strong class="emph">市販に約3万円使って手応えゼロ</strong>だったので、まず診察で話を聞くほうが早かった。</p>
+              <p>市販の育毛剤は頭皮ケア用の医薬部外品、フィナステリド等は診察が必要な医療用医薬品。私も市販に約3万円使って手応えゼロだったので、まず診察で話を聞くほうが早かった。</p>
             </div>
           </details>
           <details class="faq-item">

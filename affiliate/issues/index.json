@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "project": "sns-affiliate-ops",
-  "next_id": 20,
-  "updated_at": "2026-12-07T05:18:36Z",
+  "next_id": 21,
+  "updated_at": "2026-12-07T06:01:36Z",
   "issues": [
     {
       "id": 1,
@@ -528,6 +528,32 @@
       "completion_summary": "構造変更（キッカー削除・強調マークアップ・見出しフィールド化）をCodexが実装し、文案はGeminiが一人称『私』・ブログ調へ再リライト。unittest 101件全合格、build --all成功、全プロファイルcompliance PASS、スクショ目視確認済み（赤字強調15か所・キッカー0件・『僕』0件）。",
       "reviewed_by": "qa-reviewer",
       "landed_at": "2026-12-07T05:18:36Z",
+      "last_test_cmd": "python -m unittest discover -s tests"
+    },
+    {
+      "id": 20,
+      "file": "020_lp_v4_blog_design_guide.md",
+      "title": "LP v4: ブログデザインガイド反映（行間・余白・強調厳選・目次・比較表スマホ最適化）",
+      "priority": "P1",
+      "status": "done",
+      "area": "area:web-lp",
+      "labels": [
+        "P1",
+        "area:web-lp",
+        "claimed:lp-launch",
+        "status:done"
+      ],
+      "blocked_by": [],
+      "claimed_by": "lp-launch",
+      "created_by": "fran",
+      "created_at": "2026-12-07T06:01:22Z",
+      "updated_at": "2026-12-07T06:01:36Z",
+      "claimed_at": "2026-12-07T06:01:24Z",
+      "completed_by": "lp-launch",
+      "completed_at": "2026-12-07T06:01:24Z",
+      "completion_summary": "ガイド要点を反映: Geminiが行間1.8・余白拡大・リストドット化・注意ボックス独立化と赤字強調の厳選（15→7か所）を実施。Codexが目次ボックスと比較表のスマホ向けカード表示（data-label×30）を実装。unittest 103件全合格、build成功、全プロファイルcompliance PASS、PC/スマホのスクショで目視確認済み。",
+      "reviewed_by": "qa-reviewer",
+      "landed_at": "2026-12-07T06:01:36Z",
       "last_test_cmd": "python -m unittest discover -s tests"
     }
   ]

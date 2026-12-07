@@ -52,6 +52,20 @@
       </div>
     </section>
 
+    <div class="container">
+      <nav class="toc-box" aria-label="目次">
+        <h2 class="toc-box__title">目次</h2>
+        <ol class="toc-box__list">
+          <li><a href="#criteria">30〜45歳男性が失敗しにくい比較の軸</a></li>
+          <li><a href="#comparison">主要3社の条件比較一覧表</a></li>
+          <li><a href="#details">各クリニックの詳細評価（強み・デメリット・合わない人）</a></li>
+          <li><a href="#steps">無料カウンセリング予約〜診察〜契約・施術までの具体的ステップ</a></li>
+          <li><a href="#risks">契約前に必ず確認すべきデメリット・痛み・肌リスク・自由診療の注意点</a></li>
+          <li><a href="#faq">よくある不安・疑問への回答</a></li>
+        </ol>
+      </nav>
+    </div>
+
     <section class="section" id="criteria">
       <div class="container">
         <div class="section__header">
@@ -76,64 +90,64 @@
 
         <p class="table-hint">※スマートフォンでは表を左右にスクロールして全項目を確認できます。</p>
         <div class="table-scroll" role="region" aria-label="主要クリニック比較表" tabindex="0">
-          <table class="compare-table">
+          <table class="compare-table" role="table">
             <caption>メンズ医療脱毛特化（ヒゲ・全身脱毛比較・検証） 主要3社比較表</caption>
-            <thead>
-              <tr>
-                <th scope="col">クリニック / サービス</th>
-                <th scope="col">コース料金目安（要公式確認）</th>
-                <th scope="col">カウンセリング・追加費用</th>
-                <th scope="col">解約・保証条件</th>
-                <th scope="col">院数・通いやすさ・機種</th>
-                <th scope="col">向いている人</th>
-                <th scope="col">公式サイト（PR）</th>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">クリニック / サービス</th>
+                <th scope="col" role="columnheader">コース料金目安（要公式確認）</th>
+                <th scope="col" role="columnheader">カウンセリング・追加費用</th>
+                <th scope="col" role="columnheader">解約・保証条件</th>
+                <th scope="col" role="columnheader">院数・通いやすさ・機種</th>
+                <th scope="col" role="columnheader">向いている人</th>
+                <th scope="col" role="columnheader">公式サイト（PR）</th>
               </tr>
             </thead>
-            <tbody>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>ゴリラクリニック（メンズ医療脱毛）</div>
                 <span class="compare-table__tag">男性専門・対面クリニック</span><br>
                 <a class="compare-table__anchor" href="#gorilla-clinic-hr">詳細・注意点を見る</a>
               </th>
-              <td>ヒゲ脱毛スタートプラン/6回コース目安: 公式最新料金要確認</td>
-              <td>カウンセリング料: 0円目安（麻酔代別途・要公式確認）</td>
-              <td>中途解約規定あり（法令・院内規約は公式要確認）</td>
-              <td>全国主要都市の男性専門院へ対面通院（ヤグ等複数機種）</td>
-              <td>濃いヒゲ向けに複数レーザー機種と男性専用空間を重視する人</td>
-              <td>
+              <td data-label="コース料金目安（要公式確認）" role="cell">ヒゲ脱毛スタートプラン/6回コース目安: 公式最新料金要確認</td>
+              <td data-label="カウンセリング・追加費用" role="cell">カウンセリング料: 0円目安（麻酔代別途・要公式確認）</td>
+              <td data-label="解約・保証条件" role="cell">中途解約規定あり（法令・院内規約は公式要確認）</td>
+              <td data-label="院数・通いやすさ・機種" role="cell">全国主要都市の男性専門院へ対面通院（ヤグ等複数機種）</td>
+              <td data-label="向いている人" role="cell">濃いヒゲ向けに複数レーザー機種と男性専用空間を重視する人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/hr_gorilla_clinic" data-cta-link="true" data-offer-id="hr_gorilla_clinic" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>メンズリゼ（メンズ医療脱毛）</div>
                 <span class="compare-table__tag">男性専門・対面クリニック</span><br>
                 <a class="compare-table__anchor" href="#mens-rize-hr">詳細・注意点を見る</a>
               </th>
-              <td>ヒゲ脱毛5回コース目安: 公式最新料金要確認</td>
-              <td>カウンセリング・キャンセル料等: 0円目安（麻酔代別途・要公式確認）</td>
-              <td>中途解約規定・硬毛化再照射保証あり（適用条件は公式要確認）</td>
-              <td>全国展開の対面通院（キャンセル料・剃毛料0円目安・要確認）</td>
-              <td>予約キャンセル料や剃毛料など追加費用の分かりやすさを重視する人</td>
-              <td>
+              <td data-label="コース料金目安（要公式確認）" role="cell">ヒゲ脱毛5回コース目安: 公式最新料金要確認</td>
+              <td data-label="カウンセリング・追加費用" role="cell">カウンセリング・キャンセル料等: 0円目安（麻酔代別途・要公式確認）</td>
+              <td data-label="解約・保証条件" role="cell">中途解約規定・硬毛化再照射保証あり（適用条件は公式要確認）</td>
+              <td data-label="院数・通いやすさ・機種" role="cell">全国展開の対面通院（キャンセル料・剃毛料0円目安・要確認）</td>
+              <td data-label="向いている人" role="cell">予約キャンセル料や剃毛料など追加費用の分かりやすさを重視する人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/hr_mens_rize" data-cta-link="true" data-offer-id="hr_mens_rize" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row" class="compare-table__clinic">
+            <tr role="row">
+              <th scope="row" role="rowheader" class="compare-table__clinic">
                 <div>湘南美容クリニック（メンズ医療脱毛）</div>
                 <span class="compare-table__tag">全国総合・対面クリニック</span><br>
                 <a class="compare-table__anchor" href="#sbc-mens-hr">詳細・注意点を見る</a>
               </th>
-              <td>ヒゲ3部位6回コース目安: 公式最新料金要確認</td>
-              <td>カウンセリング料: 0円目安（麻酔代別途・要公式確認）</td>
-              <td>中途解約規定あり（照射期限なしコース等・公式要確認）</td>
-              <td>全国多数の院へ対面通院（院移動しやすい・男女共用院あり）</td>
-              <td>転勤・出張が多く、全国どこでも通いやすい院数とエントリー価格を重視する人</td>
-              <td>
+              <td data-label="コース料金目安（要公式確認）" role="cell">ヒゲ3部位6回コース目安: 公式最新料金要確認</td>
+              <td data-label="カウンセリング・追加費用" role="cell">カウンセリング料: 0円目安（麻酔代別途・要公式確認）</td>
+              <td data-label="解約・保証条件" role="cell">中途解約規定あり（照射期限なしコース等・公式要確認）</td>
+              <td data-label="院数・通いやすさ・機種" role="cell">全国多数の院へ対面通院（院移動しやすい・男女共用院あり）</td>
+              <td data-label="向いている人" role="cell">転勤・出張が多く、全国どこでも通いやすい院数とエントリー価格を重視する人</td>
+              <td data-label="公式サイト（PR）" role="cell">
                 <a class="cta-btn" href="https://example.com/asp/placeholder/hr_shonan_beauty" data-cta-link="true" data-offer-id="hr_shonan_beauty" target="_blank" rel="noopener noreferrer sponsored">公式サイトを見る</a>
                 <span class="cta-meta">PR・最新条件を公式確認</span>
               </td>

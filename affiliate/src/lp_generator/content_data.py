@@ -197,16 +197,16 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
             operator_profile=(
                 "30代前半・元コンサル。"
                 "24歳で生え際が気になり市販育毛剤に約3万円溶かして手応えなし。"
-                "25歳で始めた院は**正直、月1万円超は痛すぎた**、、すぐ挫折。"
+                "25歳で始めた院は正直、**月1万円超は痛すぎた**、、すぐ挫折。"
                 "30歳でオンライン診療に切替え、年間プラン**月約3,000円**（ミノキシジル5mg＋フィナステリド1mg）を継続中。"
                 "私の場合は初期脱毛が1ヶ月ちょっと。あくまで個人の体験メモ。"
             ),
-            criteria_title="私が比べるときに見る3つの軸",
+            criteria_title="私がクリニック選びで見る3つの軸",
             criteria_desc="派手な広告コピーより、続けられる総額・相談しやすさ・手続きの楽さだけを見る。",
-            comparison_title="主要{count}社の条件をざっくり比較",
+            comparison_title="主要{count}社の料金・条件をざっくり一覧比較",
             comparison_desc="料金は参考目安（自由診療・要公式確認）。まずは一覧で絞って、気になる2社を公式で見てみて。",
             details_title="各社のリアルな特徴と合わない人",
-            faq_title="気になる疑問まとめ",
+            faq_title="勧誘・バレ対策・解約など気になる疑問まとめ",
             practice_notes_heading="私の実践メモ（続けるコツと副作用の話）",
             practice_notes_intro="あくまで私個人の工夫と感想。医学的な推奨ではなく個人差あり。不安があれば自己判断せず医師に相談を。",
             selection_axes=[
@@ -216,11 +216,11 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                 ),
                 SelectionAxis(
                     title="アフターフォロー",
-                    detail="初期脱毛や副作用が出たとき、すぐ相談できるか。続ける前提だから窓口はマジで大事。",
+                    detail="初期脱毛や**副作用が出たとき、すぐ相談できるか**。続ける前提だから窓口はマジで大事。",
                 ),
                 SelectionAxis(
                     title="手続きのしやすさ",
-                    detail="予約・無地梱包・**マイページ解約**。忙しいほどこの手軽さが継続を左右する。",
+                    detail="予約・無地梱包・マイページ解約。忙しいほどこの手軽さが継続を左右する。",
                 ),
             ],
             practice_notes=[
@@ -236,7 +236,7 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                     title="睡眠は最低7時間を確保",
                     body=(
                         "24歳頃は睡眠4時間の日もざら、、。"
-                        "働き方を見直して**最低7時間**は寝るようにした。"
+                        "働き方を見直して最低7時間は寝るようにした。"
                         "薬の前に生活の土台も大事。"
                     ),
                 ),
@@ -250,7 +250,7 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                 PracticeNote(
                     title="副作用（性欲減退）とどう向き合ったか",
                     body=(
-                        "私の場合は**性欲減退**が出た。"
+                        "私の場合は性欲減退が出た。"
                         "正直ちょっと焦ったけど、亜鉛・アルギニン・シトルリンと下半身トレで対処（個人体験で推奨ではない）。"
                         "一人で抱えず、不安なら医師に相談を。"
                     ),
@@ -263,7 +263,7 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                 "オンライン完結・プライバシー配送",
                 "向いている人",
             ),
-            steps_heading="予約〜受け取りの流れ（4つだけ）",
+            steps_heading="オンライン予約〜受け取りの流れ（4つだけ）",
             steps_intro="オンライン診察は話を聞くだけでもOK。費用と副作用に納得できたら進むくらいで気楽に。",
             steps=[
                 StepItem(
@@ -278,7 +278,7 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                     title="オンライン診察",
                     duration="約10〜15分",
                     detail="医師が進行度と体調を見て、フィナステリド・デュタステリド・ミノキシジル等の候補と副作用を説明してくれる。",
-                    checkpoint="**送料込の総額**と初期脱毛・副作用のことは遠慮なく聞こう。",
+                    checkpoint="送料込の総額と初期脱毛・副作用のことは遠慮なく聞こう。",
                 ),
                 StepItem(
                     step_no=3,
@@ -309,12 +309,12 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                 "承認状況・入手経路・成分・副作用救済制度の対象可否は診察で確認しておこう。"
             ),
             duration_and_cost_guide=[
-                "期間の目安：すぐには変わらない。判断まで**3〜6ヶ月以上**の継続が目安（個人差あり）。",
+                "期間の目安：すぐには変わらない。判断まで3〜6ヶ月以上の継続が目安（個人差あり）。",
                 "費用の目安：予防は月数千円台、発毛は月1万円前後〜が多く年間数万〜十数万円（公式要確認）。",
                 "やめるとどうなる：AGAは進行性なので、やめると数ヶ月〜1年で元のペースに戻る可能性がある。",
             ],
             side_effects_list=[
-                "初期脱毛：開始1〜2ヶ月頃に一時的に抜け毛が増えることがある（**私の場合は1ヶ月ちょっと**。不安なら医師へ）。",
+                "初期脱毛：開始1〜2ヶ月頃に一時的に抜け毛が増えることがある（私の場合は1ヶ月ちょっと。不安なら医師へ）。",
                 "フィナステリド・デュタステリド系：性欲減退、勃起機能低下、肝機能数値の変化、抑うつ感など（個人差あり）。",
                 "ミノキシジル内服・外用：動悸、息切れ、むくみ、めまい、多毛症、頭皮のかゆみ・かぶれなど。",
                 "持病・併用薬：肝機能障害・心疾患・低血圧・降圧剤服用中、妊活中のパートナーがいる場合は事前申告を。",
@@ -330,7 +330,7 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                     question="無料診察で強引な勧誘とか高額ローンない？",
                     answer=(
                         "主要オンライン院は料金表が公開されていて、対面の高額ローン型とは別物。"
-                        "上位プランを提案されても、**予算オーバーなら保留でOK**。"
+                        "上位プランを提案されても、予算オーバーなら保留でOK。"
                     ),
                 ),
                 FaqItem(
@@ -343,7 +343,7 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                 FaqItem(
                     question="初期脱毛や副作用が出たらどうする？",
                     answer=(
-                        "私の場合は**初期脱毛が1ヶ月ちょっと**続き、性欲減退も出た。"
+                        "私の場合は初期脱毛が1ヶ月ちょっと続き、性欲減退も出た。"
                         "動悸・むくみ・だるさを含め、異変が出たら自己判断せず医師に相談しよう。"
                     ),
                 ),
@@ -351,7 +351,7 @@ def get_profile_editorial_content(profile: ProfileSpec, offer_count: int) -> Pro
                     question="市販の育毛剤と処方薬って何が違う？",
                     answer=(
                         "市販の育毛剤は頭皮ケア用の医薬部外品、フィナステリド等は診察が必要な医療用医薬品。"
-                        "私も**市販に約3万円使って手応えゼロ**だったので、まず診察で話を聞くほうが早かった。"
+                        "私も市販に約3万円使って手応えゼロだったので、まず診察で話を聞くほうが早かった。"
                     ),
                 ),
                 FaqItem(
