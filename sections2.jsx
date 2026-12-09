@@ -1,14 +1,25 @@
 const PORTFOLIO_DATA = {
   clinic: [
-    { img: "assets/portfolio/clinic-fv.png", tags: ["歯科", "新規開業"], name: "青葉デンタルクリニック", desc: "初診導線と予約ボタンを整理し、土曜診療の相談につながりやすい構成例。", url: "demos/clinic/" },
-    { img: "assets/portfolio/derma-fv.png", tags: ["皮膚科", "美容皮膚科"], name: "つむぎ皮膚科・美容皮膚科", desc: "保険と美容の入口を分け、料金の目安と予約導線を整理した構成例。", url: "demos/derma/" },
+    { img: "assets/portfolio/clinic-komorebi-fv.jpg", tags: ["内科・小児科", "ファミリー"], name: "こもれびファミリークリニック", desc: "二子玉川のかかりつけ医院を想定し、温かみのあるトーンと分かりやすい初診導線を整えた構成例。", url: "demos/clinic-komorebi/" },
+    { img: "assets/portfolio/clinic-lumiere-fv.jpg", tags: ["美容皮膚科", "ラグジュアリー"], name: "LUMIÈRE CLINIC GINZA", desc: "銀座の美容皮膚科・予防医療を想定し、上質感のあるアイボリー＆ゴールド基調でまとめた構成例。", url: "demos/clinic-lumiere/" },
+    { img: "assets/portfolio/clinic-arc-fv.jpg", tags: ["審美歯科", "鋭角エディトリアル"], name: "ARC DENTAL OMOTESANDO", desc: "表参道の審美歯科・矯正専門院を想定し、全面写真と極細罫線で精密さを伝える建築的レイアウト。", url: "demos/clinic-arc/" },
+    { img: "assets/portfolio/clinic-tsumugi-fv.jpg", tags: ["心療内科・漢方", "和モダン"], name: "つむぎ心療・漢方クリニック", desc: "吉祥寺の心療内科・漢方内科を想定し、アーチ窓と縦書き・余白で安心感を演出した構成例。", url: "demos/clinic-tsumugi/" },
+    { img: "assets/portfolio/clinic-kinetics-fv.jpg", tags: ["スポーツ整形", "ダークテック"], name: "KINETICS ORTHO ROPPONGI", desc: "六本木のスポーツ整形・リハビリ施設を想定し、斜め分割と数値HUDで先進性を訴求する構成例。", url: "demos/clinic-kinetics/" },
   ],
   cafe: [
-    { img: "assets/portfolio/cafe-fv.png", tags: ["カフェ", "開業告知"], name: "MADOBA COFFEE & BAKE", desc: "オープン前の告知やメニュー訴求を想定し、SNSから来店へつなげる導線例。", url: "demos/cafe/" },
+    { img: "assets/portfolio/cafe-kuroha-fv.jpg", tags: ["自家焙煎珈琲", "クラフト"], name: "KUROHA ROASTERY", desc: "清澄白河の焙煎所を想定し、豆のこだわりや抽出メニューを落ち着いたトーンで魅せる構成例。", url: "demos/cafe-kuroha/" },
+    { img: "assets/portfolio/cafe-sola-fv.jpg", tags: ["ベーカリー", "オールデイカフェ"], name: "SOLA BAKE & TABLE", desc: "中目黒のベーカリーカフェを想定し、焼き立てパンやモーニングの魅力を軽やかに伝える構成例。", url: "demos/cafe-sola/" },
+    { img: "assets/portfolio/cafe-wakaba-fv.jpg", tags: ["日本茶・抹茶", "和ミニマル"], name: "茶寮 若葉", desc: "神楽坂の日本茶甘味処を想定し、和紙調の余白と抹茶色で静謐な佇まいを表現した構成例。", url: "demos/cafe-wakaba/" },
+    { img: "assets/portfolio/cafe-nocturne-fv.jpg", tags: ["純喫茶", "レトロクラシック"], name: "珈琲館 ノクターン", desc: "神保町の自家焙煎純喫茶を想定し、深煎りの空気感と夜のレコード時間を重厚に描いた構成例。", url: "demos/cafe-nocturne/" },
+    { img: "assets/portfolio/cafe-veranda-fv.jpg", tags: ["ボタニカル", "ブランチ"], name: "VERANDA BOTANICAL CAFE", desc: "代官山の温室カフェを想定し、光と植物に包まれたテラス体験やブランチメニューを訴求する構成例。", url: "demos/cafe-veranda/" },
   ],
   fitness: [
-    { img: "assets/portfolio/fitness-fv.png", tags: ["パーソナルジム", "体験予約"], name: "LIFT BASE AOYAMA", desc: "体験予約前の不安を減らすため、料金・設備・トレーナー情報を整理した構成例。", url: "demos/fitness/" },
-    { img: "assets/portfolio/strata-tokyo-fv.png", tags: ["高級ジム", "無料相談"], name: "STRATA TOKYO", desc: "完全個室・完全予約制の高級パーソナルジムを想定し、信頼感と成果訴求を前面に出した構成例。", url: "demos/strata-tokyo/" },
+    { img: "assets/portfolio/aurea-tokyo-fv.jpg", tags: ["完全個室", "パーソナルジム"], name: "AUREA TOKYO", desc: "表参道・南青山の高級パーソナルジムを想定し、静謐な上質感と無料カウンセリング導線を両立した構成例。", url: "demos/aurea-tokyo/" },
+    { img: "assets/portfolio/gym-serene-fv.jpg", tags: ["ピラティス", "ウェルネス"], name: "SERENE BODY STUDIO", desc: "恵比寿のマシンピラティススタジオを想定し、清潔感ある余白と体験予約のしやすさを重視した構成例。", url: "demos/gym-serene/" },
+    { img: "assets/portfolio/gym-volt-fv.jpg", tags: ["24Hジム", "ファンクショナル"], name: "VOLT LAB SHIBUYA", desc: "渋谷の24Hパフォーマンスジムを想定し、ダーク基調と強いタイポグラフィで熱量を伝える構成例。", url: "demos/gym-volt/" },
+    { img: "assets/portfolio/gym-knock-fv.jpg", tags: ["暗闇ボクシング", "ネオンダーク"], name: "KNOCK BOXING CLUB", desc: "麻布十番の暗闇ボクシングジムを想定し、45分セッションの爽快感と手ぶら体験を訴求する構成例。", url: "demos/gym-knock/" },
+    { img: "assets/portfolio/gym-forge-fv.jpg", tags: ["クロスフィット", "インダストリアル"], name: "FORGE CROSS TRAINING", desc: "目黒のファンクショナルジムを想定し、無骨なスチール調とWODプログラム紹介を整理した構成例。", url: "demos/gym-forge/" },
+    { img: "assets/portfolio/gym-aqua-fv.jpg", tags: ["プール・サウナ", "リゾートスパ"], name: "AQUA & FLOW WELLNESS", desc: "二子玉川のプール＆リカバリー施設を想定し、開放的なリゾート感と施設体験導線を整えた構成例。", url: "demos/gym-aqua/" },
   ],
 };
 
@@ -16,9 +27,9 @@ const Portfolio = () => {
   const [tab, setTab] = React.useState("clinic");
   const items = PORTFOLIO_DATA[tab] || [];
   const tabs = [
-    { key: "clinic",  label: "クリニック・歯科" },
-    { key: "cafe",    label: "カフェ・飲食店" },
-    { key: "fitness", label: "パーソナルジム" },
+    { key: "clinic",  label: "クリニック・歯科（5）" },
+    { key: "cafe",    label: "カフェ・飲食店（5）" },
+    { key: "fitness", label: "ジム・フィットネス（6）" },
   ];
   return (
     <section className="section band" id="works">
@@ -42,8 +53,8 @@ const Portfolio = () => {
           ))}
         </div>
         <div className="portfolio-grid" data-reveal="">
-          {items.map((it, i) => (
-            <a key={i} className="portfolio-item" href={it.url} aria-label={`${it.name}のデモページを見る`}>
+          {items.map((it) => (
+            <a key={it.url} className="portfolio-item" href={it.url} aria-label={`${it.name}のデモページを見る`}>
               <div className="portfolio-img"><img loading="lazy" src={it.img} alt={it.name} /></div>
               <div className="portfolio-meta">
                 <div className="tag-row">{it.tags.map((t, j) => <span key={j}>{t}</span>)}</div>
