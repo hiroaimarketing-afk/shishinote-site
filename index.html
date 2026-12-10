@@ -587,6 +587,7 @@ const BeforeAfter = () => (
 // sections2.jsx
 const PORTFOLIO_DATA = {
   clinic: [
+    { img: "assets/portfolio/claire-aoyama-fv.jpg", tags: ["精密歯科", "リッチモーション"], name: "CLAIRE AOYAMA DENTAL", desc: "南青山の精密歯科・審美・インプラント専門院を想定し、2分割FVやパララックス・チーム医療図解で魅せる構成例。", url: "demos/claire-aoyama/" },
     { img: "assets/portfolio/clinic-komorebi-fv.jpg", tags: ["内科・小児科", "ファミリー"], name: "こもれびファミリークリニック", desc: "二子玉川のかかりつけ医院を想定し、温かみのあるトーンと分かりやすい初診導線を整えた構成例。", url: "demos/clinic-komorebi/" },
     { img: "assets/portfolio/clinic-lumiere-fv.jpg", tags: ["美容皮膚科", "ラグジュアリー"], name: "LUMIÈRE CLINIC GINZA", desc: "銀座の美容皮膚科・予防医療を想定し、上質感のあるアイボリー＆ゴールド基調でまとめた構成例。", url: "demos/clinic-lumiere/" },
     { img: "assets/portfolio/clinic-arc-fv.jpg", tags: ["審美歯科", "鋭角エディトリアル"], name: "ARC DENTAL OMOTESANDO", desc: "表参道の審美歯科・矯正専門院を想定し、全面写真と極細罫線で精密さを伝える建築的レイアウト。", url: "demos/clinic-arc/" },
@@ -615,7 +616,7 @@ const Portfolio = () => {
   const [tab, setTab] = React.useState("clinic");
   const items = PORTFOLIO_DATA[tab] || [];
   const tabs = [
-    { key: "clinic",  label: "クリニック・歯科（5）" },
+    { key: "clinic",  label: "クリニック・歯科（6）" },
     { key: "cafe",    label: "カフェ・飲食店（6）" },
     { key: "fitness", label: "ジム・フィットネス（6）" },
   ];

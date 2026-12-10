@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>南青山の歯医者 デンタルクリニック クレール青山｜精密治療・インプラント・審美・噛み合わせ</title>
+    <meta
+      name="description"
+      content="表参道駅徒歩2分。マイクロスコープ精密治療・インプラント・審美補綴・噛み合わせの専門チーム医療を提供するデンタルクリニック クレール青山。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;700&family=Parisienne&family=Shippori+Mincho:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+      <link rel="icon" type="image/png" href="../../assets/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  </head>
+  <body>
+    <!-- Top 2px Scroll Progress Bar -->
+    <div class="a-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- =====================================================
+         Sticky Header + Hover Mega-Menu
+         ===================================================== -->
+    <header class="l-header" id="site-header">
+      <div class="l-header__inner">
+        <a href="#top" class="l-header__brand" aria-label="クレール青山歯科 ホーム">
+          <span class="brand-sub">DENTAL CLINIC</span>
+          <span class="brand-main">
+            <span class="brand-en">CLAIRE AOYAMA</span>
+            <span class="brand-jp">クレール青山歯科</span>
+          </span>
+        </a>
+
+        <div class="l-header__right">
+          <div class="l-header__ctas">
+            <a href="tel:03-6455-0123" class="h-cta h-cta--tel">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>TEL予約</span>
+            </a>
+            <button type="button" class="h-cta h-cta--web js-open-reserve">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M3 8l9 6 9-6" />
+              </svg>
+              <span>WEB予約</span>
+            </button>
+          </div>
+
+          <nav class="l-nav" aria-label="メインナビゲーション">
+            <ul class="l-nav__list">
+              <li class="l-nav__item"><a href="#feature">当院の特徴</a></li>
+              <li class="l-nav__item has-mega">
+                <a href="#medical">診療案内 <span class="nav-chevron" aria-hidden="true"></span></a>
+                <div class="l-mega">
+                  <div class="l-mega__inner">
+                    <div class="l-mega__col">
+                      <span class="l-mega__head">精密・保存治療</span>
+                      <a href="#medical">マイクロスコープ根管治療</a>
+                      <a href="#medical">精密虫歯治療</a>
+                      <a href="#medical">歯周病・歯周再生療法</a>
+                    </div>
+                    <div class="l-mega__col">
+                      <span class="l-mega__head">インプラント・外科</span>
+                      <a href="#pickup">精密インプラント治療</a>
+                      <a href="#pickup">骨造成・サイナスリフト</a>
+                      <a href="#medical">静脈内鎮静法（無痛麻酔）</a>
+                    </div>
+                    <div class="l-mega__col">
+                      <span class="l-mega__head">審美・補綴</span>
+                      <a href="#pickup">セラミック治療</a>
+                      <a href="#pickup">ラミネートベニア</a>
+                      <a href="#medical">オフィスホワイトニング</a>
+                    </div>
+                    <div class="l-mega__col">
+                      <span class="l-mega__head">咬合・全顎治療</span>
+                      <a href="#pickup">全顎精密リハビリテーション</a>
+                      <a href="#medical">噛み合わせ・顎関節治療</a>
+                      <a href="#medical">マウスピース矯正</a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="l-nav__item"><a href="#worry">お悩みから探す</a></li>
+              <li class="l-nav__item"><a href="#doctors">ドクター紹介</a></li>
+              <li class="l-nav__item"><a href="#equip">最新設備</a></li>
+              <li class="l-nav__item"><a href="#price">料金案内</a></li>
+              <li class="l-nav__item"><a href="#clinic">アクセス</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <button type="button" class="l-burger" id="burger-btn" aria-label="メニューを開く" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="l-mobile-nav" id="mobile-nav" hidden>
+      <div class="l-mobile-nav__inner">
+        <a href="#feature">当院の特徴</a>
+        <a href="#worry">お悩みから探す</a>
+        <a href="#team">専門チーム医療</a>
+        <a href="#doctors">ドクター紹介</a>
+        <a href="#pickup">注目の専門治療</a>
+        <a href="#medical">診療案内</a>
+        <a href="#equip">最新設備</a>
+        <a href="#price">料金案内</a>
+        <a href="#clinic">診療時間・アクセス</a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- =====================================================
+           1. Split-Screen Hero + Masked Catchphrase + 3 Circular Badges
+           ===================================================== -->
+      <section class="p-hero" id="hero">
+        <div class="p-hero__grid">
+          <div class="p-hero__frame p-hero__frame--l">
+            <img src="./assets/photos/hero-left.jpg" alt="マイクロスコープによる精密歯科診療" />
+          </div>
+          <div class="p-hero__frame p-hero__frame--r">
+            <img src="./assets/photos/hero-right.jpg" alt="カウンセリングルームでの丁寧な説明" />
+          </div>
+        </div>
+
+        <div class="p-hero__copy">
+          <h1 class="p-hero__catch" data-split="hero">
+            <span class="a-line"><span class="a-line__i">原因まで診る。精密に治す。</span></span>
+            <span class="a-line"><span class="a-line__i">将来まで見据えた歯科医療を。</span></span>
+          </h1>
+          <p class="p-hero__lead">
+            症状の背景にある原因を見極め、マイクロスコープによる精密治療で、<br />
+            再治療をできるだけ繰り返さない口腔環境を目指します。
+          </p>
+        </div>
+
+        <div class="p-hero__badges" data-stagger="110">
+          <div class="p-hero__badge">
+            <span class="badge-star" aria-hidden="true">✦</span>
+            <span>表参道駅<br />徒歩2分</span>
+          </div>
+          <div class="p-hero__badge">
+            <span class="badge-star" aria-hidden="true">✦</span>
+            <span>各分野の専門医<br />によるチーム医療</span>
+          </div>
+          <div class="p-hero__badge">
+            <span class="badge-star" aria-hidden="true">✦</span>
+            <span>痛みに配慮した<br />総合歯科治療</span>
+          </div>
+        </div>
+
+        <div class="p-hero__scroll" aria-hidden="true">
+          <span class="scroll-label">SCROLL</span>
+          <span class="scroll-track"></span>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           2. Watermark Marquee + Asymmetric 3-Column Clinic Info Collage
+           ===================================================== -->
+      <section class="p-marquee-wrap">
+        <div class="p-marquee" aria-hidden="true">
+          <div class="p-marquee__track">
+            <span>Dental Clinic Claire Aoyama</span>
+            <span>Dental Clinic Claire Aoyama</span>
+            <span>Dental Clinic Claire Aoyama</span>
+            <span>Dental Clinic Claire Aoyama</span>
+            <span>Dental Clinic Claire Aoyama</span>
+            <span>Dental Clinic Claire Aoyama</span>
+          </div>
+        </div>
+
+        <div class="p-info l-container">
+          <div class="p-info__col-l" data-anim="clip">
+            <img src="./assets/photos/unit.jpg" alt="完全個室の精密診療室" />
+          </div>
+
+          <div class="p-info__col-c" data-anim="up">
+            <p class="p-info__eyebrow"><span class="dot-mag">●</span> 選ばれる6つの理由</p>
+            <ul class="p-info__list" data-stagger="65">
+              <li>
+                <svg class="lotus-bullet" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L16 12L12 22L8 12L12 2Z" fill="#8B3E38" opacity="0.88"/><path d="M2 12L12 8L22 12L12 16L2 12Z" fill="#A3665F" opacity="0.5"/></svg>
+                <span><strong>完全個室・プライバシー配慮</strong>の静謐な診療空間</span>
+              </li>
+              <li>
+                <svg class="lotus-bullet" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L16 12L12 22L8 12L12 2Z" fill="#8B3E38" opacity="0.88"/><path d="M2 12L12 8L22 12L12 16L2 12Z" fill="#A3665F" opacity="0.5"/></svg>
+                <span>全診療室に<strong>ドイツ製マイクロスコープ</strong>を完備</span>
+              </li>
+              <li>
+                <svg class="lotus-bullet" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L16 12L12 22L8 12L12 2Z" fill="#8B3E38" opacity="0.88"/><path d="M2 12L12 8L22 12L12 16L2 12Z" fill="#A3665F" opacity="0.5"/></svg>
+                <span><strong>各分野の専門医・歯科技工士</strong>が連携するチーム医療</span>
+              </li>
+              <li>
+                <svg class="lotus-bullet" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L16 12L12 22L8 12L12 2Z" fill="#8B3E38" opacity="0.88"/><path d="M2 12L12 8L22 12L12 16L2 12Z" fill="#A3665F" opacity="0.5"/></svg>
+                <span>初回60分の<strong>精密検査・丁寧なカウンセリング</strong></span>
+              </li>
+              <li>
+                <svg class="lotus-bullet" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L16 12L12 22L8 12L12 2Z" fill="#8B3E38" opacity="0.88"/><path d="M2 12L12 8L22 12L12 16L2 12Z" fill="#A3665F" opacity="0.5"/></svg>
+                <span><strong>無痛麻酔・静脈内鎮静法</strong>で痛みと不安を最小限に</span>
+              </li>
+              <li>
+                <svg class="lotus-bullet" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L16 12L12 22L8 12L12 2Z" fill="#8B3E38" opacity="0.88"/><path d="M2 12L12 8L22 12L12 16L2 12Z" fill="#A3665F" opacity="0.5"/></svg>
+                <span>10年・20年先を守る<strong>予防・長期メインテナンス体制</strong></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="p-info__col-r" data-stagger="100">
+            <div class="p-info__mini" data-anim="up"><img src="./assets/photos/reception.jpg" alt="受付ラウンジ" /></div>
+            <div class="p-info__mini" data-anim="up"><img src="./assets/photos/corridor.jpg" alt="木目ルーバーの廊下" /></div>
+            <div class="p-info__mini" data-anim="up"><img src="./assets/photos/microscope.jpg" alt="マイクロスコープ設備" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           3. Clinic Hours & Access Matrix
+           ===================================================== -->
+      <section class="p-clinic l-container" id="clinic">
+        <div class="p-clinic__grid">
+          <div class="p-clinic__info" data-anim="up">
+            <p class="eyebrow-row"><span class="dot-mag">●</span> 診療時間・アクセス</p>
+            <h2 class="jp-title">デンタルクリニック クレール青山</h2>
+            <p class="clinic-addr">〒107-0062 東京都港区南青山5-6-18 青山クレールビル 3F<br />東京メトロ「表参道駅」B1出口より徒歩2分</p>
+
+            <a href="tel:03-6455-0123" class="clinic-tel">
+              <span class="tel-icon-wrap" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="tel-num">03-6455-0123</span>
+              <span class="tel-note">完全予約制</span>
+            </a>
+
+            <table class="hours-table" aria-label="診療時間">
+              <thead>
+                <tr>
+                  <th>診療時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日祝</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>09:30–13:00</th><td>●</td><td>●</td><td>●</td><td>—</td><td>●</td><td>●</td><td>—</td>
+                </tr>
+                <tr>
+                  <th>14:30–18:30</th><td>●</td><td>●</td><td>●</td><td>—</td><td>●</td><td>▲</td><td>—</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="hours-note">休診日：木曜・日曜・祝日 ／ ▲ 土曜午後は 14:00–17:00</p>
+          </div>
+
+          <div class="p-clinic__map" data-anim="clip">
+            <img src="./assets/photos/reception.jpg" alt="クレール青山歯科 外観・受付ラウンジ" />
+            <div class="map-overlay-card">
+              <span class="map-en">OMOTESANDO · 2 MIN WALK</span>
+              <strong>表参道駅 B1出口から骨董通り方面へ徒歩2分</strong>
+              <span>提携駐車場あり（ご予約時にお申し付けください）</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           4. Worry Section (Overhanging Pill + 4x2 Circular Avatar Cards + Bobbing Arrow)
+           ===================================================== -->
+      <section class="p-worry" id="worry">
+        <div class="p-worry__pill" data-anim="up">
+          <h2 class="p-worry__heading">このようなお口のお悩みはありませんか？</h2>
+        </div>
+
+        <div class="l-container">
+          <div class="worry-grid" data-stagger="70">
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/smile.jpg" alt="" /></div>
+              <h3>治療を繰り返している</h3>
+              <p>何度治しても虫歯が再発する、詰め物がすぐ取れる原因を根本から見極めます。</p>
+            </article>
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/hero-right.jpg" alt="" /></div>
+              <h3>抜歯と言われた歯を残したい</h3>
+              <p>マイクロスコープ精密根管治療で、可能な限りご自身の天然歯を保存します。</p>
+            </article>
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/doctor-female.jpg" alt="" /></div>
+              <h3>自然な白い歯に整えたい</h3>
+              <p>顔貌や唇との調和まで設計し、本物と見分けがつかないセラミック治療を実現。</p>
+            </article>
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/director.jpg" alt="" /></div>
+              <h3>噛み合わせ・顎の違和感</h3>
+              <p>顎の痛み・肩こり・歯のすり減りを引き起こす咬合バランスを精密に診断します。</p>
+            </article>
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/microscope.jpg" alt="" /></div>
+              <h3>インプラントを安心して受けたい</h3>
+              <p>3D CTシミュレーションと専門医チームによる安全な埋入計画をご提案します。</p>
+            </article>
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/unit.jpg" alt="" /></div>
+              <h3>歯科治療の痛み・恐怖が強い</h3>
+              <p>表面麻酔や静脈内鎮静法により、眠っているようなリラックス状態で受診可能。</p>
+            </article>
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/ct.jpg" alt="" /></div>
+              <h3>お口全体をまとめて治したい</h3>
+              <p>複数箇所のトラブルも、将来を見据えた包括的な全顎治療プランで整えます。</p>
+            </article>
+            <article class="worry-card" data-anim="up">
+              <div class="worry-avatar"><img src="./assets/photos/corridor.jpg" alt="" /></div>
+              <h3>セカンドオピニオンを聞きたい</h3>
+              <p>現在の診断や治療計画に不安がある方も、客観的なデータをもとに丁寧にご説明。</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="p-worry__arrow" aria-hidden="true"></div>
+      </section>
+
+      <!-- =====================================================
+           5. Upper Reservation CTA Band
+           ===================================================== -->
+      <section class="p-reserve">
+        <div class="p-reserve__photo">
+          <img src="./assets/photos/reception.jpg" alt="クレール青山歯科 受付" />
+        </div>
+        <div class="p-reserve__body" data-anim="up">
+          <p class="eyebrow-row"><span class="dot-mag">●</span> ご予約・お問い合わせ</p>
+          <span class="reserve-en">Reservation</span>
+          <p class="reserve-desc">
+            初診カウンセリング・精密検査・セカンドオピニオンのご予約を承っております。<br />
+            お電話または24時間受付のWEB予約よりお気軽にご連絡ください。
+          </p>
+          <div class="reserve-btns">
+            <button type="button" class="btn-burgundy js-open-reserve">WEBで予約する</button>
+            <a href="tel:03-6455-0123" class="btn-outline-brown">電話で予約する（03-6455-0123）</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           6. Feature Section (92px Magenta Display + Side Parallax + Tilted Script 01–04)
+           ===================================================== -->
+      <section class="p-feature" id="feature">
+        <div class="p-feature__bg-band" aria-hidden="true"></div>
+
+        <div class="p-feature__head" data-anim="up">
+          <span class="feature-en">Feature</span>
+          <p class="feature-jp"><span class="dot-mag">●</span> 当院の特徴</p>
+        </div>
+
+        <!-- Asymmetric Parallax Side Photos -->
+        <div class="p-feature__side p-feature__side--l" data-parallax="-0.06">
+          <img src="./assets/photos/unit.jpg" alt="最新診療ユニット" />
+        </div>
+        <div class="p-feature__side p-feature__side--r" data-parallax="0.06">
+          <img src="./assets/photos/corridor.jpg" alt="木目ルーバーの静謐な廊下" />
+        </div>
+
+        <div class="p-feature__list">
+          <article class="feature-card" data-anim="up">
+            <span class="feature-script">Feature 01</span>
+            <div class="feature-card__img" data-anim="clip">
+              <img src="./assets/photos/hero-right.jpg" alt="痛みや不安に配慮した診療" />
+            </div>
+            <h3>痛みや不安に配慮した精密カウンセリング</h3>
+            <p>
+              歯科治療に対する痛みや不安を少しでも軽減できるよう、初回60分の丁寧な対話と、表面麻酔・静脈内鎮静法など細やかな処置体制を整えています。
+            </p>
+          </article>
+
+          <article class="feature-card" data-anim="up">
+            <span class="feature-script">Feature 02</span>
+            <div class="feature-card__img" data-anim="clip">
+              <img src="./assets/photos/microscope.jpg" alt="マイクロスコープ精密治療" />
+            </div>
+            <h3>肉眼の20倍で捉えるマイクロスコープ治療</h3>
+            <p>
+              すべての治療室にドイツ製マイクロスコープを導入。肉眼では見えない微細な亀裂や感染源まで正確に確認し、歯を削る量を最小限に抑えます。
+            </p>
+          </article>
+
+          <article class="feature-card" data-anim="up">
+            <span class="feature-script">Feature 03</span>
+            <div class="feature-card__img" data-anim="clip">
+              <img src="./assets/photos/ct.jpg" alt="3D CTと光学スキャナー診断" />
+            </div>
+            <h3>データに基づく「原因解決型」の精密診断</h3>
+            <p>
+              歯科用3D CTやデジタル咬合分析を駆使し、症状が出た部分だけでなくお口全体の力学的バランスから根本原因を特定します。
+            </p>
+          </article>
+
+          <article class="feature-card" data-anim="up">
+            <span class="feature-script">Feature 04</span>
+            <div class="feature-card__img" data-anim="clip">
+              <img src="./assets/photos/reception.jpg" alt="ホテルライクな完全個室空間" />
+            </div>
+            <h3>五感から安らぐ完全個室・徹底した滅菌体制</h3>
+            <p>
+              ヨーロッパ最高基準クラスB滅菌器による衛生管理と、木目と石材の温もりに包まれた完全個室で、安心して治療に専念いただけます。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           7. Team Care Hub-and-Spoke Diagram (Infinite pulseRing Sonar)
+           ===================================================== -->
+      <section class="p-team" id="team">
+        <div class="p-team__bg-photo" aria-hidden="true">
+          <img src="./assets/photos/hero-left.jpg" alt="" />
+        </div>
+
+        <div class="p-team__inner l-container">
+          <div class="p-team__copy" data-anim="up">
+            <p class="p-team__lead">各分野のエキスパートが連携し、</p>
+            <h2 class="p-team__heading">
+              あなたのお口のお悩みに<br />
+              最適な治療を<br />
+              ご提案します。
+            </h2>
+            <p class="p-team__desc">
+              一人の歯科医師がすべてを抱え込むのではなく、保存・歯周・インプラント・矯正・審美・麻酔・歯科技工の各専門家が症例を共有し、世界基準のチーム医療を実践します。
+            </p>
+          </div>
+
+          <div class="p-team__diagram" data-anim="pop">
+            <div class="team-hub">
+              <span class="team-hub__sub">専門チームによる</span>
+              <svg width="34" height="24" viewBox="0 0 40 28" fill="none" stroke="#643B38" stroke-width="1.6" aria-hidden="true">
+                <path d="M5 10c0-4 3-6 15-6s15 2 15 6v5c0 4-3 7-15 7S5 19 5 15v-5z"/>
+                <path d="M12 5v16M20 4v18M28 5v16"/>
+              </svg>
+              <strong class="team-hub__title">最適な医療</strong>
+            </div>
+
+            <div class="team-node" style="--ang: -90deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><path d="M8 4c-2.5 0-4 2-4 5 0 4 2 11 4 11 1.2 0 1.8-3 4-3s2.8 3 4 3c2 0 4-7 4-11 0-3-1.5-5-4-5-1.6 0-2.8 1-4 1s-2.4-1-4-1z"/></svg>
+              <span>一般歯科</span>
+            </div>
+            <div class="team-node" style="--ang: -45deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/></svg>
+              <span>歯科衛生士</span>
+            </div>
+            <div class="team-node" style="--ang: 0deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M8 8v8M12 8v8M16 8v8"/></svg>
+              <span>矯正歯科</span>
+            </div>
+            <div class="team-node" style="--ang: 45deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><path d="M9 5h6l-1 6h-4L9 5zM10 11v9M14 11v9M9 14h6M9 17h6"/></svg>
+              <span>口腔外科・<br />インプラント</span>
+            </div>
+            <div class="team-node" style="--ang: 90deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5z"/></svg>
+              <span>審美歯科</span>
+            </div>
+            <div class="team-node" style="--ang: 135deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><path d="M4 10h16M4 14h16M7 7v10M12 6v12M17 7v10"/></svg>
+              <span>かみ合わせ</span>
+            </div>
+            <div class="team-node" style="--ang: 180deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>
+              <span>麻酔専門</span>
+            </div>
+            <div class="team-node" style="--ang: 225deg">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#643B38" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg>
+              <span>歯科技工士</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           8. Director Philosophy + Magenta Script Signature & Doctors Carousel
+           ===================================================== -->
+      <section class="p-director l-container" id="doctors">
+        <div class="p-director__grid">
+          <div class="p-director__photo" data-anim="clip">
+            <img src="./assets/photos/director.jpg" alt="院長 高橋 健司" />
+            <span class="director-sign">Kenji Takahashi</span>
+          </div>
+
+          <div class="p-director__body" data-anim="up">
+            <p class="eyebrow-row"><span class="dot-mag">●</span> 院長挨拶</p>
+            <h2 class="director-catch">目指しているのは、<br />「やり直しの少ない歯科治療」です。</h2>
+            <p class="director-text">
+              痛みを取るだけの対症療法では、数年後に同じ歯が再びトラブルを起こしてしまいます。クレール青山歯科では、マイクロスコープとCTによる精密な診断を土台に、歯の寿命を最大限に延ばす本質的な治療を追求しています。
+            </p>
+
+            <div class="director-profile">
+              <span class="director-role">院長 ／ 歯学博士</span>
+              <strong class="director-name">高橋 健司 <span>Kenji Takahashi</span></strong>
+            </div>
+
+            <div class="director-quals">
+              <span class="quals-title">主な資格・所属学会</span>
+              <ul>
+                <li>日本歯周病学会 専門医・指導医</li>
+                <li>日本顕微鏡歯科学会 認定医</li>
+                <li>日本口腔インプラント学会 専門医</li>
+                <li>米国歯周病学会（AAP）国際会員</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Horizontal Doctors Carousel -->
+        <div class="p-doctors-block">
+          <div class="p-doctors__head">
+            <div>
+              <p class="eyebrow-row"><span class="dot-mag">●</span> ドクター・専門スタッフ</p>
+              <span class="en-subhead">Doctors &amp; Specialists</span>
+            </div>
+            <div class="carousel-nav">
+              <button type="button" class="carousel-btn" id="doc-prev" aria-label="前のドクターへ">←</button>
+              <button type="button" class="carousel-btn" id="doc-next" aria-label="次のドクターへ">→</button>
+            </div>
+          </div>
+
+          <div class="doctors-track" id="doctors-track" data-stagger="75">
+            <article class="doc-card" data-anim="up">
+              <div class="doc-card__img"><img src="./assets/photos/director.jpg" alt="高橋 健司" /></div>
+              <span class="doc-card__role">院長・精密歯周 / インプラント</span>
+              <h4>高橋 健司</h4>
+              <p>日本歯周病学会専門医・歯学博士</p>
+            </article>
+            <article class="doc-card" data-anim="up">
+              <div class="doc-card__img"><img src="./assets/photos/doctor-female.jpg" alt="藤堂 詩織" /></div>
+              <span class="doc-card__role">副院長・審美補綴 / 保存治療</span>
+              <h4>藤堂 詩織</h4>
+              <p>日本審美歯科学会認定医・顕微鏡歯科学会</p>
+            </article>
+            <article class="doc-card" data-anim="up">
+              <div class="doc-card__img"><img src="./assets/photos/hero-right.jpg" alt="水野 陽介" /></div>
+              <span class="doc-card__role">口腔外科・噛み合わせ担当</span>
+              <h4>水野 陽介</h4>
+              <p>日本口腔外科学会認定医・咬合育成専門</p>
+            </article>
+            <article class="doc-card" data-anim="up">
+              <div class="doc-card__img"><img src="./assets/photos/hero-left.jpg" alt="佐伯 誠一" /></div>
+              <span class="doc-card__role">精密根管治療（エンド）専門</span>
+              <h4>佐伯 誠一</h4>
+              <p>米国歯内療法学会（AAE）スペシャリスト会員</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           9. Overlapping Pickup Treatments (01–03)
+           ===================================================== -->
+      <section class="p-pickup" id="pickup">
+        <div class="l-container">
+          <div class="section-center-head" data-anim="up">
+            <span class="en-large">Pickup</span>
+            <p class="eyebrow-row center"><span class="dot-mag">●</span> 当院の専門治療</p>
+          </div>
+
+          <div class="pickup-stack">
+            <article class="pickup-item" data-anim="up">
+              <div class="pickup-photo" data-anim="clip">
+                <img src="./assets/photos/ct.jpg" alt="精密インプラント治療" />
+              </div>
+              <div class="pickup-card">
+                <div class="pickup-card__top">
+                  <span class="pickup-num">01</span>
+                  <div class="pickup-titles">
+                    <h3>インプラント</h3>
+                    <span>Implant</span>
+                  </div>
+                </div>
+                <p class="pickup-lead">天然歯のような噛み心地と、10年先も揺るがない長期安定性を。</p>
+                <span class="pill-tag">3つの特徴</span>
+                <ul class="pickup-bullets">
+                  <li>3D CTとサージカルガイドによる誤差の少ない精密埋入</li>
+                  <li>骨が少ない難症例にも対応する骨再生・サイナスリフト</li>
+                  <li>静脈内鎮静法で恐怖心を和らげた安全なオペ環境</li>
+                </ul>
+                <button type="button" class="btn-taupe js-open-reserve">• カウンセリングを予約</button>
+              </div>
+            </article>
+
+            <article class="pickup-item pickup-item--rev" data-anim="up">
+              <div class="pickup-photo" data-anim="clip">
+                <img src="./assets/photos/smile.jpg" alt="審美・補綴治療" />
+              </div>
+              <div class="pickup-card">
+                <div class="pickup-card__top">
+                  <span class="pickup-num">02</span>
+                  <div class="pickup-titles">
+                    <h3>審美・補綴治療</h3>
+                    <span>Esthetics &amp; Prosthetics</span>
+                  </div>
+                </div>
+                <p class="pickup-lead">美しさだけでなく、噛める機能まで美しく整える。</p>
+                <span class="pill-tag">3つの特徴</span>
+                <ul class="pickup-bullets">
+                  <li>できるだけ神経を残し、歯を削る量を最小限に抑える</li>
+                  <li>マイクロスコープを用いたミクロン単位の精密な形成・接着</li>
+                  <li>顔貌・歯ぐき・口唇・噛み合わせまでトータルに設計</li>
+                </ul>
+                <button type="button" class="btn-taupe js-open-reserve">• カウンセリングを予約</button>
+              </div>
+            </article>
+
+            <article class="pickup-item" data-anim="up">
+              <div class="pickup-photo" data-anim="clip">
+                <img src="./assets/photos/microscope.jpg" alt="全顎精密治療" />
+              </div>
+              <div class="pickup-card">
+                <div class="pickup-card__top">
+                  <span class="pickup-num">03</span>
+                  <div class="pickup-titles">
+                    <h3>全顎精密治療</h3>
+                    <span>Full Mouth Care</span>
+                  </div>
+                </div>
+                <p class="pickup-lead">複数のお悩みを包括的に診断し、お口全体を理想の状態へ再構築。</p>
+                <span class="pill-tag">3つの特徴</span>
+                <ul class="pickup-bullets">
+                  <li>虫歯・歯周病・噛み合わせを一貫した設計図で統合治療</li>
+                  <li>各分野の専門医がカンファレンスで最適ルートを立案</li>
+                  <li>治療後の再発を防ぐオーダーメイド予防プログラム</li>
+                </ul>
+                <button type="button" class="btn-taupe js-open-reserve">• カウンセリングを予約</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           10. Medical Menu Grid (5x2 Custom Line-Art Dental SVG Icons)
+           ===================================================== -->
+      <section class="p-medical l-container" id="medical">
+        <div class="section-center-head" data-anim="up">
+          <span class="en-large">Medical</span>
+          <p class="eyebrow-row center"><span class="dot-mag">●</span> 診療案内</p>
+        </div>
+
+        <div class="medical-grid" data-stagger="55">
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><path d="M11 6c-3 0-5 2.5-5 6.5 0 5 2.5 13.5 5 13.5 1.5 0 2.3-4 5-4s3.5 4 5 4c2.5 0 5-8.5 5-13.5 0-4-2-6.5-5-6.5-2 0-3.5 1.2-5 1.2S13 6 11 6z"/></svg><span>精密虫歯治療</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><path d="M11 6c-3 0-5 2.5-5 6.5 0 5 2.5 13.5 5 13.5 1.5 0 2.3-4 5-4s3.5 4 5 4c2.5 0 5-8.5 5-13.5 0-4-2-6.5-5-6.5-2 0-3.5 1.2-5 1.2S13 6 11 6z"/><path d="M16 11v9M13 15h6"/></svg><span>精密根管治療</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><path d="M6 18c4-3 8-3 10 0s6 3 10 0"/><path d="M10 15V9c0-2 2-3 6-3s6 1 6 3v6"/></svg><span>歯周病・再生療法</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><path d="M12 7h8l-1.5 7h-5L12 7zM13.5 14v12M18.5 14v12M12 18h8M12 22h8"/></svg><span>インプラント</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><path d="M16 5l2.5 6.5L25 14l-6.5 2.5L16 23l-2.5-6.5L7 14l6.5-2.5L16 5z"/></svg><span>セラミック審美</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><rect x="5" y="11" width="22" height="10" rx="5"/><path d="M11 11v10M16 11v10M21 11v10"/></svg><span>マウスピース矯正</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><path d="M6 13h20M6 19h20M10 9v14M16 8v16M22 9v14"/></svg><span>噛み合わせ・顎関節</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><circle cx="16" cy="16" r="10"/><path d="M12 16l3 3 5-6"/></svg><span>予防・メインテナンス</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><path d="M16 26s-9-5.8-9-12.5A5 5 0 0 1 16 10a5 5 0 0 1 9 3.5C25 20.2 16 26 16 26z"/></svg><span>無痛麻酔・鎮静法</span></div>
+          <div class="med-card" data-anim="up"><svg viewBox="0 0 32 32" fill="none" stroke="#643B38" stroke-width="1.4"><circle cx="16" cy="12" r="5"/><path d="M8 26c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>セカンドオピニオン</span></div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           11. Latest Equipment (Staggered 3-Column + Faded 64px Numerals 01–03)
+           ===================================================== -->
+      <section class="p-equip" id="equip">
+        <div class="l-container">
+          <div class="section-center-head" data-anim="up">
+            <span class="equip-eyebrow">EQUIPMENT</span>
+            <h2 class="jp-title">精密な診断と、負担の少ない治療を支える最新設備</h2>
+          </div>
+
+          <div class="equip-grid" data-stagger="90">
+            <article class="equip-card" data-anim="up">
+              <span class="equip-num">01</span>
+              <div class="equip-img" data-anim="clip">
+                <img src="./assets/photos/ct.jpg" alt="歯科用3D CT" />
+              </div>
+              <h3>歯科用3D CT</h3>
+              <p>顎の骨の厚みや神経・血管の位置を三次元で立体的に把握し、インプラントや根管治療の安全性を高めます。</p>
+            </article>
+
+            <article class="equip-card equip-card--offset" data-anim="up">
+              <span class="equip-num">02</span>
+              <div class="equip-img" data-anim="clip">
+                <img src="./assets/photos/microscope.jpg" alt="マイクロスコープ" />
+              </div>
+              <h3>ドイツ製マイクロスコープ</h3>
+              <p>最大20倍の視野でミクロン単位の精密処置を実現。健康な歯質を守り、再治療リスクを大幅に抑えます。</p>
+            </article>
+
+            <article class="equip-card" data-anim="up">
+              <span class="equip-num">03</span>
+              <div class="equip-img" data-anim="clip">
+                <img src="./assets/photos/unit.jpg" alt="口腔内光学スキャナー＆完全個室" />
+              </div>
+              <h3>光学3Dスキャナー</h3>
+              <p>従来の不快な粘土の型取りを不要にし、数分のスキャンで高精度なセラミック・マウスピース設計を行います。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           12. Price Section (Full-Bleed Backdrop + Frosted White Card)
+           ===================================================== -->
+      <section class="p-price" id="price">
+        <div class="p-price__bg">
+          <img src="./assets/photos/reception.jpg" alt="" />
+        </div>
+        <div class="p-price__panel" data-anim="up">
+          <span class="en-large">Price</span>
+          <p class="eyebrow-row center"><span class="dot-mag">●</span> 料金・お支払い案内</p>
+          <p class="price-desc">
+            治療開始前に必ず詳細な治療計画とお見積りをご提示し、ご納得いただいたうえで診療を進めます。<br />
+            各種クレジットカード・デンタルローン・医療費控除にも対応しております。
+          </p>
+          <div class="card-badges">
+            <span>VISA</span><span>Mastercard</span><span>JCB</span><span>AMEX</span><span>Diners</span>
+          </div>
+          <button type="button" class="btn-taupe js-open-reserve">• 料金・初回相談について問い合わせる</button>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           13. Bottom Reservation CTA Band
+           ===================================================== -->
+      <section class="p-reserve">
+        <div class="p-reserve__photo">
+          <img src="./assets/photos/corridor.jpg" alt="クレール青山歯科 院内" />
+        </div>
+        <div class="p-reserve__body" data-anim="up">
+          <p class="eyebrow-row"><span class="dot-mag">●</span> ご予約・お問い合わせ</p>
+          <span class="reserve-en">Reservation</span>
+          <p class="reserve-desc">
+            お口のお悩みやセカンドオピニオンなど、まずはお気軽にご相談ください。<br />
+            専任コンシェルジュが最適なご予約枠をご案内いたします。
+          </p>
+          <div class="reserve-btns">
+            <button type="button" class="btn-burgundy js-open-reserve">WEBで予約する</button>
+            <a href="tel:03-6455-0123" class="btn-outline-brown">電話で予約する（03-6455-0123）</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================
+         Deep Charcoal-Espresso Footer (#231F20)
+         ===================================================== -->
+    <footer class="l-footer">
+      <div class="l-container">
+        <div class="l-footer__top">
+          <div class="footer-brand">
+            <span class="footer-sub">DENTAL CLINIC</span>
+            <strong class="footer-en">CLAIRE AOYAMA</strong>
+            <p class="footer-addr">〒107-0062 東京都港区南青山5-6-18 青山クレールビル 3F<br />TEL：03-6455-0123（表参道駅徒歩2分）</p>
+          </div>
+          <nav class="footer-links" aria-label="フッターナビゲーション">
+            <a href="#feature">当院の特徴</a>
+            <a href="#worry">お悩みから探す</a>
+            <a href="#team">専門チーム医療</a>
+            <a href="#doctors">ドクター紹介</a>
+            <a href="#pickup">注目の専門治療</a>
+            <a href="#medical">診療案内</a>
+            <a href="#equip">最新設備</a>
+            <a href="#price">料金案内</a>
+          </nav>
+        </div>
+
+        <div class="l-footer__bottom">
+          <span>© 2026 Dental Clinic Claire Aoyama. All Rights Reserved.</span>
+          <span>Quiet-Luxury Editorial Dental Concept Demo</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button type="button" class="to-top" id="to-top" aria-label="ページ上部へ戻る">↑</button>
+
+    <!-- Mobile Sticky Bottom Dual CTA Bar -->
+    <div class="mobile-sticky-cta">
+      <button type="button" class="m-cta m-cta--web js-open-reserve">WEBで予約する</button>
+      <a href="tel:03-6455-0123" class="m-cta m-cta--tel">電話で予約する</a>
+    </div>
+
+    <!-- WEB Reservation Modal -->
+    <div class="r-modal" id="reserve-modal" hidden role="dialog" aria-modal="true" aria-labelledby="r-modal-title">
+      <div class="r-modal__backdrop" id="r-modal-backdrop"></div>
+      <div class="r-modal__card">
+        <button type="button" class="r-modal__close" id="r-modal-close" aria-label="閉じる">×</button>
+        <p class="eyebrow-row"><span class="dot-mag">●</span> 24時間受付</p>
+        <h3 id="r-modal-title" class="jp-title" style="margin-bottom:8px">WEB初診・カウンセリング予約</h3>
+        <p style="font-size:13.5px;color:#524B44;margin-bottom:20px">ご希望のご相談内容と日時をお選びください（デモフォームのため送信は端末内で完結します）。</p>
+        <form id="reserve-form" class="r-form">
+          <label>
+            <span>ご相談内容</span>
+            <select required>
+              <option value="初回精密検査・カウンセリング">初回精密検査・カウンセリング（60分）</option>
+              <option value="インプラント相談">インプラント専門相談</option>
+              <option value="審美・セラミック相談">審美・セラミック相談</option>
+              <option value="セカンドオピニオン">セカンドオピニオン</option>
+            </select>
+          </label>
+          <label>
+            <span>お名前</span>
+            <input type="text" placeholder="青山 花子" required />
+          </label>
+          <label>
+            <span>メールアドレス</span>
+            <input type="email" placeholder="example@claire-aoyama.jp" required />
+          </label>
+          <button type="submit" class="btn-burgundy" style="width:100%">予約リクエストを送信する</button>
+          <p class="r-form__msg" id="r-form-msg" hidden></p>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
