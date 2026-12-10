@@ -16,6 +16,7 @@ const PORTFOLIO_DATA = {
     { img: "assets/portfolio/cafe-veranda-fv.jpg", tags: ["ボタニカル", "ブランチ"], name: "VERANDA BOTANICAL CAFE", desc: "代官山の温室カフェを想定し、光と植物に包まれたテラス体験やブランチメニューを訴求する構成例。", url: "demos/cafe-veranda/" },
   ],
   fitness: [
+    { img: "assets/portfolio/noct-tokyo-fv.jpg", tags: ["完全個室", "サウナ併設ジム"], name: "NOCT TOKYO", desc: "恵比寿・代官山の完全個室パーソナルジムを想定し、多層パララックスと光輪演出で研ぎ澄まされた世界観を描く構成例。", url: "demos/noct-tokyo/" },
     { img: "assets/portfolio/aurea-tokyo-fv.jpg", tags: ["完全個室", "パーソナルジム"], name: "AUREA TOKYO", desc: "表参道・南青山の高級パーソナルジムを想定し、静謐な上質感と無料カウンセリング導線を両立した構成例。", url: "demos/aurea-tokyo/" },
     { img: "assets/portfolio/gym-serene-fv.jpg", tags: ["ピラティス", "ウェルネス"], name: "SERENE BODY STUDIO", desc: "恵比寿のマシンピラティススタジオを想定し、清潔感ある余白と体験予約のしやすさを重視した構成例。", url: "demos/gym-serene/" },
     { img: "assets/portfolio/gym-volt-fv.jpg", tags: ["24Hジム", "ファンクショナル"], name: "VOLT LAB SHIBUYA", desc: "渋谷の24Hパフォーマンスジムを想定し、ダーク基調と強いタイポグラフィで熱量を伝える構成例。", url: "demos/gym-volt/" },
@@ -31,7 +32,7 @@ const Portfolio = () => {
   const tabs = [
     { key: "clinic",  label: "クリニック・歯科（6）" },
     { key: "cafe",    label: "カフェ・飲食店（6）" },
-    { key: "fitness", label: "ジム・フィットネス（6）" },
+    { key: "fitness", label: "ジム・フィットネス（7）" },
   ];
   return (
     <section className="section band" id="works">
