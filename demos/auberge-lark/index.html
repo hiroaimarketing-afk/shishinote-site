@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>安曇野 AUBERGE LARK｜信州のワインと薪火料理にひたる小さなオーベルジュ</title>
+  <meta name="description" content="長野県安曇野市・北アルプスの麓に佇む1日2組のワインオーベルジュ「AUBERGE LARK」と併設ワインショップ「Lark Cellar」。信州の自然派ワインと薪火の料理、木の香る客室でお待ちしています。" />
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Shippori+Mincho:wght@400;500&family=Tenor+Sans&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <!-- Initial Whiteout Splash Overlay -->
+  <div class="overlay" id="pageOverlay" aria-hidden="true"></div>
+
+  <!-- Fixed Minimalist 2-Line Hamburger Header -->
+  <header class="site-header" id="siteHeader">
+    <button type="button" class="ham-btn" id="hamBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="hamMenu">
+      <span class="ham-btn__line"></span>
+      <span class="ham-btn__line"></span>
+    </button>
+  </header>
+
+  <!-- Full-Screen 45/55 Split Brown Navigation Drawer -->
+  <div class="ham-menu" id="hamMenu" hidden aria-hidden="true">
+    <div class="ham-menu__photo-pane">
+      <img src="assets/sliced/hero_dining_clean.jpg" alt="" class="ham-menu__preview is-active" data-preview="default" />
+      <img src="assets/sliced/photo_dish_duck.jpg" alt="" class="ham-menu__preview" data-preview="restaurant" />
+      <img src="assets/sliced/photo_stay_room.jpg" alt="" class="ham-menu__preview" data-preview="stay" />
+      <img src="assets/sliced/photo_wine_lineup.jpg" alt="" class="ham-menu__preview" data-preview="wine-plan" />
+      <img src="assets/sliced/photo_wine_cabin.jpg" alt="" class="ham-menu__preview" data-preview="wine-shop" />
+      <img src="assets/sliced/photo_owner_chef.jpg" alt="" class="ham-menu__preview" data-preview="message" />
+      <img src="assets/sliced/photo_stay_breakfast.jpg" alt="" class="ham-menu__preview" data-preview="journal" />
+      <div class="ham-menu__brand">
+        <img src="assets/sliced/icon_lark_white.png" alt="AUBERGE LARK" />
+        <span>LARK<small>AZUMINO</small></span>
+      </div>
+    </div>
+
+    <div class="ham-menu__nav-pane">
+      <nav class="ham-menu__nav" aria-label="サイトナビゲーション">
+        <div class="ham-menu__cols">
+          <ul class="ham-menu__list">
+            <li><a href="#about" class="ham-menu__link js-flicker" data-target-preview="default" data-close-menu>ABOUT</a></li>
+            <li><a href="#restaurant" class="ham-menu__link js-flicker" data-target-preview="restaurant" data-close-menu>RESTAURANT</a></li>
+            <li><a href="#stay" class="ham-menu__link js-flicker" data-target-preview="stay" data-close-menu>STAY</a></li>
+            <li><a href="#wine-plan" class="ham-menu__link js-flicker" data-target-preview="wine-plan" data-close-menu>WINE PLAN</a></li>
+          </ul>
+          <ul class="ham-menu__list">
+            <li><a href="#wine-shop" class="ham-menu__link js-flicker" data-target-preview="wine-shop" data-close-menu>WINE SHOP</a></li>
+            <li><a href="#message" class="ham-menu__link js-flicker" data-target-preview="message" data-close-menu>MESSAGE</a></li>
+            <li><a href="#journal" class="ham-menu__link js-flicker" data-target-preview="journal" data-close-menu>JOURNAL</a></li>
+          </ul>
+        </div>
+
+        <div class="ham-menu__sns-row">
+          <div>
+            <p class="ham-menu__sns-title">安曇野 LARK</p>
+            <a href="#contact" class="ham-menu__sns-link" data-close-menu>Instagram ↗</a>
+          </div>
+          <div>
+            <p class="ham-menu__sns-title">ワインショップ Lark Cellar</p>
+            <a href="#wine-shop" class="ham-menu__sns-link" data-close-menu>Instagram ↗</a>
+          </div>
+        </div>
+
+        <hr class="ham-menu__rule" />
+
+        <div class="ham-menu__sub-links">
+          <a href="#access" class="ham-menu__link ham-menu__link--sm js-flicker" data-close-menu>ACCESS</a>
+          <a href="#contact" class="ham-menu__link ham-menu__link--sm js-flicker" data-close-menu>CONTACT</a>
+        </div>
+      </nav>
+      <span class="ham-menu__vertical-copy" aria-hidden="true">&copy;AZUMINO LARK</span>
+    </div>
+  </div>
+
+  <!-- Fixed Full-Viewport Hero Slideshow (Behind Scrolling Sections) -->
+  <div class="fv-fixed" id="fvFixed" aria-hidden="true">
+    <div class="fv-slide is-active"><img src="assets/sliced/hero_dining_clean.jpg" alt="北アルプスを望む薪ストーブのダイニング" /></div>
+    <div class="fv-slide"><img src="assets/sliced/photo_stay_room.jpg" alt="朝の光が差し込む白木のツイン客室" /></div>
+    <div class="fv-slide"><img src="assets/sliced/photo_wine_cabin.jpg" alt="雪山を背景に佇む杉板のワインショップ小屋" /></div>
+    <div class="fv-fixed__scrim"></div>
+  </div>
+
+  <!-- Hero Foreground Spacer (100vh) -->
+  <section class="fv-hero" id="top" aria-label="メインビジュアル">
+    <p class="fv-hero__tagline js-random-text" data-auto-play="550">A Table and Two Rooms<br />Where Mountain Wine Unfolds.</p>
+
+    <div class="fv-hero__emblem">
+      <img src="assets/sliced/icon_lark_white.png" alt="雲雀のエンブレム" class="fv-hero__bird" />
+      <h1 class="fv-hero__wordmark">
+        <span class="main">LARK</span>
+        <span class="sub">AZUMINO</span>
+      </h1>
+    </div>
+
+    <a href="#about" class="fv-scroll" aria-label="下へスクロール">
+      <span class="fv-scroll__text">Scroll down</span>
+      <span class="fv-scroll__line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- Main Scrolling Content Surface (Glides over Fixed FV) -->
+  <main class="main-surface">
+
+    <!-- ======================== 1. ABOUT (#f8f1e8 cream) ======================== -->
+    <section class="section bg--cream about-section" id="about">
+      <div class="inner inner--1075">
+        <div class="about-head">
+          <p class="heading1 clr--about fade-anime">ABOUT</p>
+          <h2 class="about-head__ja js-random-text">信州の風土と、一皿のワインに浸る休日。</h2>
+          <p class="about-head__en fade-anime">A table and two rooms where mountain wine unfolds.</p>
+          <div class="about-head__bird fade-anime">
+            <img src="assets/sliced/icon_lark_black.png" alt="" />
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial Collage 1 -->
+        <div class="about-collage about-collage--01">
+          <div class="about-collage__copy fade-anime">
+            <p class="about-text">
+              北アルプスの雪解け水が潤す、<br />
+              安曇野の静かな田園のほとり。<br />
+              薪の爆ぜる音と、土地のワインの香りに<br />
+              ゆっくりと身を委ねるための<br />
+              小さなオーベルジュをつくりました。
+            </p>
+          </div>
+          <div class="about-collage__media-group">
+            <figure class="parallax-frame about-collage__primary fade-anime">
+              <img src="assets/sliced/hero_dining_clean.jpg" alt="薪ストーブと北アルプスを望むダイニング" class="js-parallax" />
+            </figure>
+            <figure class="about-collage__secondary fade-anime">
+              <img src="assets/sliced/photo_dish_duck.jpg" alt="薪火で焼き上げた信州鴨と山菜" />
+            </figure>
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial Collage 2 -->
+        <div class="about-collage about-collage--02">
+          <div class="about-collage__media-left">
+            <figure class="parallax-frame about-collage__wide fade-anime">
+              <img src="assets/sliced/photo_wine_cabin.jpg" alt="北アルプスと杉板のワイン小屋" class="js-parallax" />
+            </figure>
+            <figure class="about-collage__overlap-sm fade-anime">
+              <img src="assets/sliced/photo_wine_lineup.jpg" alt="信州の造り手による自然派ワイン" />
+            </figure>
+          </div>
+          <div class="about-collage__copy-right fade-anime">
+            <p class="about-text">
+              塩尻、千曲川、高山村——<br />
+              この土地の気候と造り手の想いが詰まった<br />
+              自然派ワインを常時30種類以上。<br />
+              グラスを傾け、食事を楽しみ、<br />
+              そのまま階段を上がって眠りにつく。<br />
+              そんな満ち足りた夜をお届けします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed Parallax Interstitial 1 -->
+    <div class="full-banner">
+      <img src="assets/sliced/hero_dining_clean.jpg" alt="北アルプスを望むダイニング空間" class="js-parallax" />
+    </div>
+
+    <!-- ======================== 2. RESTAURANT (#f8f1e8 cream) ======================== -->
+    <section class="section bg--cream restaurant-section" id="restaurant">
+      <div class="inner inner--1075">
+        <div class="heading-flex fade-anime">
+          <h2 class="heading1 js-random-text">RESTAURANT</h2>
+          <img src="assets/sliced/icon_cutlery.png" alt="" class="heading-deco" />
+        </div>
+
+        <div class="restaurant-intro">
+          <div class="restaurant-intro__photo-wrap fade-anime">
+            <figure class="parallax-frame">
+              <img src="assets/sliced/photo_dish_duck.jpg" alt="安曇野の旬野菜と鴨の薪火ロースト" class="js-parallax" />
+            </figure>
+            <span class="vertical-label">LUNCH</span>
+          </div>
+          <div class="restaurant-intro__copy fade-anime">
+            <p class="body-14">
+              地元農家が朝採りした山菜や根菜、信州サーモンや放牧豚、ジビエなど、その日もっとも表情の豊かな食材を薪の熾火（おきび）でじっくり焼き上げます。ソースは軽やかに、ワインの余韻と寄り添う皿をご用意しています。
+            </p>
+          </div>
+        </div>
+
+        <!-- 2-Column Course Menu -->
+        <div class="course-grid fade-anime">
+          <div class="course-col">
+            <h3 class="course-col__title">LUNCH</h3>
+            <p class="course-col__hours">12:00 – 14:30（L.O. 13:30） / 金・土・日・月 営業</p>
+            <ul class="course-list">
+              <li>
+                <span class="course-list__name">季節のおまかせランチコース（全5品）</span>
+                <span class="course-list__price">¥5,500</span>
+              </li>
+              <li>
+                <span class="course-list__name">信州ワイン 3杯ペアリング</span>
+                <span class="course-list__price">¥3,800</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="course-col">
+            <h3 class="course-col__title">DINNER</h3>
+            <p class="course-col__hours">18:00 一斉スタート（完全予約制）</p>
+            <ul class="course-list">
+              <li>
+                <span class="course-list__name">安曇野テロワール ディナーコース（全7品）</span>
+                <span class="course-list__price">¥12,000</span>
+              </li>
+              <li>
+                <span class="course-list__name">信州自然派ワイン 5杯ペアリング</span>
+                <span class="course-list__price">¥6,500</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="course-note fade-anime">
+          <p>※記載の価格はすべて税込です。アレルギーや苦手な食材はご予約時にお知らせください。<br />※ランチ・ディナーともに2日前までの事前予約をお願いしております。</p>
+        </div>
+
+        <div class="btn-row btn-row--3 fade-anime">
+          <button type="button" class="link-btn link-btn--cream" data-modal="reserve-dining">予約サイト（TableCheck）</button>
+          <button type="button" class="link-btn link-btn--cream" data-modal="instagram">Instagram</button>
+          <a href="tel:0263884129" class="link-btn link-btn--cream">Tel 0263-88-4129</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. STAY (#504639 brown) ======================== -->
+    <section class="section bg--brown stay-section" id="stay">
+      <div class="inner inner--1075">
+        <div class="heading-flex fade-anime">
+          <h2 class="heading1 clr--white js-random-text">STAY</h2>
+          <img src="assets/sliced/icon_lamp_white.png" alt="" class="heading-deco heading-deco--lamp" />
+        </div>
+
+        <div class="stay-gallery">
+          <figure class="parallax-frame stay-gallery__room fade-anime">
+            <img src="assets/sliced/photo_stay_room.jpg" alt="北アルプスを望む白木ツイン客室" class="js-parallax" />
+          </figure>
+
+          <div class="stay-gallery__breakfast-row">
+            <div class="stay-gallery__breakfast-copy fade-anime">
+              <p class="body-14 clr--white">
+                2階に設えた客室は、1日2組だけの静かな空間。無垢の樺桜（かばざくら）のカウンターから北アルプスの稜線を眺めながら、お気に入りのワインをグラスでゆっくりとお楽しみいただけます。翌朝は自家製カンパーニュと季節野菜のスープをご用意します。
+              </p>
+            </div>
+            <figure class="stay-gallery__breakfast-img fade-anime">
+              <img src="assets/sliced/photo_stay_breakfast.jpg" alt="自家製カンパーニュと地元野菜スープの朝食" />
+              <figcaption>朝食一例</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- ROOM Specs + Architectural White-Line Floorplan SVG -->
+        <div class="stay-room-spec fade-anime">
+          <div class="stay-room-spec__info">
+            <h3 class="stay-room-spec__title">ROOM</h3>
+            <ul class="stay-room-spec__list">
+              <li>・定員 2名様（通常ベッド2台／エキストラベッド1台追加可）</li>
+              <li>・北アルプスを望む白木カウンター＆読書灯</li>
+              <li>・檜香るバスタブ付きバスルーム（全室独立型）</li>
+              <li>・チェックイン 15:00〜 ／ チェックアウト 〜10:30</li>
+              <li class="note">※ワインの香りを大切にするため全館禁煙となっております。</li>
+            </ul>
+          </div>
+
+          <div class="stay-floorplan" aria-label="客室間取り図">
+            <svg viewBox="0 0 320 270" fill="none" stroke="rgba(255,255,255,0.78)" stroke-width="1.2">
+              <!-- Outer walls -->
+              <rect x="18" y="16" width="284" height="238" />
+              <!-- Panoramic Window top -->
+              <line x1="60" y1="16" x2="260" y2="16" stroke="#ffffff" stroke-width="3.2" />
+              <!-- Reading counter along window -->
+              <rect x="60" y="22" width="200" height="24" />
+              <text x="160" y="38" fill="rgba(255,255,255,0.72)" font-size="8.5" text-anchor="middle" stroke="none" font-family="'Tenor Sans', sans-serif" letter-spacing="1">COUNTER</text>
+              <!-- Twin Beds (side-by-side in upper bedroom zone) -->
+              <rect x="148" y="64" width="64" height="82" />
+              <rect x="156" y="70" width="48" height="14" />
+              <rect x="220" y="64" width="64" height="82" />
+              <rect x="228" y="70" width="48" height="14" />
+              <text x="216" y="122" fill="rgba(255,255,255,0.85)" font-size="9.5" text-anchor="middle" stroke="none" font-family="'Tenor Sans', sans-serif" letter-spacing="1.5">BED</text>
+              <!-- Partition separating upper bedroom from lower hall & bath -->
+              <line x1="18" y1="164" x2="302" y2="164" />
+              <line x1="136" y1="164" x2="136" y2="254" />
+              <!-- Lower Left: Hall + Stairs -->
+              <text x="76" y="188" fill="rgba(255,255,255,0.75)" font-size="9" text-anchor="middle" stroke="none" font-family="'Tenor Sans', sans-serif" letter-spacing="1">HALL</text>
+              <g stroke="rgba(255,255,255,0.55)">
+                <line x1="28" y1="202" x2="28" y2="254" />
+                <line x1="42" y1="202" x2="42" y2="254" />
+                <line x1="56" y1="202" x2="56" y2="254" />
+                <line x1="70" y1="202" x2="70" y2="254" />
+                <line x1="84" y1="202" x2="84" y2="254" />
+                <line x1="98" y1="202" x2="98" y2="254" />
+                <line x1="112" y1="202" x2="112" y2="254" />
+                <line x1="22" y1="228" x2="122" y2="228" />
+                <polyline points="114,221 122,228 114,235" />
+              </g>
+              <!-- Lower Right: Bath Room + Basin + Tub -->
+              <circle cx="164" cy="186" r="10" />
+              <text x="234" y="190" fill="rgba(255,255,255,0.78)" font-size="9" text-anchor="middle" stroke="none" font-family="'Tenor Sans', sans-serif" letter-spacing="1">BATH ROOM</text>
+              <rect x="154" y="210" width="134" height="34" rx="8" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="stay-price fade-anime">
+          <span class="stay-price__label">1泊2食つき</span>
+          <span class="stay-price__sep" aria-hidden="true"></span>
+          <span class="stay-price__num">¥29,500<small>〜</small></span>
+        </div>
+
+        <p class="stay-subnote fade-anime">
+          詳しくは予約サイトをご覧ください。ご宿泊のご相談はお電話・Instagramからも承ります。
+        </p>
+
+        <div class="btn-row btn-row--3 fade-anime">
+          <button type="button" class="link-btn link-btn--stay-white" data-modal="reserve-stay">宿泊予約（一休・楽天）</button>
+          <button type="button" class="link-btn link-btn--stay-outline" data-modal="instagram">Instagram</button>
+          <a href="tel:0263884129" class="link-btn link-btn--stay-outline">Tel 0263-88-4129</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. WINE PLAN (#f8f1e8 cream) ======================== -->
+    <section class="section bg--cream wine-plan-section" id="wine-plan">
+      <div class="inner inner--1075">
+        <div class="wine-plan-top">
+          <figure class="parallax-frame wine-plan-top__photo fade-anime">
+            <img src="assets/sliced/photo_wine_lineup.jpg" alt="信州の自然派ワインボトル7本" class="js-parallax" />
+          </figure>
+
+          <div class="wine-plan-top__copy">
+            <div class="heading-flex fade-anime">
+              <h2 class="heading1 js-random-text">WINE<br />PLAN</h2>
+              <img src="assets/sliced/icon_wine_glass.png" alt="" class="heading-deco" />
+            </div>
+            <p class="body-14 fade-anime">
+              ワインオーベルジュならではの楽しみ方。チェックインからチェックアウトまで、日替わりの常時30〜50種類の信州・日本ワインから、お部屋でもお食事中でもお好きなタイミングで1杯ずつお選びいただけます。
+            </p>
+          </div>
+        </div>
+
+        <div class="wine-tickets">
+          <h3 class="wine-tickets__heading fade-anime">LARKワインチケット</h3>
+          <p class="wine-tickets__lead fade-anime">
+            1チケットで1杯（50cc）のワインをお選びいただけます。<br />
+            途中での追加購入も可能です。
+          </p>
+
+          <div class="ticket-cards">
+            <div class="ticket-card fade-anime" style="--delay: 0s">
+              <span class="ticket-card__unit">10枚<br /><small>セット</small></span>
+              <span class="ticket-card__slash" aria-hidden="true"></span>
+              <span class="ticket-card__price">¥10,000</span>
+            </div>
+            <div class="ticket-card fade-anime" style="--delay: 0.28s">
+              <span class="ticket-card__unit">単品</span>
+              <span class="ticket-card__slash" aria-hidden="true"></span>
+              <span class="ticket-card__price ticket-card__price--ja">現地にて</span>
+            </div>
+          </div>
+
+          <div class="ticket-notes fade-anime">
+            <div>
+              <h4>ご購入方法</h4>
+              <p>チェックイン時にフロントにてお求めいただけます。余ったチケットは併設のワインショップ「Lark Cellar」でのボトル購入時にもご利用可能です。</p>
+            </div>
+            <div>
+              <h4>本日のグラスワイン</h4>
+              <p>安曇野・塩尻・東御・高山村を中心に、小規模生産者のバックヴィンテージも日替わりで抜栓しています。最新のラインナップはInstagramで随時更新中です。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 5. WINE SHOP (#f0f0f0 soft gray) ======================== -->
+    <section class="section bg--gray wine-shop-section" id="wine-shop">
+      <div class="inner inner--1075">
+        <div class="wine-shop-head fade-anime">
+          <h2 class="heading1 js-random-text">WINE SHOP</h2>
+          <div class="wine-shop-emblem">
+            <img src="assets/sliced/icon_lark_black.png" alt="" />
+            <span>Lark Cellar</span>
+          </div>
+        </div>
+
+        <div class="wine-shop-grid">
+          <figure class="parallax-frame wine-shop-grid__photo fade-anime">
+            <img src="assets/sliced/photo_wine_cabin.jpg" alt="併設ワインショップ Lark Cellar 杉板の小屋" class="js-parallax" />
+          </figure>
+          <div class="wine-shop-grid__copy fade-anime">
+            <p class="body-14">
+              オーベルジュの敷地内に佇む、小さな杉板のワインショップ「Lark Cellar（ラークセラー）」。ご宿泊やレストランをご利用でないお客様も、ふらりとお立ち寄りいただけます。安曇野旅のお土産に、お食事の余韻をご自宅でも。
+            </p>
+            <p class="wine-shop-hours">営業時間：11:00 – 17:00（火・水 定休）</p>
+            <div class="btn-row btn-row--2">
+              <button type="button" class="link-btn link-btn--gray" data-modal="instagram">Instagram</button>
+              <button type="button" class="link-btn link-btn--gray" data-modal="online-shop">Online shop</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 6. MESSAGE (#fff) & CHEF (#f8f1e8) ======================== -->
+    <section class="section bg--white message-section" id="message">
+      <div class="inner inner--1075">
+        <div class="heading-flex fade-anime">
+          <h2 class="heading1 js-random-text">MESSAGE</h2>
+          <img src="assets/sliced/icon_skillet.png" alt="" class="heading-deco" />
+        </div>
+
+        <div class="message-cols fade-anime">
+          <p class="body-14">
+            東京・代々木八幡で小さなビストロを営んでいた頃、休日のたびに訪れていたのが信州のワイナリーでした。ぶどう畑に吹く涼やかな風、土と向き合う造り手たちの手、その土地で採れた野菜の力強さ。それらを同じ空気の中で味わえる場所をつくりたいという想いが、安曇野での開業へとつながりました。
+          </p>
+          <p class="body-14">
+            店名の「LARK（雲雀）」は、春先の安曇野の空へまっすぐ舞い上がり、軽やかにさえずる鳥にちなんでいます。肩肘張らずに、ただ美味しいワインと薪火の料理を囲み、翌朝には少し心が軽くなっている。そんな小さな止まり木のような場所でありたいと願っています。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef Band (Cream #f8f1e8 with -90px seam-overlapping portrait) -->
+    <section class="section bg--cream chef-section">
+      <div class="inner inner--900">
+        <div class="chef-grid">
+          <div class="chef-portrait-wrap fade-anime">
+            <figure class="chef-portrait">
+              <img src="assets/sliced/photo_owner_chef.jpg" alt="オーナーシェフ 高橋航平" />
+            </figure>
+            <span class="vertical-label">OWNER CHEF</span>
+          </div>
+
+          <div class="chef-bio fade-anime">
+            <h3 class="chef-bio__name">高橋 航平</h3>
+            <p class="chef-bio__en">KOHEI TAKAHASHI</p>
+            <p class="body-14">
+              1986年長野県生まれ。都内フランス料理店、ブルゴーニュの星付きレストランでの修業を経て、代々木八幡にビストロを開業。信州の自然派ワインとの出会いを機に安曇野へ移住し、妻とともに1日2組のワインオーベルジュ「AUBERGE LARK」を開く。
+            </p>
+            <div class="chef-bio__cta">
+              <button type="button" class="link-btn link-btn--cream" data-modal="instagram">Instagram</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 7. JOURNAL (#fff) ======================== -->
+    <section class="section bg--white journal-section" id="journal">
+      <div class="inner inner--1075">
+        <div class="heading-flex fade-anime">
+          <h2 class="heading1 js-random-text">JOURNAL</h2>
+          <img src="assets/sliced/icon_book.png" alt="" class="heading-deco" />
+        </div>
+
+        <div class="journal-grid">
+          <article class="journal-card fade-anime" data-modal="journal">
+            <div class="journal-card__thumb">
+              <img src="assets/sliced/photo_wine_lineup.jpg" alt="秋の新酒と熟成キュヴェ入荷" />
+            </div>
+            <time class="journal-card__date">2026.11.14</time>
+            <h3 class="journal-card__title">塩尻・高山村の2025ヴィンテージ、セラーに届きました</h3>
+          </article>
+
+          <article class="journal-card fade-anime" data-modal="journal">
+            <div class="journal-card__thumb">
+              <img src="assets/sliced/photo_stay_breakfast.jpg" alt="薪ストーブに火が入る季節" />
+            </div>
+            <time class="journal-card__date">2026.10.29</time>
+            <h3 class="journal-card__title">安曇野の朝霧と、薪ストーブに火が入る季節の朝食</h3>
+          </article>
+
+          <article class="journal-card fade-anime" data-modal="journal">
+            <div class="journal-card__thumb">
+              <img src="assets/sliced/photo_dish_duck.jpg" alt="冬のジビエと根菜の薪火コース" />
+            </div>
+            <time class="journal-card__date">2026.10.12</time>
+            <h3 class="journal-card__title">晩秋のディナーコース：信州鴨と焼き長葱、赤ワインのソース</h3>
+          </article>
+        </div>
+
+        <div class="journal-more fade-anime">
+          <button type="button" class="hand-underline-btn" data-modal="journal">
+            <span>View all →</span>
+            <svg viewBox="0 0 140 12" fill="none" aria-hidden="true">
+              <path d="M2 8.5C38 4.5 96 3.5 138 7.5" stroke="#000" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 8. ACCESS (#fff) ======================== -->
+    <section class="section bg--white access-section" id="access">
+      <div class="inner inner--900">
+        <div class="heading-flex fade-anime">
+          <h2 class="heading1 js-random-text">ACCESS</h2>
+          <img src="assets/sliced/icon_lark_black.png" alt="" class="heading-deco heading-deco--bird" />
+        </div>
+
+        <div class="access-info fade-anime">
+          <p class="access-info__addr">
+            〒399-8301 長野県安曇野市穂高有明 7420-18<br />
+            JR大糸線「穂高駅」より車で約10分 ／ 長野自動車道「安曇野IC」より車で約20分（駐車場 6台）
+          </p>
+        </div>
+
+        <!-- Tinted Cream-Multiply Editorial Map (higashikawa-perican.com signature) -->
+        <div class="access-map-wrap fade-anime" role="img" aria-label="長野県安曇野市穂高有明 AUBERGE LARK 周辺地図">
+          <svg viewBox="0 0 900 380" class="access-map-svg">
+            <rect width="900" height="380" fill="#e6e6e6" />
+            <g stroke="#ffffff" stroke-width="6" fill="none">
+              <path d="M0 110 Q280 130 560 95 T900 120" />
+              <path d="M0 265 Q310 240 620 275 T900 250" />
+              <path d="M220 0 Q240 190 200 380" />
+              <path d="M640 0 Q610 180 650 380" />
+            </g>
+            <!-- Mountain contour hints -->
+            <path d="M20 72 L95 28 L165 72 M85 72 L150 36 L215 72" stroke="#b8b8b8" stroke-width="1.5" fill="none" />
+            <text x="118" y="92" fill="#6e6e6e" font-size="12" text-anchor="middle" font-family="'Shippori Mincho', serif">北アルプス常念岳 方面</text>
+            <!-- Station & IC badges -->
+            <rect x="612" y="246" width="112" height="32" rx="2" fill="#504639" />
+            <text x="668" y="267" fill="#ffffff" font-size="12" text-anchor="middle" font-family="'Shippori Mincho', serif">JR穂高駅</text>
+            <!-- Auberge Pin -->
+            <circle cx="412" cy="176" r="24" fill="#504639" opacity="0.16" />
+            <circle cx="412" cy="176" r="8" fill="#504639" />
+            <text x="412" y="216" fill="#000000" font-size="15" text-anchor="middle" font-family="'Tenor Sans', sans-serif" letter-spacing="2">AUBERGE LARK</text>
+            <text x="412" y="234" fill="#504639" font-size="11" text-anchor="middle" font-family="'Shippori Mincho', serif">安曇野 ラーク / Lark Cellar</text>
+          </svg>
+          <div class="access-map-tint" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 9. CONTACT (#fff) ======================== -->
+    <section class="section bg--white contact-section" id="contact">
+      <div class="inner inner--705">
+        <h2 class="heading1 text-center js-random-text">CONTACT</h2>
+        <p class="contact-lead fade-anime">
+          ご宿泊・レストランのご予約や、ワインショップに関するお問い合わせは<br />
+          下記フォームまたはお電話（0263-88-4129）にてお気軽にご連絡ください。
+        </p>
+        <div class="contact-cta fade-anime">
+          <button type="button" class="link-btn link-btn--white" data-modal="contact">メールでのお問い合わせ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 10. FOOTER (#504639 brown) ======================== -->
+    <footer class="site-footer bg--brown">
+      <div class="inner inner--1075 footer-inner">
+        <div class="footer-top">
+          <div class="footer-nav-cols">
+            <ul class="footer-nav">
+              <li><a href="#about" class="js-flicker">ABOUT</a></li>
+              <li><a href="#restaurant" class="js-flicker">RESTAURANT</a></li>
+              <li><a href="#stay" class="js-flicker">STAY</a></li>
+              <li><a href="#wine-plan" class="js-flicker">WINE PLAN</a></li>
+            </ul>
+            <ul class="footer-nav">
+              <li><a href="#wine-shop" class="js-flicker">WINE SHOP</a></li>
+              <li><a href="#message" class="js-flicker">MESSAGE</a></li>
+              <li><a href="#journal" class="js-flicker">JOURNAL</a></li>
+            </ul>
+          </div>
+
+          <a href="#top" class="totop-btn" aria-label="ページ上部へ戻る">
+            <img src="assets/sliced/icon_lark_white.png" alt="" />
+            <span>top</span>
+          </a>
+        </div>
+
+        <hr class="footer-rule" />
+
+        <div class="footer-bottom">
+          <div class="footer-meta">
+            <a href="#access" class="js-flicker">ACCESS</a>
+            <a href="#contact" class="js-flicker">CONTACT</a>
+          </div>
+          <p class="footer-copy">&copy; 2026 AUBERGE LARK AZUMINO. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Info / Reservation Modal -->
+  <div class="modal" id="infoModal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__box">
+      <button type="button" class="modal__close" data-close-modal aria-label="閉じる">×</button>
+      <div id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- STEP 2 Sliced Assets Inspector Modal -->
+  <div class="modal" id="assetsModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="assetsModalTitle">
+    <div class="modal__backdrop" data-close-assets></div>
+    <div class="modal__box modal__box--wide">
+      <button type="button" class="modal__close" data-close-assets aria-label="閉じる">×</button>
+      <div class="assets-inspector">
+        <p class="assets-inspector__kicker">STEP 2 — SLICED &amp; TRANSPARENT ASSETS</p>
+        <h2 class="assets-inspector__title" id="assetsModalTitle">生成デザインカンプから切り分け・透過処理した構成素材</h2>
+        <p class="assets-inspector__desc">
+          NanoBanana3で生成したデザインカンプ（Comp 1〜3）から、手描きインクのスポットイラスト（黒・白抜き透過PNG 7点）および建築・料理・人物写真（7点）を要素ごとに切り出して組み合わせています。
+        </p>
+        <div class="assets-grid">
+          <figure class="asset-tile asset-tile--checker"><img src="assets/sliced/icon_lark_black.png" alt="雲雀シルエット黒" /><figcaption>icon_lark_black.png（透過）</figcaption></figure>
+          <figure class="asset-tile asset-tile--dark"><img src="assets/sliced/icon_lark_white.png" alt="雲雀シルエット白" /><figcaption>icon_lark_white.png（白抜き透過）</figcaption></figure>
+          <figure class="asset-tile asset-tile--checker"><img src="assets/sliced/icon_cutlery.png" alt="カトラリー線画" /><figcaption>icon_cutlery.png（透過）</figcaption></figure>
+          <figure class="asset-tile asset-tile--dark"><img src="assets/sliced/icon_lamp_white.png" alt="ランプ線画白" /><figcaption>icon_lamp_white.png（白抜き透過）</figcaption></figure>
+          <figure class="asset-tile asset-tile--checker"><img src="assets/sliced/icon_wine_glass.png" alt="ワインボトル線画" /><figcaption>icon_wine_glass.png（透過）</figcaption></figure>
+          <figure class="asset-tile asset-tile--checker"><img src="assets/sliced/icon_skillet.png" alt="スキレット線画" /><figcaption>icon_skillet.png（透過）</figcaption></figure>
+          <figure class="asset-tile asset-tile--checker"><img src="assets/sliced/icon_book.png" alt="開いた本線画" /><figcaption>icon_book.png（透過）</figcaption></figure>
+          <figure class="asset-tile"><img src="assets/sliced/photo_owner_chef.jpg" alt="オーナーシェフ" /><figcaption>photo_owner_chef.jpg（人物）</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/main.js" type="module"></script>
+</body>
+</html>
