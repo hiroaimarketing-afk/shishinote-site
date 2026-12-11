@@ -357,6 +357,249 @@
   document.getElementById("sample-next")?.addEventListener("click", () => slideSamples(1));
 
   /* ------------------------------------------------------------------------
+     8b. Collateral Picker (PC Pulldown / SP Drum-Roll) & Preview Lightbox
+     ------------------------------------------------------------------------ */
+  const collateralBtns = [...document.querySelectorAll(".sample-collateral__btn")];
+  const dropdownEl = document.getElementById("collateral-dropdown");
+  const dropdownItems = dropdownEl ? [...dropdownEl.querySelectorAll(".collateral-dropdown__item")] : [];
+  const drumEl = document.getElementById("collateral-drum");
+  const drumSiteEl = document.getElementById("drum-sheet-site");
+  const drumWheel = document.getElementById("drum-wheel");
+  const drumItems = drumWheel ? [...drumWheel.querySelectorAll(".drum-wheel__item")] : [];
+  const drumConfirmBtn = document.getElementById("drum-sheet-confirm");
+  const modalEl = document.getElementById("collateral-modal");
+  const modalTitleEl = document.getElementById("collateral-modal-title");
+  const modalTypeLabelEl = document.getElementById("collateral-modal-type-label");
+  const modalImgEl = document.getElementById("collateral-modal-img");
+  const modalDemoEl = document.getElementById("collateral-modal-demo");
+  const modalTabs = modalEl ? [...modalEl.querySelectorAll(".collateral-modal__tab")] : [];
+
+  const COLLATERAL_META = {
+    flyer: { file: "flyer.png", label: "A4チラシ 制作イメージ" },
+    social: { file: "social.png", label: "SNS投稿バナー 制作イメージ" },
+    line: { file: "line-rich-menu.png", label: "LINEリッチメニュー 制作イメージ" }
+  };
+  const DRUM_ITEM_H = 56;
+  const spMQ = window.matchMedia("(max-width: 767px)");
+
+  let activeTriggerBtn = null;
+  let activeSample = null; // { slug, title, demoUrl }
+  let drumSelectedIdx = 0;
+
+  function setBodyLock(locked) {
+    document.body.classList.toggle("is-modal-open", locked);
+  }
+
+  function closeDropdown(restoreFocus = false) {
+    if (!dropdownEl || dropdownEl.hidden) return;
+    dropdownEl.classList.remove("is-open", "is-above");
+    dropdownEl.hidden = true;
+    if (activeTriggerBtn) {
+      activeTriggerBtn.setAttribute("aria-expanded", "false");
+      if (restoreFocus) activeTriggerBtn.focus();
+      activeTriggerBtn = null;
+    }
+  }
+
+  function openDropdown(btn) {
+    if (!dropdownEl) return;
+    if (activeTriggerBtn === btn && !dropdownEl.hidden) {
+      closeDropdown();
+      return;
+    }
+    closeDropdown();
+    activeTriggerBtn = btn;
+    activeSample = {
+      slug: btn.dataset.slug || "",
+      title: btn.dataset.title || "",
+      demoUrl: btn.dataset.demoUrl || "#"
+    };
+    btn.setAttribute("aria-expanded", "true");
+
+    const rect = btn.getBoundingClientRect();
+    const menuWidth = Math.max(180, Math.round(rect.width * 0.86));
+    const left = Math.max(12, Math.min(window.innerWidth - menuWidth - 12, rect.left + (rect.width - menuWidth) / 2));
+
+    dropdownEl.style.width = `${menuWidth}px`;
+    dropdownEl.style.left = `${left}px`;
+    dropdownEl.hidden = false;
+
+    const menuHeight = dropdownEl.offsetHeight || 148;
+    const spaceBelow = window.innerHeight - rect.bottom;
+    const placeAbove = spaceBelow < menuHeight + 16 && rect.top > menuHeight + 16;
+    dropdownEl.classList.toggle("is-above", placeAbove);
+    dropdownEl.style.top = `${placeAbove ? rect.top - menuHeight - 6 : rect.bottom + 6}px`;
+
+    requestAnimationFrame(() => dropdownEl.classList.add("is-open"));
+  }
+
+  function updateDrumSelection(index) {
+    const clamped = Math.max(0, Math.min(drumItems.length - 1, index));
+    drumSelectedIdx = clamped;
+    drumItems.forEach((item, idx) => {
+      const selected = idx === clamped;
+      item.classList.toggle("is-selected", selected);
+      item.setAttribute("aria-selected", String(selected));
+    });
+  }
+
+  function openDrum(btn) {
+    if (!drumEl || !drumWheel) return;
+    activeTriggerBtn = btn;
+    activeSample = {
+      slug: btn.dataset.slug || "",
+      title: btn.dataset.title || "",
+      demoUrl: btn.dataset.demoUrl || "#"
+    };
+    btn.setAttribute("aria-expanded", "true");
+    if (drumSiteEl) drumSiteEl.textContent = activeSample.title;
+
+    drumEl.hidden = false;
+    setBodyLock(true);
+    updateDrumSelection(0);
+    drumWheel.scrollTo({ top: 0, behavior: "instant" });
+    requestAnimationFrame(() => drumEl.classList.add("is-open"));
+  }
+
+  function closeDrum(keepLock = false) {
+    if (!drumEl || drumEl.hidden) return;
+    drumEl.classList.remove("is-open");
+    if (activeTriggerBtn) {
+      activeTriggerBtn.setAttribute("aria-expanded", "false");
+    }
+    if (!keepLock) setBodyLock(false);
+    setTimeout(() => {
+      if (!drumEl.classList.contains("is-open")) drumEl.hidden = true;
+    }, 260);
+  }
+
+  function renderModalCollateral(type) {
+    if (!activeSample || !modalImgEl) return;
+    const meta = COLLATERAL_META[type] || COLLATERAL_META.flyer;
+    modalTabs.forEach((tab) => {
+      tab.setAttribute("aria-selected", String(tab.dataset.type === type));
+    });
+    if (modalTypeLabelEl) modalTypeLabelEl.textContent = meta.label;
+    if (modalTitleEl) modalTitleEl.textContent = activeSample.title;
+    if (modalDemoEl) modalDemoEl.href = activeSample.demoUrl;
+    modalImgEl.src = `assets/collateral/${activeSample.slug}/${meta.file}`;
+    modalImgEl.alt = `${activeSample.title} の${meta.label}`;
+  }
+
+  function openCollateralModal(type) {
+    if (!modalEl || !activeSample) return;
+    renderModalCollateral(type);
+    modalEl.hidden = false;
+    setBodyLock(true);
+    requestAnimationFrame(() => modalEl.classList.add("is-open"));
+    modalEl.querySelector(".collateral-modal__close")?.focus();
+  }
+
+  function closeCollateralModal() {
+    if (!modalEl || modalEl.hidden) return;
+    modalEl.classList.remove("is-open");
+    setBodyLock(false);
+    setTimeout(() => {
+      if (!modalEl.classList.contains("is-open")) modalEl.hidden = true;
+    }, 240);
+    if (activeTriggerBtn) {
+      activeTriggerBtn.setAttribute("aria-expanded", "false");
+      activeTriggerBtn.focus();
+      activeTriggerBtn = null;
+    }
+  }
+
+  collateralBtns.forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (spMQ.matches) {
+        openDrum(btn);
+      } else {
+        openDropdown(btn);
+      }
+    });
+  });
+
+  dropdownItems.forEach((item) => {
+    item.addEventListener("click", () => {
+      const type = item.dataset.type || "flyer";
+      const sample = activeSample;
+      const trigger = activeTriggerBtn;
+      closeDropdown();
+      activeSample = sample;
+      activeTriggerBtn = trigger;
+      openCollateralModal(type);
+    });
+  });
+
+  if (drumWheel) {
+    let drumRaf = 0;
+    drumWheel.addEventListener(
+      "scroll",
+      () => {
+        if (drumRaf) cancelAnimationFrame(drumRaf);
+        drumRaf = requestAnimationFrame(() => {
+          updateDrumSelection(Math.round(drumWheel.scrollTop / DRUM_ITEM_H));
+        });
+      },
+      { passive: true }
+    );
+  }
+
+  drumItems.forEach((item, idx) => {
+    item.addEventListener("click", () => {
+      if (idx === drumSelectedIdx) {
+        const type = item.dataset.type || "flyer";
+        closeDrum(true);
+        openCollateralModal(type);
+      } else {
+        updateDrumSelection(idx);
+        drumWheel?.scrollTo({ top: idx * DRUM_ITEM_H, behavior: motionPaused ? "instant" : "smooth" });
+      }
+    });
+  });
+
+  drumConfirmBtn?.addEventListener("click", () => {
+    const selected = drumItems[drumSelectedIdx];
+    const type = selected?.dataset.type || "flyer";
+    closeDrum(true);
+    openCollateralModal(type);
+  });
+
+  drumEl?.querySelectorAll("[data-drum-close]").forEach((el) => {
+    el.addEventListener("click", () => closeDrum(false));
+  });
+
+  modalTabs.forEach((tab) => {
+    tab.addEventListener("click", () => renderModalCollateral(tab.dataset.type || "flyer"));
+  });
+
+  modalEl?.querySelectorAll("[data-modal-close]").forEach((el) => {
+    el.addEventListener("click", closeCollateralModal);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (dropdownEl && !dropdownEl.hidden && !dropdownEl.contains(e.target) && !e.target.closest(".sample-collateral__btn")) {
+      closeDropdown();
+    }
+  });
+
+  window.addEventListener("scroll", () => closeDropdown(), { passive: true });
+  rail?.addEventListener("scroll", () => closeDropdown(), { passive: true });
+  window.addEventListener("resize", () => closeDropdown());
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    if (modalEl && !modalEl.hidden) {
+      closeCollateralModal();
+    } else if (drumEl && !drumEl.hidden) {
+      closeDrum(false);
+    } else if (dropdownEl && !dropdownEl.hidden) {
+      closeDropdown(true);
+    }
+  });
+
+  /* ------------------------------------------------------------------------
      9. FAQ Smooth Single-Open Accordion
      ------------------------------------------------------------------------ */
   const faqTriggers = [...document.querySelectorAll(".faq-trigger")];
