@@ -236,27 +236,16 @@
       {
         "@type": "HowTo",
         "@id": "https://shishinote.jp/#process",
-        "name": "シシノテのホームページ・販促物一括制作の納品までの流れ",
-        "totalTime": "P21D",
+        "name": "シシノテのホームページ・チラシ・SNS・LINE一括制作の納品までの流れ",
+        "totalTime": "P35D",
         "step": [
-          {
-            "@type": "HowToStep",
-            "position": 1,
-            "name": "無料相談",
-            "text": "30分の無料相談でお店の状況を伺い、揃えたい媒体と優先順位、予約導線の改善点を確認します。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 2,
-            "name": "原稿・デザイン制作",
-            "text": "営業時間や料金、手元の素材をもとに原稿を作成。ホームページと追加制作物のデザインを統一します。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 3,
-            "name": "確認・公開",
-            "text": "内容と予約導線をご確認いただき、サイトを公開。追加制作物のデータとサイトの管理権限をお渡しします。"
-          }
+          { "@type": "HowToStep", "position": 1, "name": "無料相談・ヒアリング", "text": "30分の無料相談でお店の状況・揃えたい媒体（HP・チラシ・SNS・LINE）・予約導線を確認し、最適なプランとお見積りをご案内します。" },
+          { "@type": "HowToStep", "position": 2, "name": "ご契約・素材お預かり", "text": "ご納得のうえ正式にご依頼（着手金50%）。既存のロゴ・メニュー表・お手元のスマホ写真などをお預かりします。" },
+          { "@type": "HowToStep", "position": 3, "name": "構成案・原稿ラフのご確認", "text": "ヒアリング内容をもとに、ホームページのページ構成案と原稿のたたき台を作成し、方向性をすり合わせます。" },
+          { "@type": "HowToStep", "position": 4, "name": "HPデザイン・テスト画面確認", "text": "お店の顔となる統一デザインでホームページを実装。スマホ・PCのテスト画面で見た目と予約導線をご確認いただきます（初稿後2回まで修正対応）。" },
+          { "@type": "HowToStep", "position": 5, "name": "チラシ・SNS・LINEデザイン制作", "text": "確定したHPの原稿・写真・デザインを統一展開し、A4チラシ・SNS投稿画像・LINEリッチメニューを制作・ご確認いただきます（販促物修正2回まで）。" },
+          { "@type": "HowToStep", "position": 6, "name": "HP公開・チラシ印刷手配", "text": "残金50%のお支払い後、ホームページを本番公開。Googleマップ初期整備・GA4基本設定を行い、チラシの印刷手配を進めます。" },
+          { "@type": "HowToStep", "position": 7, "name": "データ・印刷物納品＆権限引き渡し", "text": "印刷済みA4チラシ1,000部のご配送、印刷用PDF・SNS画像データ・更新手順のお渡し、およびサイト管理権限の引き渡しで完了です。" }
         ]
       }
     ]
@@ -473,7 +462,7 @@
     <section class="section concerns-section wrap" id="concerns" aria-label="店舗情報のお悩み">
       <div class="concerns-box">
         <ul class="concerns-list">
-          <li>ホームページやチラシがAIっぽいデザインになってしまう</li>
+          <li>AIで自作したけどデザインがしっくりこない</li>
           <li>Instagramだけ別のお店みたい</li>
           <li>SNS投稿やチラシなどやることが多くて大変</li>
           <li>LINEのメニューが初期設定のまま</li>
@@ -846,7 +835,7 @@
     </section>
 
     <!-- ====================================================================
-         7. PROCESS / FLOW (3 Vertical-Heading Cards)
+         7. PROCESS / FLOW (Chibit-style 2-Column Summary Cards + 7-Step Timeline)
          ==================================================================== -->
     <section class="section wrap" id="flow" aria-labelledby="flow-heading">
       <div class="section-head">
@@ -854,27 +843,118 @@
         <span class="section-head__en" lang="en">PROCESS</span>
       </div>
 
-      <div class="steps-grid">
-        <article class="step-card reveal">
-          <b class="step-num">01</b>
-          <h3>無料相談</h3>
-          <img class="step-icon" src="assets/redesign/step-01-consult-transparent.png" alt="" width="116" height="116" loading="lazy" decoding="async">
-          <p>30分の無料相談でお店の状況を伺い、揃えたい媒体と優先順位、予約導線の改善点を確認します。</p>
-        </article>
+      <div class="flow-layout">
+        <!-- Left Column: 3 Staggered Summary Cards (Chibit-inspired) -->
+        <div class="flow-summary">
+          <article class="flow-info-card reveal">
+            <img class="flow-info-card__icon" src="assets/redesign/step-01-consult-transparent.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <div class="flow-info-card__body">
+              <h3>お客様の作業</h3>
+              <p>30分のヒアリングと、構成案・デザインのご確認のみ。原稿作成やお手元写真の調整はこちらで担当します。</p>
+            </div>
+          </article>
 
-        <article class="step-card reveal">
-          <b class="step-num">02</b>
-          <h3>原稿・デザイン制作</h3>
-          <img class="step-icon" src="assets/redesign/step-02-design-transparent.png" alt="" width="116" height="116" loading="lazy" decoding="async">
-          <p>営業時間や料金、手元の素材をもとに原稿を作成。必要に応じてスマホ写真も補正し、デザインを統一します。</p>
-        </article>
+          <article class="flow-info-card reveal">
+            <img class="flow-info-card__icon" src="assets/redesign/step-02-design-transparent.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <div class="flow-info-card__body">
+              <h3>デザイン修正</h3>
+              <p>HPスタートは初稿後2回まで。きほん揃え・ぜんぶ揃えはHPと販促物（チラシ・SNS等）で各2回まで対応します。</p>
+            </div>
+          </article>
 
-        <article class="step-card reveal">
-          <b class="step-num">03</b>
-          <h3>確認・公開</h3>
-          <img class="step-icon" src="assets/redesign/step-03-launch-transparent.png" alt="" width="116" height="116" loading="lazy" decoding="async">
-          <p>内容と予約導線をご確認いただき、サイトを公開。追加制作物のデータとサイトの管理権限をお渡しします。</p>
-        </article>
+          <article class="flow-info-card reveal">
+            <img class="flow-info-card__icon" src="assets/redesign/step-03-launch-transparent.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <div class="flow-info-card__body">
+              <h3>最終納品物</h3>
+              <p>公開ホームページ（管理権限引き渡し）・A4チラシ印刷1,000部＆印刷用PDF・SNS投稿画像・LINEリッチメニュー（各プラン準拠）。</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Right Column: 7-Step Vertical Timeline with Flowing Dotted Line -->
+        <ol class="flow-timeline">
+          <li class="flow-step reveal">
+            <div class="flow-step__badge" aria-hidden="true">01</div>
+            <div class="flow-step__content">
+              <div class="flow-step__meta">
+                <span class="flow-pill">1週目</span>
+              </div>
+              <h3>無料相談・ヒアリング</h3>
+              <p>30分の無料相談でお店の状況や強みを伺い、揃えたい媒体（HP・チラシ・SNS・LINE）と予約導線の優先順位を整理してお見積りをご案内します。</p>
+            </div>
+          </li>
+
+          <li class="flow-step reveal">
+            <div class="flow-step__badge" aria-hidden="true">02</div>
+            <div class="flow-step__content">
+              <div class="flow-step__meta">
+                <span class="flow-pill">1週目</span>
+                <span class="flow-pill flow-pill--sub">着手金 50%</span>
+              </div>
+              <h3>ご契約・素材お預かり</h3>
+              <p>内容と総額にご納得のうえ正式にご依頼。既存のロゴデータやメニュー表、お手元のスマホ写真・営業時間などの基本情報をお預かりします。</p>
+            </div>
+          </li>
+
+          <li class="flow-step reveal">
+            <div class="flow-step__badge" aria-hidden="true">03</div>
+            <div class="flow-step__content">
+              <div class="flow-step__meta">
+                <span class="flow-pill">1〜2週目</span>
+              </div>
+              <h3>構成案・原稿ラフのご確認</h3>
+              <p>ヒアリング内容をもとに、ホームページのページ構成案と原稿のたたき台を作成します。伝える順番や言葉のトーンをこの段階ですり合わせます。</p>
+            </div>
+          </li>
+
+          <li class="flow-step reveal">
+            <div class="flow-step__badge" aria-hidden="true">04</div>
+            <div class="flow-step__content">
+              <div class="flow-step__meta">
+                <span class="flow-pill">2〜3週目</span>
+                <span class="flow-pill flow-pill--accent">HP修正 2回まで</span>
+              </div>
+              <h3>HPデザイン・テスト画面確認</h3>
+              <p>お店の顔となるオリジナルデザインでホームページを実装。スマホ・PC両方のテスト画面で見た目や予約導線をご確認いただき、必要に応じて修正します。</p>
+            </div>
+          </li>
+
+          <li class="flow-step reveal">
+            <div class="flow-step__badge" aria-hidden="true">05</div>
+            <div class="flow-step__content">
+              <div class="flow-step__meta">
+                <span class="flow-pill">3〜5週目</span>
+                <span class="flow-pill flow-pill--accent">販促物修正 2回まで</span>
+              </div>
+              <h3>チラシ・SNS・LINEデザイン制作</h3>
+              <p>確定したHPの原稿・写真・デザインを統一展開し、A4片面チラシ・SNS投稿画像・LINEリッチメニューを制作。色味や表記のズレがないかご確認いただきます。<small class="flow-step__note">※きほん揃え・ぜんぶ揃え・追加メニューご依頼時</small></p>
+            </div>
+          </li>
+
+          <li class="flow-step reveal">
+            <div class="flow-step__badge" aria-hidden="true">06</div>
+            <div class="flow-step__content">
+              <div class="flow-step__meta">
+                <span class="flow-pill">公開・入稿</span>
+                <span class="flow-pill flow-pill--sub">残金 50%</span>
+              </div>
+              <h3>HP公開・チラシ印刷手配</h3>
+              <p>最終確認と残金お支払い後、ホームページを本番公開。Googleマップ初期整備・GA4基本設定・LINEリッチメニュー設定を行い、チラシの印刷入稿を進めます。</p>
+            </div>
+          </li>
+
+          <li class="flow-step reveal">
+            <div class="flow-step__badge" aria-hidden="true">07</div>
+            <div class="flow-step__content">
+              <div class="flow-step__meta">
+                <span class="flow-pill">完了</span>
+                <span class="flow-pill flow-pill--sub">目安 2〜7週間</span>
+              </div>
+              <h3>データ・印刷物納品＆権限引き渡し</h3>
+              <p>印刷済みA4チラシ1,000部をご指定先へ配送し、印刷用PDF・SNS画像データ・更新手順をお渡し。サイトの管理権限を引き渡して納品完了となります。</p>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
