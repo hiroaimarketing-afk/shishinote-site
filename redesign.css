@@ -2380,12 +2380,13 @@ html.motion-off .turn-heading mark::after {
   }
   .hero-showcase {
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 0;
     min-height: 0;
     padding-bottom: 44px;
   }
   .hero-stage {
-    height: clamp(290px, 82vw, 430px);
+    height: clamp(290px, 82vw, 410px);
+    margin-top: clamp(-92px, -22vw, -66px);
   }
   .fv-card__frame {
     border-radius: 12px;
@@ -2396,16 +2397,19 @@ html.motion-off .turn-heading mark::after {
   }
   .hero-vertical {
     order: -1;
+    position: relative;
+    z-index: 6;
     justify-self: end;
     align-items: flex-start;
     gap: 5px;
-    margin: 2px 0 8px 0;
+    margin: 0;
     padding-bottom: 0;
   }
   .hero-vertical span {
     font-size: 0.78rem;
     padding: 9px 6px;
     letter-spacing: 0.1em;
+    box-shadow: 0 4px 12px rgba(23, 35, 59, 0.06);
   }
   .hero-vertical span:nth-child(2) { margin-top: 8px; }
   .hero-vertical span:nth-child(3) { margin-top: 16px; }
