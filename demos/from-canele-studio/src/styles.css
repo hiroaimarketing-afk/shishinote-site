@@ -1,0 +1,1124 @@
+:root {
+  --maincolor: #f0d2b4;
+  --subcolor: #ffe7ce;
+  --black: #000000;
+  --white: #ffffff;
+  --spring: #f5b2b2;
+  --summer: #fff67f;
+  --winter: #d2afa0;
+  --font-stack: 'Outfit', 'Zen Kaku Gothic New', 'Hiragino Kaku Gothic ProN', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  font-family: var(--font-stack);
+  font-weight: 500;
+  color: var(--black);
+  background: var(--maincolor);
+  letter-spacing: 0.06em;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--maincolor);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+/* =========================================================
+   Subtle Paper Grain Overlay
+   ========================================================= */
+.bg_noise {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: 0.045;
+  background-image: radial-gradient(#000 0.7px, transparent 0.7px);
+  background-size: 9px 9px;
+}
+
+/* =========================================================
+   Pulse Loading Overlay
+   ========================================================= */
+.loading_area {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--maincolor);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.55s ease;
+}
+
+.loading_area.hide {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loader {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--white);
+  animation: pulse 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(0.22);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* =========================================================
+   Fixed Header (Logo + Online Shop Pill + Menu Toggle)
+   ========================================================= */
+.main_logo {
+  position: fixed;
+  top: 42px;
+  left: 46px;
+  z-index: 120;
+  width: clamp(110px, 11vw, 152px);
+  transition: top 0.85s ease, left 0.85s ease, width 0.5s ease, opacity 0.4s ease;
+}
+
+.main_logo.scrolllogo {
+  top: 28px;
+  left: 30px;
+  width: 108px;
+}
+
+.onlineshop_btn {
+  position: fixed;
+  top: 34px;
+  right: 100px;
+  z-index: 120;
+  height: 34px;
+  padding: 0 22px;
+  border-radius: 99999px;
+  border: 1px solid var(--white);
+  background: var(--white);
+  color: var(--maincolor);
+  font-size: 1.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.onlineshop_btn:hover {
+  background: var(--maincolor);
+  color: var(--white);
+}
+
+.menu_toggle {
+  position: fixed;
+  top: 34px;
+  right: 38px;
+  z-index: 130;
+  width: 36px;
+  height: 34px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu_toggle span {
+  position: relative;
+  width: 30px;
+  height: 3px;
+}
+
+.menu_toggle span::before,
+.menu_toggle span::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 30px;
+  height: 3px;
+  border-radius: 99999px;
+  background: var(--white);
+  transition: transform 0.35s ease, top 0.25s ease;
+}
+
+.menu_toggle span::before {
+  top: -6px;
+}
+
+.menu_toggle span::after {
+  top: 4px;
+}
+
+.menu_toggle:hover span::before {
+  top: -4px;
+}
+
+.menu_toggle:hover span::after {
+  top: 2px;
+}
+
+.menu_toggle.close span::before {
+  top: 0;
+  transform: rotate(-35deg);
+}
+
+.menu_toggle.close span::after {
+  top: 0;
+  transform: rotate(-145deg);
+}
+
+/* Full-Screen Menu Drawer */
+.menu_openarea {
+  position: fixed;
+  inset: 0;
+  z-index: 115;
+  background: var(--maincolor);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.menu_openarea.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.menu_inner {
+  width: min(680px, 86vw);
+  color: var(--white);
+}
+
+.menu_hometop {
+  display: inline-block;
+  font-size: 1.6rem;
+  letter-spacing: 0.14em;
+  margin-bottom: 36px;
+  opacity: 0.85;
+}
+
+.menu_list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.menu_list a,
+.menu_btn_link {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 18px;
+  font-size: clamp(2.8rem, 4vw, 5.2rem);
+  color: var(--white);
+  transition: opacity 0.3s ease;
+}
+
+.menu_list a:hover,
+.menu_btn_link:hover {
+  opacity: 0.28;
+}
+
+.menu_list span {
+  font-size: 1.4rem;
+  letter-spacing: 0.12em;
+}
+
+/* =========================================================
+   Fixed Hero Stage (Oval Capsule Frame + 2-Axis Floating Bird)
+   ========================================================= */
+.home_mainimg_area_all {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.home_mainimg_area {
+  width: 100%;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home_mainimg {
+  position: relative;
+  width: calc(100vw - 12vw);
+  height: calc(100svh - 20svh);
+  border-radius: 99999px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(135, 92, 54, 0.12);
+}
+
+.hero_slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 2.2s ease;
+}
+
+.hero_slide.is-active {
+  opacity: 1;
+}
+
+.hero_slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 2-Axis Decoupled Floating Bird (nougatshop.jp signature motion) */
+.tori {
+  position: fixed;
+  top: 17vh;
+  right: 8.5vw;
+  width: clamp(92px, 11vw, 162px);
+  z-index: 5;
+  pointer-events: none;
+  animation: floating-x 7.2s ease-in-out infinite alternate-reverse;
+}
+
+.tori_svg {
+  width: 100%;
+  height: auto;
+  animation: floating-y 1.8s ease-in-out infinite alternate-reverse;
+  filter: drop-shadow(0 4px 12px rgba(100, 60, 30, 0.14));
+}
+
+@keyframes floating-x {
+  from {
+    transform: translateX(-12%);
+  }
+  to {
+    transform: translateX(12%);
+  }
+}
+
+@keyframes floating-y {
+  from {
+    transform: translateY(-14%);
+  }
+  to {
+    transform: translateY(14%);
+  }
+}
+
+.home_information {
+  position: fixed;
+  left: 42px;
+  bottom: 34px;
+  z-index: 10;
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: opacity 0.6s ease;
+}
+
+.home_information.scrolldisplaynone {
+  opacity: 0 !important;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.hero_news_date {
+  font-size: 1.3rem;
+}
+
+.hero_news_title {
+  font-size: 1.5rem;
+  border-bottom: 1px solid var(--white);
+  padding-bottom: 2px;
+}
+
+.home_information:hover .hero_news_title {
+  border-bottom-color: transparent;
+}
+
+/* Hero entrance transitions */
+.fadeinuphome1 {
+  animation: fadeUpHome1 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
+}
+
+.fadeinuphome2 {
+  animation: fadeUpHome2 1.8s cubic-bezier(0.16, 1, 0.3, 1) 0.7s both;
+}
+
+@keyframes fadeUpHome1 {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fadeUpHome2 {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* =========================================================
+   Foreground Scrolling Content (#contents)
+   ========================================================= */
+#contents {
+  position: relative;
+  z-index: 20;
+  margin-top: 102svh;
+  background: linear-gradient(to bottom, rgba(240, 210, 180, 0) 0%, var(--maincolor) 160px);
+}
+
+/* 3-Speed Scroll Reveal Primitives */
+.effect_fadeinup,
+.effect_fadeinup_late,
+.effect_fadeinup_late_2 {
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+.effect_fadeinup {
+  transform: translateY(40px);
+  transition: opacity 1.3s ease, transform 1.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.effect_fadeinup_late {
+  transform: translateY(72px);
+  transition: opacity 1.5s ease 0.15s, transform 1.5s cubic-bezier(0.16, 1, 0.3, 1) 0.15s;
+}
+
+.effect_fadeinup_late_2 {
+  transform: translateY(72px);
+  transition: opacity 2.2s ease 0.2s, transform 2.2s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
+}
+
+.is-in {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* =========================================================
+   1. Concept Section (Vertical-RL Heading + Offset Prose)
+   ========================================================= */
+.concept_area {
+  position: relative;
+  padding: 22vh 0 22vh;
+}
+
+.concept_copy_area {
+  position: absolute;
+  top: 14vh;
+  right: 22%;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 24px;
+  writing-mode: vertical-rl;
+}
+
+.concept_en {
+  font-size: 1.8rem;
+  letter-spacing: 0.12em;
+}
+
+.concept_jp {
+  font-size: clamp(2.8rem, 3.2vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1.65;
+  letter-spacing: 0.14em;
+}
+
+.concept_text {
+  padding-top: 38vh;
+  padding-left: 24%;
+  max-width: 78%;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  font-size: clamp(1.5rem, 1.35vw, 1.8rem);
+  line-height: 2.4;
+}
+
+/* =========================================================
+   2. Dual Counter-Scrolling Infinite Image Marquee
+   ========================================================= */
+.concept_imgarea {
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 120px;
+}
+
+.scroll_infinity_wrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.scroll_infinity_list {
+  list-style: none;
+  display: flex;
+  width: max-content;
+}
+
+.scroll_infinity_list li {
+  width: calc(100vw / 2.6);
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.scroll_infinity_list li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scroll_infinity_list_left {
+  animation: marqueeLeft 26s linear infinite;
+}
+
+.scroll_infinity_list_right {
+  animation: marqueeRight 26s linear infinite;
+}
+
+@keyframes marqueeLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeRight {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* =========================================================
+   3. Lineup Section (50px Rounded Photos + Seasonal Circular Badges)
+   ========================================================= */
+.contents_col {
+  padding: 120px 0;
+}
+
+.bordertop {
+  border-top: 1px solid var(--black);
+}
+
+.sec_head {
+  text-align: center;
+  margin-bottom: 104px;
+}
+
+.sec_head h2 {
+  font-size: 3.6rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+
+.sec_head p {
+  font-size: 1.5rem;
+  letter-spacing: 0.2em;
+}
+
+.iteminfo_all {
+  width: min(1020px, 76vw);
+  margin: 0 auto 136px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+.iteminfo_all:last-child {
+  margin-bottom: 0;
+}
+
+.item_photo_col {
+  position: relative;
+  width: 42%;
+  aspect-ratio: 1 / 1;
+}
+
+.item_photo_col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50px;
+}
+
+.seasonal_badge {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  z-index: 3;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 1px solid var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  letter-spacing: 0.16em;
+  color: var(--black);
+}
+
+.label_spring {
+  background: var(--spring);
+}
+.label_summer {
+  background: var(--summer);
+}
+.label_winter {
+  background: var(--winter);
+  color: var(--white);
+}
+
+.item_text_col {
+  width: 48%;
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.item_num {
+  font-size: 1.6rem;
+  padding-top: 8px;
+}
+
+.item_detail h3 {
+  font-size: 2.8rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.item_jp {
+  display: block;
+  font-size: 1.5rem;
+  margin-top: 4px;
+  margin-bottom: 40px;
+}
+
+.item_tagline {
+  display: inline-block;
+  font-size: 1.6rem;
+  border-bottom: 2px solid var(--black);
+  padding-bottom: 4px;
+  margin-bottom: 18px;
+}
+
+.item_desc {
+  font-size: 1.5rem;
+  line-height: 2.1;
+}
+
+/* =========================================================
+   4. Member / Pastry Director (#ffe7ce + 22vw Sticky Blurred Watermark)
+   ========================================================= */
+.memberinfo_area {
+  position: relative;
+  background: var(--subcolor);
+  padding: 120px 0 180px;
+  overflow: clip;
+}
+
+.memberinfo_area_shopname {
+  position: sticky;
+  top: 20px;
+  z-index: 0;
+  pointer-events: none;
+  color: var(--maincolor);
+  font-size: 20vw;
+  font-weight: 600;
+  line-height: 0.84;
+  filter: blur(9px);
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+}
+
+.wm_right {
+  align-self: flex-end;
+  padding-right: 20px;
+}
+
+.memberinfo_area_in {
+  position: relative;
+  z-index: 2;
+  max-width: 920px;
+  margin: -34vw auto 0;
+  padding: 0 24px;
+}
+
+.member_portrait {
+  position: relative;
+  z-index: 2;
+  max-width: 580px;
+}
+
+.member_portrait img {
+  width: 100%;
+  height: auto;
+}
+
+.memberinfo_textarea {
+  position: relative;
+  z-index: 3;
+  max-width: 520px;
+  margin-top: -54px;
+  margin-left: auto;
+  background: var(--white);
+  border-radius: 20px;
+  padding: 84px 76px;
+  box-shadow: 0 18px 48px rgba(155, 112, 70, 0.08);
+}
+
+.member_role_vert {
+  position: absolute;
+  top: 72px;
+  right: -18px;
+  writing-mode: vertical-rl;
+  font-size: 2.4rem;
+  letter-spacing: 0.08em;
+}
+
+.member_name_en {
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+
+.member_name_jp {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+}
+
+.member_bio {
+  font-size: 1.45rem;
+  line-height: 2.15;
+  margin-bottom: 24px;
+}
+
+.member_ig {
+  font-size: 1.4rem;
+  transition: opacity 0.3s ease;
+}
+
+.member_ig:hover {
+  opacity: 0.25;
+}
+
+/* =========================================================
+   5. 100vh Fixed Background Parallax Break
+   ========================================================= */
+.fixed_bg_area {
+  width: 100%;
+  height: 92vh;
+  background-image: url('../assets/sliced/hero-seasonal-latte.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* =========================================================
+   6, 7, 8. Access, Information, Media & Footer
+   ========================================================= */
+.access_in {
+  width: min(920px, 76vw);
+  margin: 0 auto;
+}
+
+.access_map_box {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 24px;
+  margin-bottom: 40px;
+}
+
+.access_map_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(0.95);
+}
+
+.access_map_pin {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 16px 24px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 1.4rem;
+}
+
+.access_details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 1.5rem;
+}
+
+.access_details h3 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.pill_outline_btn {
+  margin-top: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 56px;
+  border-radius: 9999px;
+  border: 1px solid var(--black);
+  font-size: 1.6rem;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.pill_outline_btn:hover {
+  background: var(--white);
+  color: var(--maincolor);
+  border-color: var(--white);
+}
+
+.info_list {
+  list-style: none;
+  width: min(920px, 76vw);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.info_list li {
+  display: flex;
+  gap: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+  font-size: 1.5rem;
+  transition: opacity 0.3s ease;
+}
+
+.info_list li:hover {
+  opacity: 0.35;
+}
+
+.info_date {
+  width: 140px;
+  flex-shrink: 0;
+}
+
+.media_logos {
+  width: min(960px, 84vw);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px 54px;
+  font-size: 2.2rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.media_logos span {
+  transition: opacity 0.3s ease;
+}
+
+.media_logos span:hover {
+  opacity: 0.25;
+}
+
+.site_footer {
+  background: var(--maincolor);
+  padding: 0 5vw 48px;
+}
+
+.footer_in {
+  border-top: 1px solid var(--black);
+  padding-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 1.35rem;
+}
+
+.footer_links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.footer_layers_btn {
+  background: transparent;
+  border: 1px solid var(--black);
+  border-radius: 9999px;
+  padding: 5px 16px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.footer_layers_btn:hover {
+  background: var(--black);
+  color: var(--white);
+}
+
+.onlineshop_btn_sp {
+  display: none;
+}
+
+/* Modals */
+.f_modal {
+  position: fixed;
+  inset: 0;
+  z-index: 250;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.f_modal_backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(60, 42, 28, 0.48);
+  backdrop-filter: blur(6px);
+}
+
+.f_modal_card {
+  position: relative;
+  z-index: 1;
+  width: min(480px, 100%);
+  background: var(--white);
+  border-radius: 22px;
+  padding: 36px 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.f_modal_card--wide {
+  width: min(820px, 100%);
+  max-height: 86vh;
+  overflow-y: auto;
+}
+
+.f_modal_close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  font-size: 2.6rem;
+  cursor: pointer;
+}
+
+.f_modal_sub {
+  font-size: 1.1rem;
+  letter-spacing: 0.14em;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.f_modal_card h3 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.shop_items {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 1.45rem;
+}
+
+.shop_items li {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.layers_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.layer_box {
+  border: 1px solid #e4d8cb;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: #faf6f1;
+}
+
+.layer_box.checker {
+  background-image: linear-gradient(45deg, #d7bfa6 25%, transparent 25%),
+    linear-gradient(-45deg, #d7bfa6 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #d7bfa6 75%),
+    linear-gradient(-45deg, transparent 75%, #d7bfa6 75%);
+  background-size: 14px 14px;
+  background-position: 0 0, 0 7px, 7px -7px, -7px 0;
+  background-color: #c8ae92;
+}
+
+.layer_box img {
+  max-height: 105px;
+  object-fit: contain;
+}
+
+.layer_box figcaption {
+  font-size: 1.1rem;
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 767px) {
+  .onlineshop_btn {
+    display: none;
+  }
+
+  .onlineshop_btn_sp {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    height: 56px;
+    background: rgba(153, 153, 153, 0.96);
+    color: var(--white);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    cursor: pointer;
+  }
+
+  .concept_copy_area {
+    position: static;
+    margin: 0 auto 48px;
+    justify-content: center;
+  }
+
+  .concept_text {
+    padding: 0 24px;
+    max-width: 100%;
+  }
+
+  .iteminfo_all {
+    width: 88vw;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .item_photo_col,
+  .item_text_col {
+    width: 100%;
+  }
+
+  .memberinfo_area_in {
+    margin-top: -12vw;
+  }
+
+  .memberinfo_textarea {
+    padding: 48px 32px;
+  }
+
+  .fixed_bg_area {
+    background-attachment: scroll;
+    height: 60vh;
+  }
+
+  .info_list li {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .layers_grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site_footer {
+    padding-bottom: 84px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .effect_fadeinup,
+  .effect_fadeinup_late,
+  .effect_fadeinup_late_2 {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

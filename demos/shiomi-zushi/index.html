@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>相模名物 潮見寿司｜小田原の老舗押し寿司・地魚にぎり処</title>
+  <meta name="description" content="小田原港直送の金目鯛姿押し寿司・鯵の棒寿司・相模湾地魚にぎり。代々受け継ぐ手仕事の味わいを店内・お持ち帰り・地方発送でお届けします。" />
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@400;500;600;700&family=Shippori+Antique&family=Zen+Old+Mincho:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <!-- Fixed Bottom Curtain-Reveal Counter Photo (Revealed behind footer window) -->
+  <div class="curtain-bg" aria-hidden="true">
+    <img src="assets/sliced/counter_kitchen_wide.jpg" alt="" />
+    <div class="curtain-bg__vignette"></div>
+    <div class="curtain-bg__caption">
+      <span>相模名物 潮見寿司 — 小田原栄町 本店カウンター</span>
+    </div>
+  </div>
+
+  <!-- Loading Splash Curtain -->
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash__logo-wrap">
+      <img src="assets/sliced/logo_vertical.png" alt="相模名物 潮見寿司" class="splash__logo" />
+    </div>
+  </div>
+
+  <!-- Top Sticky News Ticker -->
+  <aside class="top-ticker" aria-label="最新のお知らせ">
+    <div class="top-ticker__track" id="tickerTrack">
+      <a href="#news" class="top-ticker__item">
+        <img src="assets/sliced/ticker_chef_avatar.jpg" alt="大将" class="top-ticker__avatar" />
+        <time class="top-ticker__date">2026.11.18</time>
+        <span class="top-ticker__text">年末年始の地方発送・おせち押し寿司のご予約受付を開始しました</span>
+      </a>
+      <a href="#news" class="top-ticker__item">
+        <img src="assets/sliced/ticker_chef_avatar.jpg" alt="大将" class="top-ticker__avatar" />
+        <time class="top-ticker__date">2026.11.04</time>
+        <span class="top-ticker__text">小田原港直送・脂の乗った地金目鯛と真鯵が入荷しております</span>
+      </a>
+      <a href="#news" class="top-ticker__item">
+        <img src="assets/sliced/ticker_chef_avatar.jpg" alt="大将" class="top-ticker__avatar" />
+        <time class="top-ticker__date">2026.10.22</time>
+        <span class="top-ticker__text">木箱入り「相模三種押し寿司」贈答用セットが通販で好評です</span>
+      </a>
+      <!-- Duplicate for seamless loop -->
+      <a href="#news" class="top-ticker__item" aria-hidden="true">
+        <img src="assets/sliced/ticker_chef_avatar.jpg" alt="" class="top-ticker__avatar" />
+        <time class="top-ticker__date">2026.11.18</time>
+        <span class="top-ticker__text">年末年始の地方発送・おせち押し寿司のご予約受付を開始しました</span>
+      </a>
+      <a href="#news" class="top-ticker__item" aria-hidden="true">
+        <img src="assets/sliced/ticker_chef_avatar.jpg" alt="" class="top-ticker__avatar" />
+        <time class="top-ticker__date">2026.11.04</time>
+        <span class="top-ticker__text">小田原港直送・脂の乗った地金目鯛と真鯵が入荷しております</span>
+      </a>
+      <a href="#news" class="top-ticker__item" aria-hidden="true">
+        <img src="assets/sliced/ticker_chef_avatar.jpg" alt="" class="top-ticker__avatar" />
+        <time class="top-ticker__date">2026.10.22</time>
+        <span class="top-ticker__text">木箱入り「相模三種押し寿司」贈答用セットが通販で好評です</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Fixed Brand Logo (Top-Left) -->
+  <a href="#top" class="fixed-logo" id="fixedLogo" aria-label="相模名物 潮見寿司 トップへ">
+    <img src="assets/sliced/logo_vertical.png" alt="相模名物 潮見寿司" />
+  </a>
+
+  <!-- Fixed Header Controls (Top-Right) -->
+  <header class="fixed-header" id="fixedHeader">
+    <a href="tel:0465284134" class="header-tel" aria-label="電話注文 0465-28-4134">
+      <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="header-tel__ebi" />
+      <div class="header-tel__meta">
+        <span class="header-tel__label">電話注文はこちらから</span>
+        <span class="header-tel__number">0465-28-4134</span>
+      </div>
+    </a>
+    <button type="button" class="hamburger-btn" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="menuDrawer">
+      <span class="hamburger-btn__line"></span>
+      <span class="hamburger-btn__line"></span>
+      <span class="hamburger-btn__line"></span>
+    </button>
+  </header>
+
+  <!-- Right Floating Vertical Shop Tab -->
+  <a href="#products" class="floating-shop-tab" aria-label="通販サイト・地方発送承ります">
+    <span class="floating-shop-tab__main">通販サイト</span>
+    <span class="floating-shop-tab__sub">地方発送承ります</span>
+    <svg class="floating-shop-tab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="9" cy="20" r="1.5"></circle>
+      <circle cx="18" cy="20" r="1.5"></circle>
+      <path d="M2 3h3l2.6 11.2a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+    </svg>
+  </a>
+
+  <!-- Full-Screen 40/60 Split Menu Drawer -->
+  <div class="menu-drawer" id="menuDrawer" hidden aria-hidden="true">
+    <div class="menu-drawer__backdrop" data-close-drawer></div>
+    <div class="menu-drawer__panel">
+      <div class="menu-drawer__visual">
+        <img src="assets/sliced/counter_kitchen_wide.jpg" alt="潮見寿司 店内カウンター" class="menu-drawer__photo" />
+        <div class="menu-drawer__visual-badge">
+          <img src="assets/sliced/logo_vertical.png" alt="潮見寿司" />
+        </div>
+      </div>
+      <div class="menu-drawer__content">
+        <nav class="menu-drawer__nav" aria-label="サイトナビゲーション">
+          <ul class="menu-drawer__list">
+            <li><a href="#top" class="menu-drawer__link" data-close-drawer><span class="en">Top</span><span class="ja">トップページ</span><img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="menu-drawer__hover-icon" /></a></li>
+            <li><a href="#about" class="menu-drawer__link" data-close-drawer><span class="en">About</span><span class="ja">潮見寿司について</span><img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="menu-drawer__hover-icon" /></a></li>
+            <li><a href="#news" class="menu-drawer__link" data-close-drawer><span class="en">News</span><span class="ja">お知らせ</span><img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="menu-drawer__hover-icon" /></a></li>
+            <li><a href="#products" class="menu-drawer__link" data-close-drawer><span class="en">Online Shop</span><span class="ja">通販・地方発送</span><img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="menu-drawer__hover-icon" /></a></li>
+            <li><a href="#oshizushi" class="menu-drawer__link" data-close-drawer><span class="en">Oshizushi</span><span class="ja">相模名物 押し寿司</span><img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="menu-drawer__hover-icon" /></a></li>
+            <li><a href="#blog" class="menu-drawer__link" data-close-drawer><span class="en">Journal</span><span class="ja">潮見だより</span><img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="menu-drawer__hover-icon" /></a></li>
+            <li><a href="#access" class="menu-drawer__link" data-close-drawer><span class="en">Access</span><span class="ja">店舗案内・アクセス</span><img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="menu-drawer__hover-icon" /></a></li>
+          </ul>
+        </nav>
+        <div class="menu-drawer__footer">
+          <div class="menu-drawer__tel">
+            <span class="menu-drawer__tel-label">ご予約・お持ち帰り注文</span>
+            <a href="tel:0465284134" class="menu-drawer__tel-num">0465-28-4134</a>
+          </div>
+          <div class="menu-drawer__actions">
+            <button type="button" class="drawer-mini-btn" id="openMenuModalFromDrawer">お品書きを見る</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Page Content (Scrolls over the fixed bottom curtain photo) -->
+  <main class="page-surface" id="top">
+
+    <!-- ======================== HERO + ABOUT (Washi Cream & Seigaiha Canvas) ======================== -->
+    <div class="washi-canvas">
+      <!-- HERO SECTION -->
+      <section class="hero" aria-label="メインビジュアル">
+        <div class="hero__stage">
+          <!-- Scalloped Cloud SVG ClipPath Definition -->
+          <svg class="svg-defs" width="0" height="0" aria-hidden="true">
+            <defs>
+              <clipPath id="cloudClip" clipPathUnits="objectBoundingBox">
+                <path d="M 0.50,0.03 C 0.61,0.03 0.69,0.10 0.72,0.18 C 0.83,0.16 0.96,0.23 0.98,0.38 C 1.00,0.50 0.99,0.66 0.96,0.77 C 0.93,0.89 0.82,0.97 0.70,0.93 C 0.62,0.86 0.56,0.83 0.50,0.83 C 0.44,0.83 0.38,0.86 0.30,0.93 C 0.18,0.97 0.07,0.89 0.04,0.77 C 0.01,0.66 0.00,0.50 0.02,0.38 C 0.04,0.23 0.17,0.16 0.28,0.18 C 0.31,0.10 0.39,0.03 0.50,0.03 Z" />
+              </clipPath>
+            </defs>
+          </svg>
+
+          <div class="hero-cloud">
+            <!-- Clipped Slider Container -->
+            <div class="hero-cloud__slider" id="heroSlider">
+              <figure class="hero-cloud__slide is-active" data-caption="相模湾 特上地魚にぎり">
+                <img src="assets/sliced/hero_nigiri_main.jpg" alt="相模湾の特上地魚にぎり（金目鯛・鮪・甘海老・うに・穴子）" />
+              </figure>
+              <figure class="hero-cloud__slide" data-caption="小田原名物 金目鯛と鯵の棒寿司">
+                <img src="assets/sliced/dish_oshizushi_slate.jpg" alt="小田原名物 金目鯛と真鯵の棒寿司盛り合わせ" />
+              </figure>
+              <figure class="hero-cloud__slide" data-caption="旬の漬け鮪といくら軍艦・炙り金目鯛">
+                <img src="assets/sliced/dish_seasonal_nigiri.jpg" alt="旬の漬け鮪・いくら軍艦・炙り金目鯛のにぎり盛り合わせ" />
+              </figure>
+            </div>
+
+            <!-- Double Vermilion + Navy Scalloped Cloud Frame SVG -->
+            <svg class="hero-cloud__frame" viewBox="0 0 1000 720" preserveAspectRatio="none" aria-hidden="true">
+              <path class="cloud-stroke-vermilion"
+                d="M 500,22 C 610,22 690,72 720,130 C 830,115 960,166 980,274 C 1000,360 990,475 960,554 C 930,641 820,698 700,670 C 620,619 560,598 500,598 C 440,598 380,619 300,670 C 180,698 70,641 40,554 C 10,475 0,360 20,274 C 40,166 170,115 280,130 C 310,72 390,22 500,22 Z" />
+              <path class="cloud-stroke-white"
+                d="M 500,22 C 610,22 690,72 720,130 C 830,115 960,166 980,274 C 1000,360 990,475 960,554 C 930,641 820,698 700,670 C 620,619 560,598 500,598 C 440,598 380,619 300,670 C 180,698 70,641 40,554 C 10,475 0,360 20,274 C 40,166 170,115 280,130 C 310,72 390,22 500,22 Z" />
+              <path class="cloud-stroke-navy"
+                d="M 500,22 C 610,22 690,72 720,130 C 830,115 960,166 980,274 C 1000,360 990,475 960,554 C 930,641 820,698 700,670 C 620,619 560,598 500,598 C 440,598 380,619 300,670 C 180,698 70,641 40,554 C 10,475 0,360 20,274 C 40,166 170,115 280,130 C 310,72 390,22 500,22 Z" />
+            </svg>
+          </div>
+
+          <!-- Subtle Hero Slide Controls & Caption -->
+          <div class="hero-meta">
+            <span class="hero-meta__caption" id="heroCaption">相模湾 特上地魚にぎり</span>
+            <div class="hero-meta__dots" id="heroDots" role="tablist" aria-label="メイン写真切替">
+              <button type="button" class="hero-dot is-active" data-slide="0" aria-label="1枚目"></button>
+              <button type="button" class="hero-dot" data-slide="1" aria-label="2枚目"></button>
+              <button type="button" class="hero-dot" data-slide="2" aria-label="3枚目"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section class="about" id="about" aria-labelledby="aboutTitle">
+        <div class="about__illust-wrap reveal-up">
+          <img src="assets/sliced/about_kinmedai_illust.png" alt="黒石皿の金目鯛姿押し寿司と赤いお箸のイラスト" class="about__illust" />
+        </div>
+
+        <div class="about__vertical-stage">
+          <div class="about__heading-col reveal-stagger">
+            <span class="about__en-label">About</span>
+            <h1 class="about__title" id="aboutTitle">潮の香りを、<br />ひと口に握る。</h1>
+          </div>
+
+          <div class="about__prose" id="aboutProse">
+            <p class="about__line">職人が木枠で締める押し寿司を</p>
+            <p class="about__line">食べたことはありますか？</p>
+            <p class="about__line">港町の朝を思い出す味を</p>
+            <p class="about__line">覚えていますか？</p>
+            <p class="about__line">潮見寿司では</p>
+            <p class="about__line">小田原港に揚がる金目鯛や</p>
+            <p class="about__line">真鯵の棒寿司、赤酢のにぎりなど</p>
+            <p class="about__line">懐かしい相模の郷土寿司を</p>
+            <p class="about__line">一貫ずつ手で結んでいます。</p>
+            <p class="about__line">お寿司を囲んで笑い合う時間が</p>
+            <p class="about__line">いつまでも続きますように。</p>
+          </div>
+        </div>
+
+        <!-- Two Full-Body Transparent Chef Cutouts Overlapping Bottom Navy Border -->
+        <div class="about__chefs">
+          <figure class="about__chef about__chef--left reveal-chef">
+            <img src="assets/sliced/chef_young_cutout.png" alt="笑顔の若手職人" />
+          </figure>
+          <figure class="about__chef about__chef--right reveal-chef">
+            <img src="assets/sliced/chef_master_cutout.png" alt="腕を組んで微笑む潮見寿司の大将" />
+          </figure>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================== NEWS SECTION ======================== -->
+    <section class="editorial-band news-section" id="news" aria-labelledby="newsTitle">
+      <div class="editorial-frame">
+        <div class="news-layout">
+          <div class="news-head reveal-up">
+            <span class="section-en-tag">News</span>
+            <h2 class="section-ja-vertical" id="newsTitle">お知らせ</h2>
+          </div>
+
+          <div class="news-body">
+            <ul class="news-list">
+              <li class="news-item reveal-up">
+                <a href="#products" class="news-item__link">
+                  <time class="news-item__date">2026.11.18</time>
+                  <span class="news-item__cat">地方発送</span>
+                  <span class="news-item__title">年末年始の地方発送・おせち押し寿司のご予約〆切について</span>
+                </a>
+              </li>
+              <li class="news-item reveal-up">
+                <a href="#oshizushi" class="news-item__link">
+                  <time class="news-item__date">2026.11.04</time>
+                  <span class="news-item__cat">旬の入荷</span>
+                  <span class="news-item__title">相模湾の寒金目鯛・真鯵が最盛期を迎えました。炙り棒寿司も開始します</span>
+                </a>
+              </li>
+              <li class="news-item reveal-up">
+                <a href="#access" class="news-item__link">
+                  <time class="news-item__date">2026.10.22</time>
+                  <span class="news-item__cat">営業時間</span>
+                  <span class="news-item__title">11月の定休日およびお持ち帰り折詰の事前電話予約のご案内</span>
+                </a>
+              </li>
+              <li class="news-item reveal-up">
+                <a href="#blog" class="news-item__link">
+                  <time class="news-item__date">2026.10.05</time>
+                  <span class="news-item__cat">メディア</span>
+                  <span class="news-item__title">雑誌『湘南・小田原 味めぐり』に「相模三種押し寿司」が掲載されました</span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="news-cta-wrap reveal-up">
+              <button type="button" class="oval-cta" data-open-modal="news">
+                <span class="oval-cta__label">お知らせ一覧へ</span>
+                <span class="oval-cta__arrow" aria-hidden="true">▶</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== TRANSITION MARQUEE 1 ======================== -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-phrase">朝獲れの相模地魚</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+          <span class="marquee-phrase">木箱に詰めた老舗の味</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+          <span class="marquee-phrase">手仕事で結ぶ、港町の寿司</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+          <span class="marquee-phrase">小田原名物 潮見寿司</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-phrase">朝獲れの相模地魚</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+          <span class="marquee-phrase">木箱に詰めた老舗の味</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+          <span class="marquee-phrase">手仕事で結ぶ、港町の寿司</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+          <span class="marquee-phrase">小田原名物 潮見寿司</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================== PRODUCTS SECTION (Vermilion Backdrop) ======================== -->
+    <section class="products-section" id="products" aria-label="お取り寄せ・相模名物">
+      <!-- Diagonal Crest Watermark Layer -->
+      <div class="products-watermark" aria-hidden="true"></div>
+
+      <div class="products-inner">
+        <!-- Block 1: Online Shop -->
+        <div class="product-row reveal-up">
+          <div class="product-carousel" data-carousel="shop">
+            <div class="product-carousel__frame">
+              <div class="product-carousel__slide is-active">
+                <img src="assets/sliced/product_giftbox.jpg" alt="檜の木箱入り 相模三種押し寿司ギフトセット" />
+              </div>
+              <div class="product-carousel__slide">
+                <img src="assets/sliced/dish_oshizushi_slate.jpg" alt="金目鯛と真鯵の棒寿司 笹の葉仕立て" />
+              </div>
+              <div class="product-carousel__slide">
+                <img src="assets/sliced/hero_nigiri_main.jpg" alt="相模湾特上にぎり 折詰イメージ" />
+              </div>
+            </div>
+            <!-- SVG drawCircle Progress Pagination -->
+            <div class="circle-pagination" role="tablist" aria-label="通販商品スライド">
+              <button type="button" class="circle-dot is-active" data-index="0" aria-label="商品1">
+                <svg viewBox="0 0 28 28"><circle class="ring-track" cx="14" cy="14" r="11"></circle><circle class="ring-progress" cx="14" cy="14" r="11"></circle></svg>
+                <span class="core"></span>
+              </button>
+              <button type="button" class="circle-dot" data-index="1" aria-label="商品2">
+                <svg viewBox="0 0 28 28"><circle class="ring-track" cx="14" cy="14" r="11"></circle><circle class="ring-progress" cx="14" cy="14" r="11"></circle></svg>
+                <span class="core"></span>
+              </button>
+              <button type="button" class="circle-dot" data-index="2" aria-label="商品3">
+                <svg viewBox="0 0 28 28"><circle class="ring-track" cx="14" cy="14" r="11"></circle><circle class="ring-progress" cx="14" cy="14" r="11"></circle></svg>
+                <span class="core"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="product-copy">
+            <div class="product-copy__vertical">
+              <span class="product-copy__en">Online Shop</span>
+              <h2 class="product-copy__title">相模の恵みを、<br />遠くの食卓へ。</h2>
+            </div>
+            <p class="product-copy__desc">
+              一度口にすると忘れられない小田原・相模湾の味を、檜の木箱に詰めて全国へお届けします。大切な方への贈り物からご家族の団らんまで、食卓を華やかに彩ります。
+            </p>
+            <button type="button" class="oval-cta oval-cta--white" data-open-modal="shop">
+              <span class="oval-cta__label">通販サイトへ</span>
+              <span class="oval-cta__arrow" aria-hidden="true">▶</span>
+            </button>
+          </div>
+        </div>
+
+        <hr class="products-divider" />
+
+        <!-- Block 2: Specialty Oshizushi (Reversed Layout) -->
+        <div class="product-row product-row--reverse reveal-up" id="oshizushi">
+          <div class="product-carousel" data-carousel="specialty">
+            <div class="product-carousel__frame">
+              <div class="product-carousel__slide is-active">
+                <img src="assets/sliced/dish_oshizushi_slate.jpg" alt="金目鯛姿押し寿司と真鯵棒寿司" />
+              </div>
+              <div class="product-carousel__slide">
+                <img src="assets/sliced/dish_seasonal_nigiri.jpg" alt="旬の地魚にぎりといくら軍艦" />
+              </div>
+              <div class="product-carousel__slide">
+                <img src="assets/sliced/product_giftbox.jpg" alt="お持ち帰り用 木箱三種押し寿司" />
+              </div>
+            </div>
+            <div class="circle-pagination" role="tablist" aria-label="名物押し寿司スライド">
+              <button type="button" class="circle-dot is-active" data-index="0" aria-label="名物1">
+                <svg viewBox="0 0 28 28"><circle class="ring-track" cx="14" cy="14" r="11"></circle><circle class="ring-progress" cx="14" cy="14" r="11"></circle></svg>
+                <span class="core"></span>
+              </button>
+              <button type="button" class="circle-dot" data-index="1" aria-label="名物2">
+                <svg viewBox="0 0 28 28"><circle class="ring-track" cx="14" cy="14" r="11"></circle><circle class="ring-progress" cx="14" cy="14" r="11"></circle></svg>
+                <span class="core"></span>
+              </button>
+              <button type="button" class="circle-dot" data-index="2" aria-label="名物3">
+                <svg viewBox="0 0 28 28"><circle class="ring-track" cx="14" cy="14" r="11"></circle><circle class="ring-progress" cx="14" cy="14" r="11"></circle></svg>
+                <span class="core"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="product-copy">
+            <div class="product-copy__vertical">
+              <span class="product-copy__en">Specialty</span>
+              <h2 class="product-copy__title">代々受け継ぐ、<br />木枠の押し寿司。</h2>
+            </div>
+            <p class="product-copy__desc">
+              毎朝、小田原漁港で目利きした金目鯛と真鯵を、特製の柑橘酢と昆布で丁寧に締め、代々使い込む檜の木枠で押し上げます。噛むほどに広がるシャリと魚の旨味をご堪能ください。
+            </p>
+            <button type="button" class="oval-cta oval-cta--white" data-open-modal="menu">
+              <span class="oval-cta__label">名物押し寿司を見る</span>
+              <span class="oval-cta__arrow" aria-hidden="true">▶</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dual Elliptical Ring Banners: Menu & Take Out -->
+        <div class="dual-oval-row reveal-up">
+          <button type="button" class="dual-oval-banner" data-open-modal="menu">
+            <span class="dual-oval-banner__en">Menu</span>
+            <span class="dual-oval-banner__ja">お品書き</span>
+            <span class="dual-oval-banner__arrow" aria-hidden="true">▶</span>
+          </button>
+          <button type="button" class="dual-oval-banner" data-open-modal="takeout">
+            <span class="dual-oval-banner__en">Take Out</span>
+            <span class="dual-oval-banner__ja">お持ち帰り</span>
+            <span class="dual-oval-banner__arrow" aria-hidden="true">▶</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== WIDE KITCHEN PHOTO ======================== -->
+    <section class="kitchen-banner" aria-label="店内の様子">
+      <div class="kitchen-banner__media reveal-up">
+        <img src="assets/sliced/counter_kitchen_wide.jpg" alt="白木カウンターで握る潮見寿司の職人たち" />
+      </div>
+    </section>
+
+    <!-- ======================== TRANSITION MARQUEE 2 ======================== -->
+    <div class="marquee-band marquee-band--second" aria-hidden="true">
+      <div class="marquee-track marquee-track--reverse">
+        <div class="marquee-group">
+          <span class="marquee-phrase">お持ち帰り折詰 承ります</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+          <span class="marquee-phrase">全国クール便で地方発送</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+          <span class="marquee-phrase">小田原駅東口より徒歩二分</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+          <span class="marquee-phrase">白木カウンターで味わう旬</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-phrase">お持ち帰り折詰 承ります</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+          <span class="marquee-phrase">全国クール便で地方発送</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+          <span class="marquee-phrase">小田原駅東口より徒歩二分</span>
+          <img src="assets/sliced/deco_ebi_shrimp.png" alt="" class="marquee-fish marquee-fish--alt" />
+          <span class="marquee-phrase">白木カウンターで味わう旬</span>
+          <img src="assets/sliced/deco_tai_fish.png" alt="" class="marquee-fish" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================== BLOG / JOURNAL + OVERLAPPING CHIRASHI CUTOUT ======================== -->
+    <section class="editorial-band blog-section" id="blog" aria-labelledby="blogTitle">
+      <!-- Overlapping Top-Down Circular Chirashi Bowl Cutout -->
+      <figure class="chirashi-overlap reveal-bowl">
+        <img src="assets/sliced/chirashi_bowl_cutout.png" alt="華やかな海鮮ちらし丸桶（透過切り抜き）" />
+      </figure>
+
+      <div class="editorial-frame">
+        <div class="blog-header reveal-up">
+          <span class="section-en-tag">Journal</span>
+          <h2 class="section-ja-vertical" id="blogTitle">潮見だより</h2>
+        </div>
+
+        <!-- Pickup 2 Cards -->
+        <div class="blog-pickup">
+          <article class="blog-card reveal-up">
+            <div class="blog-card__thumb">
+              <img src="assets/sliced/dish_seasonal_nigiri.jpg" alt="冬の相模湾 寒金目鯛と炙りカマス" />
+            </div>
+            <div class="blog-card__meta">
+              <time class="blog-card__date">2026.11.12</time>
+              <span class="blog-card__tag">仕入れ日記</span>
+            </div>
+            <h3 class="blog-card__title">小田原早川漁港の朝競り。今朝の一番は脂の乗った寒金目鯛</h3>
+          </article>
+
+          <article class="blog-card reveal-up">
+            <div class="blog-card__thumb">
+              <img src="assets/sliced/product_giftbox.jpg" alt="檜の木箱と笹の葉の包み" />
+            </div>
+            <div class="blog-card__meta">
+              <time class="blog-card__date">2026.10.28</time>
+              <span class="blog-card__tag">手仕事</span>
+            </div>
+            <h3 class="blog-card__title">なぜ押し寿司は翌日まで美味しいのか。柑橘酢と木枠のひみつ</h3>
+          </article>
+        </div>
+
+        <!-- 3-Row Hairline Journal List -->
+        <ul class="blog-grid-list">
+          <li class="blog-grid-item reveal-up">
+            <time>2026.10.14</time>
+            <span class="tag">お店の出来事</span>
+            <p>秋の行楽シーズン、箱根・小田原散策のお供に「鯵の棒寿司」が人気です</p>
+          </li>
+          <li class="blog-grid-item reveal-up">
+            <time>2026.09.29</time>
+            <span class="tag">仕入れ日記</span>
+            <p>新米の季節到来。赤酢の配合を秋仕様へ少しだけ柔らかく仕立て直しました</p>
+          </li>
+          <li class="blog-grid-item reveal-up">
+            <time>2026.09.10</time>
+            <span class="tag">手仕事</span>
+            <p>三代目見習いの修業日誌：玉子焼きの焼き色と出汁の塩梅を掴むまで</p>
+          </li>
+        </ul>
+
+        <div class="blog-cta-wrap reveal-up">
+          <button type="button" class="oval-cta" data-open-modal="journal">
+            <span class="oval-cta__label">潮見だより一覧へ</span>
+            <span class="oval-cta__arrow" aria-hidden="true">▶</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ACCESS SECTION ======================== -->
+    <section class="editorial-band access-section" id="access" aria-labelledby="accessTitle">
+      <div class="editorial-frame access-frame">
+        <div class="access-grid">
+          <!-- Left: Stylized Odawara Map + Delivery Chef Cutout Overlapping Navy Footer -->
+          <div class="access-left">
+            <div class="access-map reveal-up" role="img" aria-label="JR小田原駅東口から徒歩2分、潮見寿司の周辺案内図">
+              <svg viewBox="0 0 420 340" class="access-map__svg">
+                <rect width="420" height="340" fill="#0f2538" />
+                <!-- Subtle grid roads -->
+                <g stroke="#214666" stroke-width="2" fill="none">
+                  <path d="M0 92 H420" />
+                  <path d="M0 218 H420" />
+                  <path d="M126 0 V340" />
+                  <path d="M276 0 V340" />
+                </g>
+                <!-- Main Station Avenue -->
+                <path d="M0 155 H420" stroke="#36658c" stroke-width="10" fill="none" />
+                <path d="M198 0 V340" stroke="#36658c" stroke-width="8" fill="none" />
+                <!-- Railway line -->
+                <path d="M36 0 V340" stroke="#e7e3d2" stroke-width="4" stroke-dasharray="10 8" opacity="0.5" />
+                <!-- Station Badge -->
+                <rect x="52" y="134" width="112" height="38" rx="6" fill="#0b446f" stroke="#e7e3d2" stroke-width="1.5" />
+                <text x="108" y="158" fill="#ffffff" font-size="13" text-anchor="middle" font-family="'Shippori Antique', serif">JR小田原駅 東口</text>
+                <!-- Walking path -->
+                <path d="M164 155 H276 V218" stroke="#dd8e8b" stroke-width="3" stroke-dasharray="6 5" fill="none" />
+                <!-- Shop Pin -->
+                <circle cx="276" cy="218" r="22" fill="#a2332f" opacity="0.28" />
+                <circle cx="276" cy="218" r="11" fill="#a2332f" stroke="#ffffff" stroke-width="2.5" />
+                <rect x="218" y="242" width="116" height="34" rx="17" fill="#a2332f" />
+                <text x="276" y="264" fill="#ffffff" font-size="13" text-anchor="middle" font-family="'Shippori Antique', serif">潮見寿司 本店</text>
+                <!-- Castle landmark -->
+                <text x="330" y="76" fill="#9bb8cf" font-size="11" font-family="'Shippori Antique', serif">小田原城址公園 方面 →</text>
+                <text x="242" y="138" fill="#e7e3d2" font-size="11" font-family="'Shippori Antique', serif">徒歩 2分</text>
+              </svg>
+            </div>
+
+            <!-- Transparent Delivery Chef Cutout Overlapping Navy Footer -->
+            <figure class="access-chef-cutout reveal-chef">
+              <img src="assets/sliced/chef_okamochi_cutout.png" alt="おかもちを持って微笑む潮見寿司の職人" />
+            </figure>
+          </div>
+
+          <!-- Right: Structured Shop Info Table + Oval Caption + Large Phone Number -->
+          <div class="access-right reveal-up">
+            <h2 class="sr-only" id="accessTitle">店舗案内・アクセス</h2>
+            <dl class="access-table">
+              <div class="access-table__row">
+                <dt>住　所</dt>
+                <dd>
+                  〒250-0011<br />
+                  神奈川県小田原市栄町2丁目8-14
+                  <span class="access-map-tag">google map ↗</span>
+                </dd>
+              </div>
+              <div class="access-table__row">
+                <dt>アクセス</dt>
+                <dd>JR東海道線・新幹線「小田原駅」東口より徒歩2分</dd>
+              </div>
+              <div class="access-table__row">
+                <dt>営業時間</dt>
+                <dd>
+                  10:30〜19:30 ／ 店内飲食 11:30〜15:00・17:00〜20:30<br />
+                  <small>※シャリがなくなり次第終了となります<br />※お持ち帰り・地方発送受付は19:30まで</small>
+                </dd>
+              </div>
+              <div class="access-table__row">
+                <dt>定休日</dt>
+                <dd>水曜日（祝日の場合は翌木曜休）</dd>
+              </div>
+              <div class="access-table__row">
+                <dt>駐車場</dt>
+                <dd>店舗裏 2台（満車時は近隣提携駐車場あり）</dd>
+              </div>
+              <div class="access-table__row">
+                <dt>席　数</dt>
+                <dd>白木カウンター 8席・お座敷 10名様</dd>
+              </div>
+              <div class="access-table__row">
+                <dt>決　済</dt>
+                <dd>現金・クレジットカード・交通系IC・PayPay 利用可</dd>
+              </div>
+            </dl>
+
+            <div class="access-phone-block">
+              <span class="access-phone-oval">ご注文やご相談はこちら</span>
+              <a href="tel:0465284134" class="access-phone-number">0465-28-4134</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== NAVY FOOTER ======================== -->
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__brand">
+          <img src="assets/sliced/logo_vertical.png" alt="相模名物 潮見寿司" class="site-footer__logo" />
+        </div>
+
+        <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+          <a href="#top">トップ</a>
+          <a href="#about">潮見寿司について</a>
+          <a href="#news">お知らせ</a>
+          <a href="#products">通販サイト</a>
+          <a href="#oshizushi">名物押し寿司</a>
+          <a href="#blog">潮見だより</a>
+          <a href="#access">店舗案内</a>
+        </nav>
+
+        <div class="site-footer__meta">
+          <p class="site-footer__addr">〒250-0011 神奈川県小田原市栄町2-8-14<br />TEL 0465-28-4134</p>
+          <p class="site-footer__copy">&copy; 2026 SHIOMI ZUSHI Odawara. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Transparent Bottom Curtain-Reveal Window (Scroll to bottom to unveil fixed counter photo) -->
+  <div class="curtain-window" aria-label="店内カウンター風景">
+    <div class="curtain-window__hint">
+      <span>相模湾の旬を、目の前で。</span>
+    </div>
+  </div>
+
+  <!-- ======================== INTERACTIVE INFO / MENU / SHOP MODAL ======================== -->
+  <div class="info-modal" id="infoModal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="info-modal__backdrop" data-close-modal></div>
+    <div class="info-modal__box">
+      <button type="button" class="info-modal__close" data-close-modal aria-label="閉じる">×</button>
+      <div id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ======================== STEP 2 SLICED ASSETS INSPECTOR MODAL ======================== -->
+  <div class="info-modal" id="assetsModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="assetsModalTitle">
+    <div class="info-modal__backdrop" data-close-assets></div>
+    <div class="info-modal__box info-modal__box--wide">
+      <button type="button" class="info-modal__close" data-close-assets aria-label="閉じる">×</button>
+      <div class="assets-inspector">
+        <span class="assets-inspector__tag">STEP 2 — SLICED &amp; TRANSPARENT ASSETS</span>
+        <h2 class="assets-inspector__title" id="assetsModalTitle">デザインカンプから切り分け・透過処理した構成素材</h2>
+        <p class="assets-inspector__desc">
+          NanoBanana3で生成した全体デザインカンプ（Comp 1〜3）から、人物カットアウト・縦書き筆文字ロゴ・手描きイラスト・海鮮ちらし丸桶・寿司写真などを要素ごとに切り出し、透過PNG化して組み合わせています。
+        </p>
+        <div class="assets-grid">
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/logo_vertical.png" alt="縦書き筆文字ロゴ" /><figcaption>logo_vertical.png（透過ロゴ）</figcaption></figure>
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/about_kinmedai_illust.png" alt="金目鯛押し寿司イラスト" /><figcaption>about_kinmedai_illust.png（透過装飾）</figcaption></figure>
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/chef_young_cutout.png" alt="若手職人カットアウト" /><figcaption>chef_young_cutout.png（透過人物）</figcaption></figure>
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/chef_master_cutout.png" alt="大将カットアウト" /><figcaption>chef_master_cutout.png（透過人物）</figcaption></figure>
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/chef_okamochi_cutout.png" alt="おかもち職人カットアウト" /><figcaption>chef_okamochi_cutout.png（透過人物）</figcaption></figure>
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/chirashi_bowl_cutout.png" alt="海鮮ちらし丸桶カットアウト" /><figcaption>chirashi_bowl_cutout.png（透過料理）</figcaption></figure>
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/deco_tai_fish.png" alt="手描き真鯛イラスト" /><figcaption>deco_tai_fish.png（透過マーキー装飾）</figcaption></figure>
+          <figure class="asset-card asset-card--checker"><img src="assets/sliced/deco_ebi_shrimp.png" alt="手描き車海老イラスト" /><figcaption>deco_ebi_shrimp.png（透過ヘッダー装飾）</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/main.js" type="module"></script>
+</body>
+</html>

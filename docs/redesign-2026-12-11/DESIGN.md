@@ -40,7 +40,7 @@
 - 縦書きコピー（右側、白帯3列、長さと開始位置をずらす）: 「ホームページだけ、じゃない。」「チラシだけ、じゃない。」「ぜんぶ同じ顔で。」スマホでは下段へ移し読める大きさにする。
 - カード3枚構成: 。**中央は常にホームページで、最も大きく・最前面**。チラシは左上、SNS投稿バナーは右下に対角配置し、ホームページの背面に重ねる（重なりOK）。各カードの面積の半分以上が見えること（ほぼ隠れる状態にしない）。
 - ラベル: 各カードにピル型ラベル。**「チラシ」ラベルはチラシ画像の外・上側に配置**（画像に重ねない、ホームページにも隠れない）。「ホームページ」ラベルはオレンジ、「SNS投稿バナー」は濃紺。
-- 複数パターン切り替え: カフェ（MADOBA COFFEE & BAKE）→ 歯科（青葉デンタルクリニック）→ ジム（LIFT BASE AOYAMA）の3業種セットが **4.8秒ごとにセットごと入れ替わる**。各セットはその店のデザインで3点が揃っていること。パターン名ラベル（例: カフェ / MADOBA COFFEE & BAKE）をステージ下に表示。
+- 複数パターン切り替え: 現行シシノテ掲載デモから厳選した3業種セット — カフェ（KŌRO TOKYO）→ 歯科（CLAIRE AOYAMA クレール青山歯科）→ ジム（NOCT TOKYO）が **4.8秒ごとにセットごと入れ替わる**（手動切替ドットボタンあり）。各セットはその店のデザインで3点（HP・A4チラシ・SNS投稿バナー）が揃っていること。パターン名ラベル（例: カフェ / KŌRO TOKYO（架空サンプル））をステージ下に表示。（※2026-12-11 ユーザー指示により旧4デモから現行掲載デモへ全面入れ替え）
 - 価格バブル: 見出し直下に白い雲型バブル3つが少し重なって横並び（ライト 59,800円／集客・MEOスタンダード 98,000円／制作料金に原稿・写真補正込み）。数字は大きく、左上肩に小さなカラードット。「表示価格は税込です。」注記。
 - CTA: 「30分の無料相談」ピル＋「制作サンプルを見る」テキストリンク。
 
@@ -72,20 +72,28 @@
 - 補助金セット: 小規模事業者持続化補助金対応（HP＋チラシ、採択時自己負担34,600円〜、審査あり・HP単独不可・先払い後入金）。「実質負担0」訴求は使わない。
 - Wix表記: マーケティング文言で前面に出さない。価格近くの小さな実費注釈のみ（公開後はWix有料プラン月1,000〜1,500円程度と独自ドメイン実費が別途、お店から直接支払い）。
 
-## 8. 素材
+## 8. 素材（2026-12-11 更新）
 
-`mockup/assets/` に同梱:
-- `shishinote-logo-full.png`（既存ロゴ・無加工）
-- カフェ: `cafe-fv.png`（ホームページ）、`flyer_a4.png`（チラシ）、`instagram_1.png`（SNS）、`madoba-mobile.png`
-- 歯科: `clinic-fv.png`、`clinic-flyer.png`、`clinic-social.png`（チラシ/SNSは今回新規作成）
-- ジム: `fitness-fv.png`、`fitness-flyer.png`、`fitness-social.png`（同上）
-- `derma-fv.png`（皮膚科、サンプルスライダー用）
-- デモ店名は MADOBA 等の架空サンプルである旨をバッジ等で明示する。チラシ内のQRは空の掲載枠のため、実案件・公開時は実QRへの差し替えが必要。
+本番用素材（`assets/redesign/` および `assets/portfolio/`）:
+- `assets/redesign/shishinote-logo-full.png`（既存ロゴ・無加工）
+- FV 3業種セット（現行シシノテ掲載デモに統一）:
+  - カフェ（KŌRO TOKYO）: `assets/portfolio/koro-tokyo-fv.jpg`（HP）、`assets/redesign/koro-flyer.png`（チラシ）、`assets/redesign/koro-social.png`（SNS）
+  - 歯科（CLAIRE AOYAMA クレール青山歯科）: `assets/portfolio/claire-aoyama-fv.jpg`（HP）、`assets/redesign/claire-flyer.png`（チラシ）、`assets/redesign/claire-social.png`（SNS）
+  - ジム（NOCT TOKYO）: `assets/portfolio/noct-tokyo-fv.jpg`（HP）、`assets/redesign/noct-flyer.png`（チラシ）、`assets/redesign/noct-social.png`（SNS）
+- サンプルイメージ（WORK SAMPLES）スライダー掲載の現行デモ8サイト（`assets/portfolio/*-fv.jpg` ＋ `demos/*/` 実リンク）:
+  - KŌRO TOKYO / CLAIRE AOYAMA DENTAL / NOCT TOKYO / FROM CANELÉ STUDIO / KotoHa（コトハ）鎌倉 / 相模名物 潮見寿司 / こもれびファミリークリニック / LUMIÈRE CLINIC GINZA
+- プロセスセクション（PROCESS）透過PNGイラスト3点（NanoBanana3生成・外周フラッドフィル透過処理済み）:
+  - `assets/redesign/step-01-consult-transparent.png` / `step-02-design-transparent.png` / `step-03-launch-transparent.png`
+- デモ店名はすべて架空サンプルである旨をバッジ等で明示する。チラシ内のQRはサンプル掲載枠のため、実案件・公開時は実QRへの差し替えが必要。
 
-## 9. 実装時の引き継ぎ注意
+## 9. 実装時の引き継ぎ注意・更新履歴
 
-- 本番サイトは現行 `index.html` / `sections.jsx` / `sections2.jsx` / `components.jsx`（コピーが重複しているので同期必須）、`pricing.html` 等。モックアップは単体HTMLのため、本番実装では既存構成へ移植すること。
-- トップページの料金はFVバブル＋サービス概要タブで見せ、詳細は料金ページへ分離する従来方針と整合を取ること。
-- 連携サービス帯（UPARIA風カルーセル）、Before-After写真補正、制作実績デモ、無料相談（現状診断つき）は現行の強みとして残す想定。写真補正は「スマホ写真が主役」ではなく「写真のトーンを揃える仕事」の証拠として配置する。
+- 本番トップページ（`index.html` / `redesign.css` / `redesign.js`）は SEO・AIO 対策のため旧 React + Babel ランタイム描画を廃止し、完全静的セマンティック HTML へ移行。JSON-LD（`WebSite` / `ProfessionalService` / `OfferCatalog` / `FAQPage` / `HowTo`）および `llms.txt` / `robots.txt` / `sitemap.xml` を整備。
+- トップページの料金はFVバブル＋サービス概要タブで見せ、詳細は料金ページ（`pricing.html`）へ分離する従来方針と整合を取る。
+- 連携サービス帯（ツールループ帯）、制作実績デモ（現行掲載デモ群）、無料相談（現状診断つき・`/api/contact` 連携）を維持。
+- **2026-12-11 ユーザー指示による変更**:
+  - FV およびサンプルイメージに選定していた旧デモ（MADOBA / 青葉デンタル / つむぎ皮膚科 / LIFT BASE AOYAMA）をすべて廃止し、現行シシノテ掲載デモ（KŌRO TOKYO / CLAIRE AOYAMA DENTAL / NOCT TOKYO 等）へ全面入れ替え。
+  - **写真のトーン変更（Before / After 写真補正）コンテンツはトップページから完全削除**。
+  - 「モーション停止」ボタンは本文・見出しに重ならないよう FV ステージ右下（`.hero-showcase` 内）へ配置。PC 表示時は左スティッキーナビがあるため下部固定ドックを非表示とし、モバイル・タブレットのみ表示。
 - 業種別LP・特商法ページ（terms.html）・サンクスページは既存維持。
 - 公開前に、価格・補助金条件・Wix実費注記の最新確認と、スマホ実機でのモーション・固定ボタン重なりの確認を行うこと。

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>カヌレ専門店「FROM CANELÉ STUDIO」｜代々木上原の焼きたてカヌレ</title>
+    <meta
+      name="description"
+      content="「大切なあの人に届けたい」ちょっと特別な焼きたてカヌレのお店、FROM CANELÉ STUDIO（代々木上原）。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+      <link rel="icon" type="image/png" href="../../assets/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  </head>
+  <body>
+    <!-- Subtle Paper Grain Texture Overlay -->
+    <div class="bg_noise" aria-hidden="true"></div>
+
+    <!-- Pulse Loading Overlay (nougatshop.jp style) -->
+    <div class="loading_area" id="loading-area" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+
+    <!-- =====================================================
+         Fixed Header: Sliced Transparent Logo + Online Shop Pill + Menu Toggle
+         ===================================================== -->
+    <header>
+      <a href="#top" class="main_logo fadeinuphome1" id="main-logo" aria-label="FROM CANELÉ STUDIO ホーム">
+        <img src="./assets/sliced/logo-from-canele.png" alt="FROM CANELÉ STUDIO" />
+      </a>
+
+      <button type="button" class="onlineshop_btn js-open-shop" aria-label="online shop">
+        <span>online shop</span>
+      </button>
+
+      <button type="button" class="menu_toggle fadeinuphome2" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Full-Screen Peach Menu Drawer -->
+    <nav class="menu_openarea" id="menu-drawer" aria-label="フルスクリーンメニュー">
+      <div class="menu_inner">
+        <a href="#top" class="menu_hometop js-menu-link">FROM CANELÉ STUDIO</a>
+        <ul class="menu_list">
+          <li><a href="#lineup" class="js-menu-link">lineup <span>カヌレの種類</span></a></li>
+          <li><a href="#member" class="js-menu-link">director <span>パティシエ紹介</span></a></li>
+          <li><a href="#access" class="js-menu-link">access <span>店舗情報</span></a></li>
+          <li><a href="#information" class="js-menu-link">information <span>おしらせ</span></a></li>
+          <li><button type="button" class="menu_btn_link js-open-shop js-menu-link">online shop <span>オンラインショップ</span></button></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- =====================================================
+         Fixed Hero Stage (Oval Pill Slider + 2-Axis Floating Bird + Hero News)
+         ===================================================== -->
+    <div class="home_mainimg_area_all fadeinuphome2" id="hero-fixed">
+      <div class="home_mainimg_area" id="hero-fade-target">
+        <div class="home_mainimg">
+          <div class="hero_slide is-active">
+            <img src="./assets/sliced/hero-canele-coffee.jpg" alt="焼きたてカヌレ3種とブラックコーヒー" />
+          </div>
+          <div class="hero_slide">
+            <img src="./assets/sliced/hero-seasonal-latte.jpg" alt="季節のカヌレ3種（抹茶・シトロン・ショコラ）とアイスカフェラテ" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2-Axis Decoupled Floating Sliced Bird Illustration -->
+    <div class="tori" id="floating-bird" aria-hidden="true">
+      <img src="./assets/sliced/deco-bird.png" alt="" class="tori_svg" />
+    </div>
+
+    <!-- Bottom-Left Fixed Hero News -->
+    <a href="#information" class="home_information fadeinuphome1" id="hero-news">
+      <span class="hero_news_date">2026.12.10</span>
+      <span class="hero_news_title">冬限定ショコラカヌレ販売開始のお知らせ</span>
+    </a>
+
+    <!-- =====================================================
+         Scrolling Foreground Contents (slides up over fixed Hero)
+         ===================================================== -->
+    <main id="contents">
+      <!-- 1. Concept Section (Vertical-RL Heading + Offset Prose) -->
+      <section class="concept_area" id="top">
+        <div class="concept_copy_area effect_fadeinup_late">
+          <p class="concept_en">A special gift for you</p>
+          <h1 class="concept_jp">ちょっと特別な贈りもの</h1>
+        </div>
+
+        <div class="concept_text effect_fadeinup_late_2">
+          <p>
+            「大切なあの人に届けたい」<br />
+            ちょっと特別な焼きたてカヌレのお店です。
+          </p>
+          <p>
+            北海道産発酵バターとマダガスカル産バニラビーンズ。<br />
+            銅型に蜜蝋を薄く塗り、高温のオーブンでじっくりと焼き上げます。
+          </p>
+          <p>
+            ひと口かじれば、カリッと香ばしいキャラメリゼの食感。<br />
+            その奥から、ラム酒と卵が織りなすもっちり濃厚な生地がほどけます。
+          </p>
+          <p>
+            忙しい日々の合間のコーヒーのお供にも、<br />
+            大切な人への手土産にも寄り添う小さな焼き菓子を、代々木上原のアトリエから。
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. Dual Counter-Scrolling Infinite Image Marquee -->
+      <section class="concept_imgarea effect_fadeinup" aria-label="アトリエ写真ギャラリー">
+        <div class="scroll_infinity_wrap">
+          <ul class="scroll_infinity_list scroll_infinity_list_left">
+            <li><img src="./assets/sliced/hero-seasonal-latte.jpg" alt="季節のカヌレとアイスカフェラテ" /></li>
+            <li><img src="./assets/sliced/item-01-classic.jpg" alt="クラシックカヌレ" /></li>
+            <li><img src="./assets/sliced/item-02-matcha.jpg" alt="宇治抹茶カヌレ" /></li>
+            <li><img src="./assets/sliced/hero-canele-closeup.jpg" alt="焼き上がりのカヌレ" /></li>
+            <li><img src="./assets/sliced/hero-seasonal-latte.jpg" alt="" /></li>
+            <li><img src="./assets/sliced/item-01-classic.jpg" alt="" /></li>
+            <li><img src="./assets/sliced/item-02-matcha.jpg" alt="" /></li>
+            <li><img src="./assets/sliced/hero-canele-closeup.jpg" alt="" /></li>
+          </ul>
+        </div>
+        <div class="scroll_infinity_wrap">
+          <ul class="scroll_infinity_list scroll_infinity_list_right">
+            <li><img src="./assets/sliced/item-03-citron.jpg" alt="シトロンカヌレ" /></li>
+            <li><img src="./assets/sliced/hero-canele-closeup.jpg" alt="カヌレ断面" /></li>
+            <li><img src="./assets/sliced/item-01-classic.jpg" alt="バニラカヌレ" /></li>
+            <li><img src="./assets/sliced/item-03-citron.jpg" alt="" /></li>
+            <li><img src="./assets/sliced/hero-canele-closeup.jpg" alt="" /></li>
+            <li><img src="./assets/sliced/item-01-classic.jpg" alt="" /></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 3. Lineup Section (50px Rounded Photos + Seasonal Circular Badges) -->
+      <section class="contents_col lineup_area" id="lineup">
+        <div class="sec_head effect_fadeinup">
+          <h2>lineup</h2>
+          <p>カヌレの種類</p>
+        </div>
+
+        <div class="iteminfo_all">
+          <div class="item_photo_col effect_fadeinup">
+            <img src="./assets/sliced/item-01-classic.jpg" alt="classic クラシック" />
+          </div>
+          <div class="item_text_col">
+            <span class="item_num effect_fadeinup_late">01</span>
+            <div class="item_detail effect_fadeinup">
+              <h3>classic</h3>
+              <span class="item_jp">クラシック・バニラ</span>
+              <p class="item_tagline">バニラと熟成ラム</p>
+              <p class="item_desc">
+                マダガスカル産バニラビーンズを贅沢に鞘ごと漬け込み、ダークラムの芳醇な香りを閉じ込めた定番の一品。外側のカリッとした蜜蝋の香ばしさと、カスタードのようになめらかな口どけをお楽しみください。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="iteminfo_all">
+          <div class="item_photo_col effect_fadeinup">
+            <span class="seasonal_badge label_spring effect_fadeinup_late">春限定</span>
+            <img src="./assets/sliced/item-02-matcha.jpg" alt="matcha 宇治抹茶ピスタチオ" />
+          </div>
+          <div class="item_text_col">
+            <span class="item_num effect_fadeinup_late">02</span>
+            <div class="item_detail effect_fadeinup">
+              <h3>matcha</h3>
+              <span class="item_jp">宇治抹茶とピスタチオ</span>
+              <p class="item_tagline">一番茶のほろ苦さ</p>
+              <p class="item_desc">
+                京都・宇治の石臼挽き抹茶を生地にもグレーズにもたっぷり使用し、香ばしいローストピスタチオを散らしました。濃厚な抹茶の旨味とナッツの食感が調和する、春にぴったりの人気フレーバーです。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="iteminfo_all">
+          <div class="item_photo_col effect_fadeinup">
+            <span class="seasonal_badge label_summer effect_fadeinup_late">夏限定</span>
+            <img src="./assets/sliced/item-03-citron.jpg" alt="citron 瀬戸内シトロン" />
+          </div>
+          <div class="item_text_col">
+            <span class="item_num effect_fadeinup_late">03</span>
+            <div class="item_detail effect_fadeinup">
+              <h3>citron</h3>
+              <span class="item_jp">瀬戸内シトロン</span>
+              <p class="item_tagline">爽やかなレモンアイシング</p>
+              <p class="item_desc">
+                瀬戸内産レモンの果汁とすりおろしピールを合わせたキュッと甘酸っぱいアイシングを纏わせました。冷やしていただいても美味しく、アイスコーヒーやスパークリングティーとも相性抜群です。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="iteminfo_all">
+          <div class="item_photo_col effect_fadeinup">
+            <span class="seasonal_badge label_winter effect_fadeinup_late">冬限定</span>
+            <img src="./assets/sliced/hero-canele-closeup.jpg" alt="chocolat 濃厚ショコラ" />
+          </div>
+          <div class="item_text_col">
+            <span class="item_num effect_fadeinup_late">04</span>
+            <div class="item_detail effect_fadeinup">
+              <h3>chocolat</h3>
+              <span class="item_jp">濃厚ショコラとオレンジ</span>
+              <p class="item_tagline">ビターカカオの余韻</p>
+              <p class="item_desc">
+                フランス産カカオ70%のクーベルチュールを練り込んだ、冬だけのリッチなショコラカヌレ。ほのかに忍ばせたオレンジリキュールの香りが、深煎りのハンドドリップコーヒーを引き立てます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Member / Pastry Director Section (#ffe7ce + 22vw Sticky Blurred Watermark) -->
+      <section class="memberinfo_area" id="member">
+        <div class="memberinfo_area_shopname" aria-hidden="true">
+          <span class="wm_line wm_left">FROM</span>
+          <span class="wm_line wm_right">CANELÉ</span>
+          <span class="wm_line wm_left">STUDIO</span>
+        </div>
+
+        <div class="memberinfo_area_in">
+          <div class="member_portrait effect_fadeinup">
+            <img src="./assets/sliced/person-pastry-chef.png" alt="Pastry Director 佐藤 美咲" />
+          </div>
+
+          <div class="memberinfo_textarea effect_fadeinup_late">
+            <span class="member_role_vert">Pastry Director</span>
+            <h3 class="member_name_en">Misaki Sato</h3>
+            <p class="member_name_jp">佐藤 美咲</p>
+            <p class="member_bio">
+              FROM CANELÉ STUDIOのレシピ開発・焼き上げを監修。フランス・ボルドーでの修業を経て帰国後、代々木上原に小さな焼き菓子アトリエをオープン。素材が持つ素直な香りと、毎日食べたくなる軽やかな後味を追求しています。
+            </p>
+            <a href="#access" class="member_ig">Instagram : @_fromcanele_</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 100vh Fixed Background Parallax Break -->
+      <section class="fixed_bg_area" aria-label="焼きたてカヌレのクローズアップ"></section>
+
+      <!-- 6. Access Section -->
+      <section class="contents_col access_area" id="access">
+        <div class="sec_head effect_fadeinup_late">
+          <h2>access</h2>
+          <p>店舗情報</p>
+        </div>
+
+        <div class="access_in">
+          <div class="access_map_box effect_fadeinup">
+            <img src="./assets/sliced/hero-seasonal-latte.jpg" alt="代々木上原スタジオイメージ" class="access_map_img" />
+            <div class="access_map_pin">
+              <strong>FROM CANELÉ STUDIO</strong>
+              <span>代々木上原駅 南口より徒歩4分</span>
+            </div>
+          </div>
+
+          <div class="access_details effect_fadeinup">
+            <h3>FROM CANELÉ STUDIO</h3>
+            <p>151-0064 東京都渋谷区上原 2-18-6 1F</p>
+            <p>営業時間：11:30–17:00（売り切れ次第終了）／ 木・金・土・日 営業</p>
+            <a href="#top" class="pill_outline_btn">instagram</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Information Section -->
+      <section class="contents_col bordertop info_area" id="information">
+        <div class="sec_head effect_fadeinup">
+          <h2>information</h2>
+          <p>おしらせ</p>
+        </div>
+
+        <ul class="info_list effect_fadeinup">
+          <li>
+            <span class="info_date">2026.12.10</span>
+            <span class="info_title">冬限定「濃厚ショコラとオレンジ」カヌレの販売を開始しました</span>
+          </li>
+          <li>
+            <span class="info_date">2026.11.20</span>
+            <span class="info_title">クリスマスギフトBOX（6個入・オリジナル熨斗付）ご予約受付中</span>
+          </li>
+          <li>
+            <span class="info_date">2026.10.05</span>
+            <span class="info_title">代々木上原アトリエ 秋の営業日カレンダーのお知らせ</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 8. Media Section -->
+      <section class="contents_col bordertop media_area">
+        <div class="sec_head effect_fadeinup">
+          <h2>media</h2>
+          <p>メディア掲載</p>
+        </div>
+
+        <div class="media_logos effect_fadeinup">
+          <span>Casa BRUTUS</span>
+          <span>OZ magazine</span>
+          <span>POPEYE</span>
+          <span>Hanako</span>
+          <span>&amp;Premium</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site_footer">
+      <div class="footer_in">
+        <div class="footer_links">
+          <a href="#access">contact</a>
+          <a href="#information">privacy policy</a>
+        </div>
+        <p class="footer_copy">© FROM CANELÉ STUDIO</p>
+      </div>
+    </footer>
+
+    <!-- Mobile Fixed Bottom Online Shop Bar -->
+    <button type="button" class="onlineshop_btn_sp js-open-shop">online shop</button>
+
+    <!-- Online Shop Modal -->
+    <div class="f_modal" id="shop-modal" hidden role="dialog" aria-modal="true" aria-labelledby="shop-title">
+      <div class="f_modal_backdrop" id="shop-backdrop"></div>
+      <div class="f_modal_card">
+        <button type="button" class="f_modal_close" id="shop-close" aria-label="閉じる">×</button>
+        <p class="f_modal_sub">ONLINE SHOP</p>
+        <h3 id="shop-title">お取り寄せカヌレBOX</h3>
+        <ul class="shop_items">
+          <li><span>定番＆季節のカヌレ 6個入ギフトBOX</span><strong>¥2,680</strong></li>
+          <li><span>クラシック・バニラ 8個入セット</span><strong>¥3,100</strong></li>
+          <li><span>冬限定ショコラ＆抹茶 食べ比べBOX</span><strong>¥2,850</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Sliced Transparent Assets Inspector Modal -->
+    <div class="f_modal" id="layers-modal" hidden role="dialog" aria-modal="true" aria-labelledby="layers-title">
+      <div class="f_modal_backdrop" id="layers-backdrop"></div>
+      <div class="f_modal_card f_modal_card--wide">
+        <button type="button" class="f_modal_close" id="layers-close" aria-label="閉じる">×</button>
+        <p class="f_modal_sub">STEP 2 // SLICED &amp; TRANSPARENT ASSETS</p>
+        <h3 id="layers-title">生成デザインカンプから切り出した透過素材一覧</h3>
+        <div class="layers_grid">
+          <figure class="layer_box checker"><img src="./assets/sliced/logo-from-canele.png" alt="logo" /><figcaption>logo-from-canele.png（透過ロゴ）</figcaption></figure>
+          <figure class="layer_box checker"><img src="./assets/sliced/deco-bird.png" alt="bird" /><figcaption>deco-bird.png（透過小鳥イラスト）</figcaption></figure>
+          <figure class="layer_box checker"><img src="./assets/sliced/cta-online-shop.png" alt="cta" /><figcaption>cta-online-shop.png（透過CTA）</figcaption></figure>
+          <figure class="layer_box checker"><img src="./assets/sliced/person-pastry-chef.png" alt="chef" /><figcaption>person-pastry-chef.png（透過人物楕円）</figcaption></figure>
+          <figure class="layer_box"><img src="./assets/sliced/item-01-classic.jpg" alt="classic" /><figcaption>item-01-classic.jpg</figcaption></figure>
+          <figure class="layer_box"><img src="./assets/sliced/item-02-matcha.jpg" alt="matcha" /><figcaption>item-02-matcha.jpg</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

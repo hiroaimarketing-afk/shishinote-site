@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KotoHa（コトハ）｜鎌倉・長谷の和菓子と焙じ茶の工房</title>
+    <meta
+      name="description"
+      content="鎌倉の、ひと息に寄り添う。長谷の古民家で焼き上げるどら焼き・最中・焙じ茶の工房 KotoHa（コトハ）。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500&family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+      <link rel="icon" type="image/png" href="../../assets/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  </head>
+  <body>
+    <!-- Initial Entrance Veil (fades out on load like matoka.jp) -->
+    <div class="entrance-veil" id="entrance-veil" aria-hidden="true"></div>
+
+    <!-- =====================================================
+         Persistent Fixed Header (appears smoothly after Hero)
+         ===================================================== -->
+    <header class="fixed-header" id="fixed-header">
+      <a href="#fv" class="fixed-logo" aria-label="KotoHa トップへ">
+        <span class="logo-stack logo-stack--sm">
+          <span>Ko</span><span>to</span><span>Ha</span>
+        </span>
+        <span class="logo-jp-vert">和菓工房</span>
+      </a>
+
+      <nav class="fixed-nav" aria-label="メインナビゲーション">
+        <a href="#story">STORY</a>
+        <a href="#eatin">EAT IN</a>
+        <a href="#gift">GIFT</a>
+        <a href="#takeout">TAKE OUT</a>
+        <a href="#shop">STORE INFORMATION</a>
+        <a href="#shop" class="ig-icon" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =====================================================
+           1. HERO (#fv) — Ken Burns Slider + Vertical Tagline + Deep Green Bar
+           ===================================================== -->
+      <section class="fv" id="fv">
+        <div class="fv-slider" id="fv-slider">
+          <div class="fv-slide is-active">
+            <img src="./assets/sliced/hero-main-food.jpg" alt="焼きたてどら焼きと抹茶・焙じ茶最中" />
+          </div>
+          <div class="fv-slide">
+            <img src="./assets/sliced/bento-01-dorayaki-ice.jpg" alt="黒陶器皿の生どら焼きとバニラアイス" />
+          </div>
+          <div class="fv-slide">
+            <img src="./assets/sliced/bento-02-teahouse.jpg" alt="竹林を望む鎌倉・長谷の茶寮空間" />
+          </div>
+          <div class="fv-slide">
+            <img src="./assets/sliced/photo-monaka-tea.jpg" alt="香り豊かな焙じ茶と手焼き最中" />
+          </div>
+        </div>
+        <div class="fv-scrim" aria-hidden="true"></div>
+
+        <!-- Top-Left Stacked Geometric Wordmark -->
+        <div class="fv-brand">
+          <div class="logo-stack logo-stack--lg">
+            <span>Ko</span><span>to</span><span>Ha</span>
+          </div>
+          <div class="fv-brand-meta">
+            <span class="fv-jp-vert">和菓工房</span>
+            <span class="fv-en-sub">Wagashi atelier<br />in Kamakura</span>
+          </div>
+        </div>
+
+        <!-- Top-Right Vertical Japanese Tagline -->
+        <p class="fv-tagline" aria-label="鎌倉の、ひと息に寄り添う。">
+          鎌倉の、<br />ひと息に寄り添う。
+        </p>
+
+        <!-- Bottom-Left Vertical INDEX + Hairline crossing into green bar -->
+        <div class="fv-index">
+          <span class="index-vert">INDEX</span>
+          <span class="index-line" aria-hidden="true"></span>
+          <ul class="index-links">
+            <li><a href="#story">STORY</a></li>
+            <li><a href="#eatin">EAT IN</a></li>
+            <li><a href="#gift">GIFT</a></li>
+            <li><a href="#takeout">TAKE OUT</a></li>
+            <li><a href="#shop">STORE INFORMATION</a></li>
+          </ul>
+        </div>
+
+        <!-- Bottom-Center Pagination Dots -->
+        <div class="fv-dots" id="fv-dots" role="tablist" aria-label="スライド切り替え">
+          <button type="button" class="fv-dot is-active" data-slide="0" aria-label="スライド 1"></button>
+          <button type="button" class="fv-dot" data-slide="1" aria-label="スライド 2"></button>
+          <button type="button" class="fv-dot" data-slide="2" aria-label="スライド 3"></button>
+          <button type="button" class="fv-dot" data-slide="3" aria-label="スライド 4"></button>
+        </div>
+
+        <!-- Bottom-Right ONLINE SHOP Pill -->
+        <button type="button" class="fv-shop-pill js-open-shop">
+          <span>ONLINE SHOP</span>
+          <svg class="ext-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+        </button>
+
+        <!-- Bottom Deep Forest Green Utility Bar (#354835) -->
+        <div class="fv-util-bar">
+          <div class="util-news">
+            <span class="util-news-label">NEWS</span>
+            <div class="news-ticker">
+              <div class="news-ticker-track">
+                <span>オンラインショップからも季節の和菓子をご購入いただけます！</span>
+                <span>鎌倉・長谷店 毎朝10:00より焼きたてどら焼きをご用意しております。</span>
+                <span>オンラインショップからも季節の和菓子をご購入いただけます！</span>
+              </div>
+            </div>
+          </div>
+          <div class="util-meta">
+            <span>OPEN. 10:00–17:30 水曜定休</span>
+            <span class="util-sep" aria-hidden="true"></span>
+            <a href="#shop">〒248-0016 神奈川県鎌倉市長谷2-14-8</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           2. STORY (#story) — Washi Paper Surface + 120s Watermark Marquee + Asymmetric Collage
+           ===================================================== -->
+      <section class="sec sec--washi sec-story" id="story">
+        <!-- Left 200px Rail Vertical Label -->
+        <aside class="rail-label">
+          <img src="./assets/sliced/deco-leaf.png" alt="" class="rail-leaf" aria-hidden="true" />
+          <span class="rail-en">STORY</span>
+          <h2 class="rail-jp">ストーリー</h2>
+        </aside>
+
+        <!-- Hand-Drawn Sumi-Ink Ring Decorative Motif -->
+        <svg class="sumi-ring sumi-ring--story" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+          <path
+            d="M162 24C236 22 296 82 294 158C292 234 228 298 154 295C78 292 22 232 25 154C28 84 88 26 162 24Z"
+            stroke="#333b35"
+            stroke-opacity="0.14"
+            stroke-width="2.2"
+            stroke-dasharray="4 2 180 6"
+          />
+          <circle cx="272" cy="64" r="3" fill="#333b35" fill-opacity="0.14" />
+          <circle cx="288" cy="86" r="1.8" fill="#333b35" fill-opacity="0.14" />
+          <circle cx="48" cy="242" r="2.4" fill="#333b35" fill-opacity="0.12" />
+        </svg>
+
+        <!-- 120s Slow Watermark Marquee -->
+        <div class="story-marquee" aria-hidden="true">
+          <div class="story-marquee-track">
+            <span>Wagashi &amp; Roasted Tea Atelier in Kamakura</span>
+            <span>Wagashi &amp; Roasted Tea Atelier in Kamakura</span>
+            <span>Wagashi &amp; Roasted Tea Atelier in Kamakura</span>
+          </div>
+        </div>
+
+        <div class="sec-body">
+          <!-- Intro Wide Photo -->
+          <figure class="story-hero-photo appear">
+            <img src="./assets/sliced/bento-02-teahouse.jpg" alt="竹林の光が差し込む鎌倉の古民家工房" />
+          </figure>
+
+          <!-- Asymmetric Poetic Narrative + Portrait Photo -->
+          <div class="story-split">
+            <div class="story-copy appear">
+              <p>
+                海風と古都の静けさが交差する鎌倉・長谷で、<br />
+                歩き疲れた旅人がそっと羽を休める止まり木のように。<br />
+                和菓子と焙じ茶の工房 KotoHa（コトハ）は生まれました。
+              </p>
+              <p>
+                北海道産小豆を銅鍋でじっくり炊き上げた自家製餡と、<br />
+                毎朝丁寧に焙煎する一番茶の香ばしい湯気。<br />
+                懐かしくて、どこか新しい「鎌倉のおやつ」をお届けします。
+              </p>
+            </div>
+            <figure class="story-portrait appear">
+              <img src="./assets/sliced/bento-03-hojicha.jpg" alt="急須から丁寧に注ぐ焙じ茶" />
+            </figure>
+          </div>
+
+          <!-- Craft Pair -->
+          <div class="story-craft">
+            <figure class="story-craft-photo appear">
+              <img src="./assets/sliced/photo-dorayaki.jpg" alt="焼きたての鎌倉どら焼き" />
+            </figure>
+            <div class="story-craft-right appear">
+              <p>
+                素材本来の甘みと香りを大切に、添加物を極力抑えて一つひとつ手焼きしています。焼き上がりのふっくらとした食感と、口に広がる焙じ茶の余韻をお楽しみください。
+              </p>
+              <figure class="story-craft-sub">
+                <img src="./assets/sliced/photo-monaka-tea.jpg" alt="抹茶と焙じ茶の手焼き最中" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           3. EAT IN (#eatin) — Pure White Surface + 1+3 Zero-Gap Bento Mosaic
+           ===================================================== -->
+      <section class="sec sec--white" id="eatin">
+        <aside class="rail-label">
+          <img src="./assets/sliced/deco-leaf.png" alt="" class="rail-leaf" aria-hidden="true" />
+          <span class="rail-en">EAT IN</span>
+          <h2 class="rail-jp">イートイン</h2>
+        </aside>
+
+        <div class="sec-body">
+          <div class="bento-mosaic appear">
+            <div class="bento-large">
+              <img src="./assets/sliced/bento-01-dorayaki-ice.jpg" alt="焼きたて生どら焼きときな粉バニラアイス" />
+            </div>
+            <div class="bento-right">
+              <div class="bento-wide">
+                <img src="./assets/sliced/bento-02-teahouse.jpg" alt="竹林を望む茶寮カウンター" />
+              </div>
+              <div class="bento-sq-row">
+                <div class="bento-sq">
+                  <img src="./assets/sliced/bento-03-hojicha.jpg" alt="淹れたての鎌倉焙じ茶" />
+                </div>
+                <div class="bento-sq">
+                  <img src="./assets/sliced/photo-monaka-tea.jpg" alt="抹茶と焙じ茶の最中プレート" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sec-footer-row appear">
+            <p class="sec-desc">
+              鎌倉散策の合間に、ちょっと一息つきたい時に気軽に立ち寄れる茶寮。<br />
+              焼き立てのどら焼きに冷たいバニラアイスと焙じ茶を添えたイートイン限定メニューをご用意しています。
+            </p>
+            <button type="button" class="moss-pill-btn js-open-menu" data-menu="eatin">
+              <span>EAT IN Menu</span>
+              <svg class="ext-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           4. GIFT (#gift) — Washi Paper Surface + Varied 1+3 Bento Mosaic
+           ===================================================== -->
+      <section class="sec sec--washi" id="gift">
+        <aside class="rail-label">
+          <img src="./assets/sliced/deco-leaf.png" alt="" class="rail-leaf" aria-hidden="true" />
+          <span class="rail-en">GIFT</span>
+          <h2 class="rail-jp">お土産</h2>
+        </aside>
+
+        <div class="sec-body">
+          <div class="bento-mosaic bento-mosaic--gift appear">
+            <div class="bento-large">
+              <img src="./assets/sliced/bento-04-giftbox.jpg" alt="和紙包みと苔色紐の鎌倉ギフト箱" />
+            </div>
+            <div class="bento-right">
+              <div class="bento-sq-row">
+                <div class="bento-sq">
+                  <img src="./assets/sliced/photo-dorayaki.jpg" alt="手焼きどら焼き詰め合わせ" />
+                </div>
+                <div class="bento-sq">
+                  <img src="./assets/sliced/photo-monaka-tea.jpg" alt="季節の最中セット" />
+                </div>
+              </div>
+              <div class="bento-wide">
+                <img src="./assets/sliced/hero-main-food.jpg" alt="KotoHa 和菓子詰め合わせ" />
+              </div>
+            </div>
+          </div>
+
+          <div class="sec-footer-row appear">
+            <p class="sec-desc">
+              鎌倉の情景を映した和紙包みと苔色の組み紐で仕立てる贈答箱。<br />
+              大切な方への手土産や、旅の余韻をご自宅へ持ち帰る贈り物としてお選びいただけます。
+            </p>
+            <button type="button" class="moss-pill-btn js-open-menu" data-menu="gift">
+              <span>GIFT Menu</span>
+              <svg class="ext-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           5. TAKE OUT (#takeout) — Continuous Horizontal Photo Strip
+           ===================================================== -->
+      <section class="sec sec--white sec-takeout" id="takeout">
+        <aside class="rail-label">
+          <img src="./assets/sliced/deco-leaf.png" alt="" class="rail-leaf" aria-hidden="true" />
+          <span class="rail-en">TAKE OUT</span>
+          <h2 class="rail-jp">お持ち帰り</h2>
+        </aside>
+
+        <div class="takeout-strip-wrap appear">
+          <div class="takeout-track">
+            <figure class="takeout-tile"><img src="./assets/sliced/photo-dorayaki.jpg" alt="お持ち帰りどら焼き" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/bento-03-hojicha.jpg" alt="テイクアウト焙じ茶" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/bento-01-dorayaki-ice.jpg" alt="生どら焼きカップ" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/bento-04-giftbox.jpg" alt="和紙ギフト包み" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/photo-monaka-tea.jpg" alt="抹茶最中" /></figure>
+            <!-- Duplicate set for seamless infinite strip -->
+            <figure class="takeout-tile"><img src="./assets/sliced/photo-dorayaki.jpg" alt="" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/bento-03-hojicha.jpg" alt="" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/bento-01-dorayaki-ice.jpg" alt="" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/bento-04-giftbox.jpg" alt="" /></figure>
+            <figure class="takeout-tile"><img src="./assets/sliced/photo-monaka-tea.jpg" alt="" /></figure>
+          </div>
+        </div>
+
+        <div class="sec-body">
+          <div class="sec-footer-row appear">
+            <p class="sec-desc">
+              長谷寺や由比ヶ浜への道すがら片手で楽しめる食べ歩きどら焼きと、淹れたての焙じ茶・抹茶ラテ。<br />
+              おひとつから気軽にお求めいただけます。
+            </p>
+            <button type="button" class="moss-pill-btn js-open-menu" data-menu="takeout">
+              <span>TAKE OUT Menu</span>
+              <svg class="ext-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Overlapping Sumi-Ink Ring bridging into Deep Green Footer -->
+        <svg class="sumi-ring sumi-ring--footer-bridge" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+          <path
+            d="M162 24C236 22 296 82 294 158C292 234 228 298 154 295C78 292 22 232 25 154C28 84 88 26 162 24Z"
+            stroke="#8f978f"
+            stroke-opacity="0.34"
+            stroke-width="2.4"
+          />
+          <circle cx="272" cy="70" r="3.5" fill="#8f978f" fill-opacity="0.34" />
+          <circle cx="240" cy="260" r="2.5" fill="#8f978f" fill-opacity="0.3" />
+        </svg>
+      </section>
+    </main>
+
+    <!-- =====================================================
+         6. STORE INFORMATION / Deep Forest Green Footer (#354835)
+         ===================================================== -->
+    <footer class="site-footer" id="shop">
+      <aside class="rail-label rail-label--light">
+        <span class="rail-en">STORE INFORMATION</span>
+        <h2 class="rail-jp">店舗情報</h2>
+      </aside>
+
+      <div class="sec-body footer-body">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo-stack logo-stack--footer">
+              <span>Ko</span><span>to</span><span>Ha</span>
+            </div>
+            <div class="fv-brand-meta">
+              <span class="fv-jp-vert">和菓工房</span>
+              <span class="fv-en-sub">Wagashi atelier<br />in Kamakura</span>
+            </div>
+          </div>
+
+          <div class="footer-info-col">
+            <dl class="info-table">
+              <div class="info-row">
+                <dt>営業時間</dt>
+                <dd>10:00–17:30（イートイン ラストオーダー 17:00）</dd>
+              </div>
+              <div class="info-row info-row--tint">
+                <dt>定休日</dt>
+                <dd>水曜日（祝日の場合は翌木曜休）</dd>
+              </div>
+              <div class="info-row">
+                <dt>電話番号</dt>
+                <dd>0467-55-0192</dd>
+              </div>
+              <div class="info-row info-row--tint">
+                <dt>住所</dt>
+                <dd>
+                  〒248-0016 神奈川県鎌倉市長谷2-14-8（江ノ電「長谷駅」徒歩3分）
+                  <span class="map-pill">GoogleMap</span>
+                </dd>
+              </div>
+            </dl>
+            <p class="footer-notes">
+              ※焼きたてどら焼きは売り切れ次第終了となる場合がございます。<br />
+              ※季節や行事により営業時間が変更となる場合がございます。
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-left">
+            <div class="fv-index fv-index--footer">
+              <span class="index-vert">INDEX</span>
+              <span class="index-line" aria-hidden="true"></span>
+              <ul class="index-links">
+                <li><a href="#story">STORY</a></li>
+                <li><a href="#eatin">EAT IN</a></li>
+                <li><a href="#gift">GIFT</a></li>
+                <li><a href="#takeout">TAKE OUT</a></li>
+                <li><a href="#shop">STORE INFORMATION</a></li>
+              </ul>
+            </div>
+
+            <!-- PAGE TOP Button with dual-arrow upward slide micro-interaction -->
+            <button type="button" class="pagetop-btn" id="pagetop-btn" aria-label="ページ上部へ戻る">
+              <span class="pagetop-circle">
+                <span class="arrow-1" aria-hidden="true">↑</span>
+                <span class="arrow-2" aria-hidden="true">↑</span>
+              </span>
+              <span class="pagetop-text">PAGE TOP</span>
+            </button>
+          </div>
+
+          <div class="footer-bottom-right">
+            <button type="button" class="footer-shop-pill js-open-shop">
+              <span>ONLINE SHOP</span>
+              <svg class="ext-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </button>
+            <div class="footer-legal-row">
+              <span class="copyright">© KOTOHA KAMAKURA All Rights Reserved.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Menu / Online Shop Modal -->
+    <div class="k-modal" id="k-modal" hidden role="dialog" aria-modal="true" aria-labelledby="k-modal-title">
+      <div class="k-modal-backdrop" id="k-modal-backdrop"></div>
+      <div class="k-modal-card">
+        <button type="button" class="k-modal-close" id="k-modal-close" aria-label="閉じる">×</button>
+        <span class="k-modal-en" id="k-modal-en">EAT IN MENU</span>
+        <h3 id="k-modal-title">イートインお品書き</h3>
+        <ul class="k-menu-list" id="k-menu-list"></ul>
+      </div>
+    </div>
+
+    <!-- Sliced Assets Inspector Modal -->
+    <div class="k-modal" id="layers-modal" hidden role="dialog" aria-modal="true" aria-labelledby="layers-title">
+      <div class="k-modal-backdrop" id="layers-backdrop"></div>
+      <div class="k-modal-card k-modal-card--wide">
+        <button type="button" class="k-modal-close" id="layers-close" aria-label="閉じる">×</button>
+        <span class="k-modal-en">STEP 2 // SLICED &amp; TRANSPARENT ASSETS</span>
+        <h3 id="layers-title">デザインカンプから切り出した構成要素一覧</h3>
+        <div class="layers-grid">
+          <figure class="layer-box checker"><img src="./assets/sliced/deco-leaf.png" alt="deco-leaf.png" /><figcaption>deco-leaf.png（透過アイコン）</figcaption></figure>
+          <figure class="layer-box checker"><img src="./assets/sliced/cta-eatin-pill.png" alt="cta-eatin-pill.png" /><figcaption>cta-eatin-pill.png（透過CTA）</figcaption></figure>
+          <figure class="layer-box checker"><img src="./assets/sliced/text-rail-eatin.png" alt="text-rail-eatin.png" /><figcaption>text-rail-eatin.png（透過縦書き）</figcaption></figure>
+          <figure class="layer-box"><img src="./assets/sliced/bento-01-dorayaki-ice.jpg" alt="bento-01" /><figcaption>bento-01-dorayaki-ice.jpg</figcaption></figure>
+          <figure class="layer-box"><img src="./assets/sliced/bento-02-teahouse.jpg" alt="bento-02" /><figcaption>bento-02-teahouse.jpg</figcaption></figure>
+          <figure class="layer-box"><img src="./assets/sliced/bento-04-giftbox.jpg" alt="bento-04" /><figcaption>bento-04-giftbox.jpg</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

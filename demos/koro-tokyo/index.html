@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KŌRO TOKYO — Specialty Coffee Roastery &amp; Spaces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+    <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+</head>
+  <body>
+    <!-- Minimal Floating Top Header (Stereoscope Inspired) -->
+    <header class="site-header" id="site-header">
+      <nav class="header-box nav-links" aria-label="Primary">
+        <a href="#roasts">ROASTS</a>
+        <a href="#menu">MENU</a>
+        <a href="#spaces">SPACES</a>
+      </nav>
+
+      <a href="#hero" class="brand-wordmark" aria-label="KŌRO TOKYO Home">KŌRO TOKYO</a>
+
+      <div class="header-box header-actions">
+        <span class="header-clock mono" id="header-jst">TOKYO --:--</span>
+        <button type="button" class="bag-trigger" id="bag-trigger" aria-label="Open shopping bag">
+          BAG (<span id="bag-count">0</span>)
+        </button>
+      </div>
+    </header>
+
+    <!-- =====================================================
+         HERO: 3D Floating Kraft Coffee Bag Stage
+         ===================================================== -->
+    <section class="hero-stage" id="hero">
+      <canvas id="hero-bag-canvas" aria-label="Interactive 3D KŌRO TOKYO kraft coffee bag"></canvas>
+
+      <div class="hero-corner-meta mono">
+        <span>[kō•ro] / KIYOSUMI-SHIRAKAWA, TOKYO</span>
+        <span>DRAG BAG TO INSPECT 360°</span>
+      </div>
+
+      <!-- Ambient Cafe Audio Player Bar (Opt-in, paused by default) -->
+      <div class="audio-bar" id="audio-bar">
+        <div class="audio-meta">
+          <strong class="audio-title">Morning Roast, Kiyosumi.</strong>
+          <span class="audio-sub">KŌRO Ambient Tape · 01</span>
+        </div>
+        <button type="button" class="audio-play-btn" id="audio-play-btn" aria-label="Play ambient cafe audio">
+          <svg class="icon-play" width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="6,4 20,12 6,20" />
+          </svg>
+          <svg class="icon-pause" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" hidden>
+            <rect x="6" y="4" width="4" height="16" />
+            <rect x="14" y="4" width="4" height="16" />
+          </svg>
+        </button>
+        <div class="audio-progress-track">
+          <div class="audio-progress-fill" id="audio-progress-fill"></div>
+        </div>
+        <div class="audio-eq" id="audio-eq" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 1: Spec-Sheet Single Origin Roasts (3D Flip Cards)
+         ===================================================== -->
+    <section class="spec-section" id="roasts">
+      <div class="spec-header-bar">
+        <div class="spec-cell">
+          <span class="eyebrow mono">01 / SMALL-BATCH ROASTS</span>
+          <h2 class="section-heading reveal-words">Roasted daily in Kiyosumi-Shirakawa.</h2>
+        </div>
+        <div class="spec-cell spec-cell-right">
+          <p class="editorial-note">
+            清澄白河の焙煎所で毎朝少量ずつ焙煎するシングルオリジン。<br />
+            各カードをクリックすると、裏面のテイスティング仕様と推奨レシピを確認できます。
+          </p>
+        </div>
+      </div>
+
+      <div class="roast-grid" id="roast-grid"></div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: Interactive Cafe Menu Picker
+         ===================================================== -->
+    <section class="spec-section" id="menu">
+      <div class="spec-header-bar">
+        <div class="spec-cell">
+          <span class="eyebrow mono">02 / BAR &amp; PASTRY MENU</span>
+          <h2 class="section-heading reveal-words">Precision pour, quiet ritual.</h2>
+        </div>
+        <div class="spec-cell spec-cell-right">
+          <span class="mono muted-label">SERVED DAILY AT ALL TOKYO SPACES · 08:00–19:00</span>
+        </div>
+      </div>
+
+      <div class="menu-picker-grid">
+        <div class="menu-list-col" id="menu-list-col"></div>
+        <div class="menu-visual-col">
+          <div class="menu-photo-frame">
+            <img id="menu-active-img" src="./assets/menu/pourover.jpg" alt="Hand Drip Pour Over" />
+            <div class="menu-photo-caption mono" id="menu-photo-caption">
+              <span>01 / HAND DRIP POUR OVER</span>
+              <span>92°C · 15g : 240ml</span>
+            </div>
+          </div>
+          <div class="menu-spec-strip" id="menu-spec-strip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: Editorial Manifesto (Dark Contrast Band)
+         ===================================================== -->
+    <section class="manifesto-band">
+      <div class="manifesto-inner">
+        <span class="mono manifesto-phonetic">[kō•ro] — 香炉 · 航路</span>
+        <p class="manifesto-statement reveal-words">
+          We treat coffee as quiet architecture — shaped by water, roast curve, ceramic, and morning light across Tokyo.
+        </p>
+        <div class="manifesto-meta mono">
+          <span>PROBAT UG-15 ROASTER</span>
+          <span>DIRECT TRADE FARMS</span>
+          <span>EST. 2021 TOKYO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 4: Tokyo Spaces, Live Clocks & Parallax Photo Rail
+         ===================================================== -->
+    <section class="spec-section" id="spaces">
+      <div class="spec-header-bar">
+        <div class="spec-cell">
+          <span class="eyebrow mono">03 / TOKYO SPACES</span>
+          <h2 class="section-heading reveal-words">Three rooms, three rhythms.</h2>
+        </div>
+        <div class="spec-cell spec-cell-right">
+          <p class="editorial-note">
+            焙煎の香りが満ちる清澄白河、朝の光が差し込む代々木上原、静謐な石材カウンターの南青山。<br />
+            それぞれの街の空気感に合わせた空間を設計しています。
+          </p>
+        </div>
+      </div>
+
+      <!-- Store Hours & Live Analog Clocks Grid -->
+      <div class="spaces-grid" id="spaces-grid"></div>
+
+      <!-- Parallax Architectural Photo Strip (Subframe parallax-plates inspired) -->
+      <div class="parallax-strip-wrap">
+        <div class="parallax-strip-header mono">
+          <span>ARCHITECTURAL ARCHIVE</span>
+          <span id="parallax-counter">01 — 03 / TOKYO</span>
+        </div>
+        <div class="parallax-plates" id="parallax-plates">
+          <figure class="plate-card plate-wide">
+            <div class="plate-crop">
+              <img src="./assets/spaces/kiyosumi.jpg" alt="Kiyosumi-Shirakawa Roastery" data-parallax-speed="0.16" />
+            </div>
+            <figcaption class="mono">01 · KIYOSUMI-SHIRAKAWA ROASTERY</figcaption>
+          </figure>
+          <figure class="plate-card plate-tall">
+            <div class="plate-crop">
+              <img src="./assets/spaces/yoyogi.jpg" alt="Yoyogi-Uehara Stand" data-parallax-speed="-0.14" />
+            </div>
+            <figcaption class="mono">02 · YOYOGI-UEHARA STAND</figcaption>
+          </figure>
+          <figure class="plate-card plate-wide">
+            <div class="plate-crop">
+              <img src="./assets/spaces/aoyama.jpg" alt="Minami-Aoyama Salon" data-parallax-speed="0.15" />
+            </div>
+            <figcaption class="mono">03 · MINAMI-AOYAMA SALON</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 5: Spec-Sheet Newsletter & Giant Wordmark Footer
+         ===================================================== -->
+    <footer class="site-footer">
+      <div class="footer-spec-grid">
+        <div class="footer-newsletter">
+          <span class="eyebrow mono">ROAST RELEASE DISPATCH</span>
+          <p class="footer-copy">新しいマイクロロットの焙煎日と、季節限定メニューのご案内をお届けします。</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" required />
+            <button type="submit" class="magnetic-btn" id="newsletter-submit">
+              <span>SUBSCRIBE</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </form>
+          <p class="newsletter-status mono" id="newsletter-status" hidden></p>
+        </div>
+
+        <div class="footer-links-col">
+          <div class="footer-link-row">
+            <span class="mono muted-label">WHOLESALE</span>
+            <a href="#roasts">Partner Roastery Program →</a>
+          </div>
+          <div class="footer-link-row">
+            <span class="mono muted-label">JOURNAL</span>
+            <a href="#spaces">Extraction Notes &amp; Architecture →</a>
+          </div>
+          <div class="footer-link-row">
+            <span class="mono muted-label">INSTAGRAM</span>
+            <a href="#hero">@koro.tokyo →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap">
+        <div class="footer-wordmark" aria-hidden="true">KŌRO TOKYO</div>
+        <div class="footer-legal mono">
+          <span>© 2026 KŌRO COFFEE ROASTERS TOKYO</span>
+          <span>INSPIRED BY STEREOSCOPE COFFEE VIA SUBFRAME</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Minimal Slide-Over Bag Drawer -->
+    <aside class="bag-drawer" id="bag-drawer" hidden aria-label="Shopping Bag">
+      <div class="bag-backdrop" id="bag-backdrop"></div>
+      <div class="bag-panel">
+        <div class="bag-panel-header">
+          <span class="mono">YOUR BAG</span>
+          <button type="button" class="bag-close-btn mono" id="bag-close-btn">CLOSE ×</button>
+        </div>
+        <div class="bag-items" id="bag-items"></div>
+        <div class="bag-footer">
+          <div class="bag-total mono">
+            <span>TOTAL</span>
+            <span id="bag-total-price">¥0</span>
+          </div>
+          <button type="button" class="magnetic-btn bag-checkout-btn" id="bag-checkout-btn">
+            <span>PROCEED TO CHECKOUT</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
