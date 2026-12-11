@@ -270,6 +270,48 @@
   reducedMQ.addEventListener("change", (e) => applyMotionState(e.matches, false));
 
   /* ------------------------------------------------------------------------
+     7. Case Study Interactive Thought-Bubbles (Chibit casePop)
+     ------------------------------------------------------------------------ */
+  const caseTabs = [...document.querySelectorAll(".case-bubble")];
+  const casePanels = [...document.querySelectorAll(".case-panel")];
+  const caseStage = document.querySelector(".case-stage");
+  let activeCase = 0;
+
+  function selectCase(index, focusTab = false) {
+    if (!caseTabs.length) return;
+    activeCase = (index + caseTabs.length) % caseTabs.length;
+    caseTabs.forEach((tab, i) => {
+      const selected = i === activeCase;
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      if (casePanels[i]) casePanels[i].hidden = !selected;
+    });
+    if (caseStage && !motionPaused) {
+      caseStage.classList.remove("is-pop");
+      void caseStage.offsetWidth;
+      caseStage.classList.add("is-pop");
+    }
+    if (focusTab) caseTabs[activeCase].focus();
+  }
+
+  caseTabs.forEach((tab, idx) => {
+    tab.addEventListener("click", () => selectCase(idx));
+    tab.addEventListener("keydown", (e) => {
+      const map = {
+        ArrowDown: activeCase + 1,
+        ArrowRight: activeCase + 1,
+        ArrowUp: activeCase - 1,
+        ArrowLeft: activeCase - 1,
+        Home: 0,
+        End: caseTabs.length - 1
+      };
+      if (!(e.key in map)) return;
+      e.preventDefault();
+      selectCase(map[e.key], true);
+    });
+  });
+
+  /* ------------------------------------------------------------------------
      8. Work Samples Category Filter Badges + Horizontal Slider
      ------------------------------------------------------------------------ */
   const rail = document.querySelector(".samples-rail");
@@ -414,7 +456,7 @@
   /* ------------------------------------------------------------------------
      12. Legacy Hash Alias Compatibility (#service / #works / #why)
      ------------------------------------------------------------------------ */
-  const hashAliases = { service: "services", works: "samples", why: "comparison", proof: "samples" };
+  const hashAliases = { service: "services", works: "samples", why: "case", comparison: "case", proof: "samples" };
   const initialHash = window.location.hash.replace(/^#/, "");
   if (hashAliases[initialHash]) {
     document.getElementById(hashAliases[initialHash])?.scrollIntoView({ behavior: "instant" });

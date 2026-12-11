@@ -295,7 +295,7 @@
   <div class="sp-drawer" id="sp-drawer" aria-hidden="true">
     <nav class="sp-drawer__panel" aria-label="モバイルメニュー">
       <a href="#services">サービス概要</a>
-      <a href="#comparison">選び方比較</a>
+      <a href="#case">ケーススタディ</a>
       <a href="#samples">制作イメージ</a>
       <a href="#flow">納品までの流れ</a>
       <a href="#faq">よくあるご質問</a>
@@ -398,9 +398,8 @@
               </figure>
             </div>
 
-            <!-- Stage bottom label + switcher dots -->
+            <!-- Stage bottom switcher dots -->
             <div class="stage-bar">
-              <p class="pattern-name">カフェ / KŌRO TOKYO（架空サンプル）</p>
               <div class="pattern-dots" role="tablist" aria-label="業種パターンの切り替え">
                 <button type="button" role="tab" aria-selected="true" aria-label="カフェ KŌRO TOKYO のサンプルを表示"></button>
                 <button type="button" role="tab" aria-selected="false" aria-label="歯科 CLAIRE AOYAMA のサンプルを表示"></button>
@@ -540,7 +539,7 @@
         </div>
         <p class="panel-note">月額費は税込です。</p>
         <div class="panel-footer">
-          <a class="text-link" href="pricing.html">追加メニュー・補助金・納期・対応範囲などの詳しい料金説明はこちら →</a>
+          <a class="text-link" href="pricing.html">追加メニュー・納期・対応範囲など詳細はこちら →</a>
         </div>
       </div>
     </section>
@@ -603,68 +602,76 @@
     </section>
 
     <!-- ====================================================================
-         5. HOW TO CHOOSE (Comparison Table)
+         5. CASE STUDY (Chibit-style Interactive Thought-Bubbles + Cloud Stage)
          ==================================================================== -->
-    <section class="section wrap" id="comparison" aria-labelledby="comparison-title">
+    <section class="section wrap case-section" id="case" aria-labelledby="case-title">
       <div class="section-head">
-        <h2 id="comparison-title">選び方比較</h2>
-        <span class="section-head__en" lang="en">HOW TO CHOOSE</span>
+        <h2 id="case-title">ケーススタディ</h2>
+        <span class="section-head__en" lang="en">CASE STUDY</span>
       </div>
 
-      <p class="scroll-hint" aria-hidden="true">表は横にスクロールしてご覧いただけます。</p>
-      <div class="comparison-scroll reveal" tabindex="0" role="region" aria-labelledby="comparison-title" aria-describedby="comparison-terms">
-        <table class="comparison-table">
-          <thead>
-            <tr>
-              <th scope="col">比較項目</th>
-              <th scope="col">シシノテ<br>一括制作・買い切り</th>
-              <th scope="col">月額制サブスク型</th>
-              <th scope="col">制作会社への個別依頼</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">向いているお店</th>
-              <td>お店の情報やデザインをまとめて揃えたい</td>
-              <td>運用や更新も継続して任せたい</td>
-              <td>個別の要件や仕様に合わせて作りたい</td>
-            </tr>
-            <tr>
-              <th scope="row">費用のかかり方</th>
-              <td>制作料金は買い切り39,800円〜（税込）</td>
-              <td>月額利用料。初期費用がかかる場合も</td>
-              <td>制作範囲に応じて見積もり。追加作業は別料金の場合も</td>
-            </tr>
-            <tr>
-              <th scope="row">月額・契約期間</th>
-              <td>自社管理0円／おまかせ保守4,980円（税込・任意、更新は月5回まで）</td>
-              <td>月額契約。最低利用期間や解約条件は要確認</td>
-              <td>制作契約と保守契約の範囲・期間を確認</td>
-            </tr>
-            <tr>
-              <th scope="row">チラシ・SNS・LINE</th>
-              <td>ホームページと一緒に一括制作可</td>
-              <td>対象に含まれるか、追加依頼できるかを確認</td>
-              <td>依頼先の対応範囲に応じて見積もり</td>
-            </tr>
-            <tr>
-              <th scope="row">公開後の権限・編集</th>
-              <td>権限を引き渡し。自分で編集可</td>
-              <td>編集権限や解約後の取り扱いを確認</td>
-              <td>納品時の権限、編集範囲や更新の依頼先を確認</td>
-            </tr>
-            <tr>
-              <th scope="row">相談相手</th>
-              <td>シシノテに相談可。継続更新は任意の保守で対応</td>
-              <td>契約先のサポート窓口</td>
-              <td>依頼した制作会社。納品後の相談範囲は要確認</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="case-layout">
+        <!-- Left: Swaying Thought-Bubble Triggers -->
+        <div class="case-nav" role="tablist" aria-label="よくあるご要望・ケーススタディ">
+          <button type="button" class="case-bubble" role="tab" id="case-tab-0" aria-controls="case-panel-0" aria-selected="true" style="--sway-d: 4.6s; --sway-t: 0s;">
+            <span>AIっぽいデザインにしたくない</span>
+          </button>
+          <button type="button" class="case-bubble" role="tab" id="case-tab-1" aria-controls="case-panel-1" aria-selected="false" tabindex="-1" style="--sway-d: 5.2s; --sway-t: -1.4s;">
+            <span>原稿作成からお願いしたい</span>
+          </button>
+          <button type="button" class="case-bubble" role="tab" id="case-tab-2" aria-controls="case-panel-2" aria-selected="false" tabindex="-1" style="--sway-d: 4.9s; --sway-t: -2.6s;">
+            <span>コスパ良く集客をしたい</span>
+          </button>
+          <button type="button" class="case-bubble" role="tab" id="case-tab-3" aria-controls="case-panel-3" aria-selected="false" tabindex="-1" style="--sway-d: 5.5s; --sway-t: -0.9s;">
+            <span>急いでホームページを作ってほしい</span>
+          </button>
+        </div>
+
+        <!-- Right: Organic Cloud Detail Stage with Pop Motion -->
+        <div class="case-stage" aria-live="polite">
+          <div class="case-stage__cloud" aria-hidden="true"></div>
+
+          <article class="case-panel" role="tabpanel" id="case-panel-0" aria-labelledby="case-tab-0">
+            <span class="case-panel__num" lang="en">CASE 01</span>
+            <h3>お店の空気感に合わせた、<br>オリジナルの世界観で。</h3>
+            <p>AIやテンプレートで自作すると、どこか見たことのある無難な仕上がりになりがちです。シシノテでは店舗の雰囲気・客層・強みに合わせて配色や書体・余白まで設計し、ホームページからチラシ・SNSまで「ちゃんとしたお店」と伝わる統一デザインで仕上げます。</p>
+            <div class="case-panel__tags">
+              <span>オリジナルデザイン設計</span>
+              <span>HP・チラシ・SNS統一</span>
+            </div>
+          </article>
+
+          <article class="case-panel" role="tabpanel" id="case-panel-1" aria-labelledby="case-tab-1" hidden>
+            <span class="case-panel__num" lang="en">CASE 02</span>
+            <h3>手書きメモや会話から、<br>伝わる文章に整えます。</h3>
+            <p>「何をどう書けばいいか分からない」「営業しながら文章を作る時間がない」という状態からでも大丈夫です。30分のヒアリングをもとに、ページ構成案から原稿のたたき台まですべてこちらで作成。ご確認いただきながらお店の言葉に仕上げます。</p>
+            <div class="case-panel__tags">
+              <span>全プラン原稿作成込み</span>
+              <span>素材が少なくてもOK</span>
+            </div>
+          </article>
+
+          <article class="case-panel" role="tabpanel" id="case-panel-2" aria-labelledby="case-tab-2" hidden>
+            <span class="case-panel__num" lang="en">CASE 03</span>
+            <h3>買い切り＋素材流用で、<br>集客まわりをまとめて整備。</h3>
+            <p>ホームページ制作で確定した原稿や写真を流用してチラシ・SNS・LINEへ展開するため、別々に発注するより費用を抑えて一括制作できます。Googleマップ初期整備やGA4設定、SEO・AIO対策まで含み、公開後は月額0円の自社管理も選べます。</p>
+            <div class="case-panel__tags">
+              <span>買い切り 39,800円〜</span>
+              <span>月額0円選択可・SEO/AIO対応</span>
+            </div>
+          </article>
+
+          <article class="case-panel" role="tabpanel" id="case-panel-3" aria-labelledby="case-tab-3" hidden>
+            <span class="case-panel__num" lang="en">CASE 04</span>
+            <h3>HPスタートプランなら、<br>2〜3週間を目安に公開。</h3>
+            <p>開業日やリニューアル時期が決まっているお店でも、まずは必要な基本情報と予約導線を1ページに凝縮した「HPスタートプラン（39,800円）」で2〜3週間を目安に公開できます。後からチラシやページ追加で段階的に広げることも可能です。</p>
+            <div class="case-panel__tags">
+              <span>公開目安 2〜3週間</span>
+              <span>段階的な拡張もOK</span>
+            </div>
+          </article>
+        </div>
       </div>
-      <p class="panel-note" id="comparison-terms">
-        他の選択肢の料金、契約条件、対応範囲、編集権限はサービスにより異なります。シシノテで制作したサイトは、公開後にWix有料プラン（月1,000〜1,500円程度）とドメインの実費が別途かかります。
-      </p>
     </section>
 
     <!-- ====================================================================

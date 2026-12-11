@@ -1187,65 +1187,203 @@ img {
 }
 
 /* ==========================================================================
-   COMPARISON TABLE (HOW TO CHOOSE)
+   CASE STUDY (Chibit-style Swaying Thought-Bubbles + Organic Cloud Pop Stage)
    ========================================================================== */
-.comparison-scroll {
-  overflow-x: auto;
-  border-radius: var(--radius-card);
+.case-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr);
+  gap: 44px;
+  align-items: center;
+}
+
+.case-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.case-bubble {
+  position: relative;
+  border: 0;
+  border-radius: var(--radius-pill);
   background: var(--white);
-}
-
-.comparison-table {
-  width: 100%;
-  min-width: 680px;
-  border-collapse: separate;
-  border-spacing: 0;
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-.comparison-table th,
-.comparison-table td {
+  color: var(--ink);
+  font-size: 0.98rem;
+  font-weight: 700;
+  padding: 18px 28px;
   text-align: left;
-  vertical-align: top;
-  padding: 18px 18px;
-  border-bottom: 1px solid var(--line);
+  opacity: 0.68;
+  box-shadow: 0 6px 18px rgba(23, 35, 59, 0.05);
+  transition:
+    background-color 0.3s var(--ease-out),
+    color 0.3s var(--ease-out),
+    opacity 0.3s var(--ease-out),
+    transform 0.35s var(--ease-elastic);
 }
 
-.comparison-table thead th {
+.case-bubble:nth-child(even) {
+  margin-left: 28px;
+}
+
+/* Thought-bubble trailing dots */
+.case-bubble::before,
+.case-bubble::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: inherit;
+  transition: background-color 0.3s var(--ease-out);
+}
+
+.case-bubble::before {
+  width: 12px;
+  height: 12px;
+  right: 26px;
+  bottom: -8px;
+}
+
+.case-bubble::after {
+  width: 7px;
+  height: 7px;
+  right: 16px;
+  bottom: -15px;
+}
+
+.js-motion .case-bubble {
+  animation: caseSway var(--sway-d, 4.8s) cubic-bezier(0.45, 0.05, 0.55, 0.95) var(--sway-t, 0s) infinite;
+}
+
+@keyframes caseSway {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 6px 0; }
+}
+
+.case-bubble:hover {
+  opacity: 0.95;
+  transform: scale(1.03);
+}
+
+.case-bubble[aria-selected="true"] {
   background: var(--ink);
   color: var(--white);
+  opacity: 1;
+  transform: scale(1.04);
+}
+
+/* Right: Organic Cloud Detail Stage */
+.case-stage {
+  position: relative;
+  isolation: isolate;
+  border-radius: 56px 48px 60px 44px / 48px 58px 46px 56px;
+  background: var(--mint);
+  padding: clamp(32px, 4.8vw, 56px);
+  min-height: 360px;
+  display: grid;
+  align-items: center;
+  overflow: hidden;
+}
+
+.case-stage__cloud {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.case-stage__cloud::before,
+.case-stage__cloud::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.case-stage__cloud::before {
+  width: 280px;
+  height: 280px;
+  top: -90px;
+  right: -70px;
+}
+
+.case-stage__cloud::after {
+  width: 210px;
+  height: 210px;
+  bottom: -80px;
+  left: -60px;
+  background: rgba(255, 134, 91, 0.14);
+}
+
+.case-stage.is-pop {
+  animation: casePop 0.58s cubic-bezier(0.22, 0.68, 0.3, 1);
+}
+
+@keyframes casePop {
+  0% { transform: scale(1, 1); }
+  28% { transform: scale(1.045, 0.94); }
+  62% { transform: scale(0.985, 1.028); }
+  100% { transform: scale(1, 1); }
+}
+
+.case-panel {
+  animation: caseFadeIn 0.38s var(--ease-out);
+}
+
+@keyframes caseFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.case-panel__num {
+  display: inline-block;
+  font-family: var(--f-en);
+  font-size: 0.78rem;
   font-weight: 700;
-  width: 27.3%;
-}
-
-.comparison-table thead th:first-child {
-  width: 18%;
-}
-
-.comparison-table thead th:nth-child(2) {
-  background: var(--navy-accent);
-}
-
-.comparison-table tbody th {
-  background: var(--card);
-  font-weight: 700;
-}
-
-.comparison-table tbody td:nth-child(2) {
-  background: #e9f4ef;
-  font-weight: 700;
-}
-
-.comparison-table tbody tr:last-child > * {
-  border-bottom: 0;
-}
-
-.scroll-hint {
-  display: none;
-  font-size: 0.8rem;
-  color: var(--muted);
+  letter-spacing: 0.12em;
+  color: var(--navy-accent);
   margin-bottom: 10px;
+}
+
+.case-panel h3 {
+  font-size: clamp(1.35rem, 2.6vw, 1.95rem);
+  font-weight: 900;
+  line-height: 1.38;
+  margin-bottom: 16px;
+}
+
+.case-panel p {
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: var(--ink-2);
+}
+
+.case-panel__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.case-panel__tags span {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 14px;
+}
+
+.case-panel__tags span:nth-child(2) {
+  background: var(--white);
+  color: var(--ink);
 }
 
 /* ==========================================================================
@@ -1954,6 +2092,13 @@ img {
   margin-top: 24px;
 }
 
+.scroll-hint {
+  display: none;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
 .scope-scroll {
   overflow-x: auto;
   border-radius: var(--radius-card);
@@ -2168,6 +2313,30 @@ html.motion-off .turn-heading mark::after {
   }
   .scroll-hint {
     display: block;
+  }
+  .case-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .case-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px 10px;
+  }
+  .case-bubble {
+    font-size: 0.84rem;
+    padding: 12px 18px;
+  }
+  .case-bubble:nth-child(even) {
+    margin-left: 0;
+  }
+  .case-bubble::before,
+  .case-bubble::after {
+    display: none;
+  }
+  .case-stage {
+    min-height: 290px;
+    border-radius: 34px;
   }
   .flow-layout {
     grid-template-columns: 1fr;

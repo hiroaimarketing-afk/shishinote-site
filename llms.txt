@@ -58,7 +58,7 @@
 
 ## 主要ページ
 
-- [トップページ](https://shishinote.jp/): サービス概要・選び方比較・架空サンプル・納品までの流れ・FAQ・30分無料相談フォーム
+- [トップページ](https://shishinote.jp/): サービス概要・ケーススタディ・制作イメージ・納品までの流れ・FAQ・30分無料相談フォーム
 - [料金プラン詳細](https://shishinote.jp/pricing.html): 制作費・月額費・追加メニュー・補助金・納期・対応範囲・他社比較・FAQ
 - [特定商取引法に基づく表記・プライバシーポリシー・利用規約](https://shishinote.jp/terms.html)
 - [カフェ制作サンプル（架空）](https://shishinote.jp/demos/koro-tokyo/): KŌRO TOKYO（スペシャルティ珈琲・ロースタリー）
