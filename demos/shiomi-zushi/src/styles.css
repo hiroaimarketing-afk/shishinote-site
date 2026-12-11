@@ -1,0 +1,1969 @@
+/* ==========================================================================
+   相模名物 潮見寿司 — Design System & Motion Styles (jofuku.jp architecture)
+   ========================================================================== */
+
+:root {
+  --navy: #0b446f;
+  --navy-deep: #002847;
+  --cream: #e7e3d2;
+  --vermilion: #a2332f;
+  --coral: #dd8e8b;
+  --white: #ffffff;
+  --ink-muted: #4b6175;
+  --font-ja: 'Shippori Antique', 'Zen Old Mincho', serif;
+  --font-en: 'Hepta Slab', Georgia, serif;
+  --ticker-h: 40px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ja);
+  color: var(--navy);
+  background: var(--navy-deep);
+  line-height: 1.8;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   1. Fixed Bottom Curtain-Reveal Photo (Behind Main Surface)
+   ========================================================================== */
+.curtain-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.curtain-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  filter: saturate(1.05) contrast(1.03);
+}
+
+.curtain-bg__vignette {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 24, 45, 0.35) 0%, rgba(0, 24, 45, 0.08) 45%, rgba(0, 24, 45, 0.55) 100%);
+}
+
+.curtain-bg__caption {
+  position: absolute;
+  left: 36px;
+  bottom: 28px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.page-surface {
+  position: relative;
+  z-index: 2;
+  background: var(--white);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.curtain-window {
+  position: relative;
+  z-index: 1;
+  height: 58vh;
+  min-height: 340px;
+  background: transparent;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 28px 36px;
+}
+
+.curtain-window__hint {
+  color: var(--white);
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+  writing-mode: vertical-rl;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+  border-right: 1px solid rgba(255, 255, 255, 0.65);
+  padding-right: 12px;
+}
+
+/* ==========================================================================
+   2. Loading Splash (Vertical Logo Ink Reveal)
+   ========================================================================== */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--white);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.65s var(--ease-editorial), visibility 0.65s var(--ease-editorial);
+}
+
+.splash.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.splash__logo-wrap {
+  width: 92px;
+  overflow: hidden;
+}
+
+.splash__logo {
+  width: 100%;
+  height: auto;
+  animation: splashReveal 0.85s var(--ease-editorial) both;
+}
+
+@keyframes splashReveal {
+  from {
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(-10px);
+    opacity: 0.2;
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   3. Top Sticky News Ticker
+   ========================================================================== */
+.top-ticker {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--ticker-h);
+  z-index: 90;
+  background: var(--white);
+  border-bottom: 1px solid var(--navy);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.top-ticker__track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: tickerScroll 34s linear infinite;
+}
+
+.top-ticker:hover .top-ticker__track {
+  animation-play-state: paused;
+}
+
+.top-ticker__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 36px;
+  font-size: 0.82rem;
+  color: var(--navy);
+  white-space: nowrap;
+  transition: color 0.25s;
+}
+
+.top-ticker__item:hover {
+  color: var(--vermilion);
+}
+
+.top-ticker__avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(11, 68, 111, 0.25);
+}
+
+.top-ticker__date {
+  font-family: var(--font-en);
+  font-weight: 600;
+  font-size: 0.78rem;
+  color: var(--vermilion);
+  letter-spacing: 0.04em;
+}
+
+@keyframes tickerScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ==========================================================================
+   4. Fixed Brand Logo, Header Controls & Right Floating Shop Tab
+   ========================================================================== */
+.fixed-logo {
+  position: fixed;
+  top: calc(var(--ticker-h) + 18px);
+  left: 26px;
+  z-index: 85;
+  width: 74px;
+  transition: transform 0.35s var(--ease-editorial), filter 0.35s ease;
+}
+
+.fixed-logo:hover {
+  transform: translateY(-2px);
+}
+
+.fixed-logo.is-on-dark img {
+  filter: brightness(0) invert(1) drop-shadow(0 2px 6px rgba(0, 0, 0, 0.25));
+}
+
+.fixed-logo.is-in-footer {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.fixed-header {
+  position: fixed;
+  top: calc(var(--ticker-h) + 16px);
+  right: 26px;
+  z-index: 88;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.header-tel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px 6px 10px;
+  border-radius: 999px;
+  background: rgba(231, 227, 210, 0.82);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(11, 68, 111, 0.15);
+  transition: transform 0.25s var(--ease-editorial), background 0.3s;
+}
+
+.header-tel:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.header-tel__ebi {
+  width: 44px;
+  height: auto;
+  transform: rotate(-8deg);
+  transition: transform 0.35s var(--ease-editorial);
+}
+
+.header-tel:hover .header-tel__ebi {
+  transform: rotate(4deg) scale(1.06);
+}
+
+.header-tel__meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.header-tel__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--navy);
+}
+
+.header-tel__number {
+  font-family: var(--font-en);
+  font-weight: 700;
+  font-size: 1.28rem;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+}
+
+/* Red Circular Hamburger Button (jofuku.jp signature offset 2nd bar) */
+.hamburger-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--vermilion);
+  border: 1.5px solid var(--navy);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0;
+  box-shadow: 0 6px 18px rgba(11, 68, 111, 0.18);
+  transition: transform 0.3s var(--ease-editorial), background 0.25s;
+}
+
+.hamburger-btn:hover {
+  transform: scale(1.05);
+  background: #8c2824;
+}
+
+.hamburger-btn__line {
+  width: 28px;
+  height: 1.8px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: transform 0.35s var(--ease-editorial), opacity 0.25s;
+}
+
+.hamburger-btn__line:nth-child(2) {
+  transform: translateX(-4px);
+}
+
+.hamburger-btn.is-open .hamburger-btn__line:nth-child(1) {
+  transform: translateY(8.8px) rotate(45deg);
+}
+
+.hamburger-btn.is-open .hamburger-btn__line:nth-child(2) {
+  opacity: 0;
+  transform: translateX(10px);
+}
+
+.hamburger-btn.is-open .hamburger-btn__line:nth-child(3) {
+  transform: translateY(-8.8px) rotate(-45deg);
+}
+
+/* Right Floating Vertical Navy Shop Tab */
+.floating-shop-tab {
+  position: fixed;
+  right: 0;
+  top: 52%;
+  transform: translateY(-50%);
+  z-index: 84;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 14px 0 0 14px;
+  padding: 20px 12px 18px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: -4px 8px 24px rgba(0, 40, 71, 0.24);
+  transition: transform 0.3s var(--ease-editorial), background 0.25s;
+}
+
+.floating-shop-tab:hover {
+  transform: translateY(-50%) translateX(-4px);
+  background: var(--navy-deep);
+}
+
+.floating-shop-tab__main {
+  writing-mode: vertical-rl;
+  font-size: 0.98rem;
+  letter-spacing: 0.22em;
+  font-weight: 500;
+}
+
+.floating-shop-tab__sub {
+  writing-mode: vertical-rl;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  opacity: 0.85;
+  position: absolute;
+  left: 7px;
+  top: 22px;
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .floating-shop-tab {
+    flex-direction: row-reverse;
+    align-items: center;
+    padding: 22px 13px 54px 12px;
+    gap: 4px;
+  }
+  .floating-shop-tab__sub {
+    display: block;
+    position: static;
+  }
+  .floating-shop-tab__icon {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.floating-shop-tab__icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* ==========================================================================
+   5. Full-Screen 40/60 Split Menu Drawer
+   ========================================================================== */
+.menu-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 86;
+}
+
+.menu-drawer__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 24, 45, 0.45);
+  opacity: 0;
+  transition: opacity 0.45s var(--ease-editorial);
+}
+
+.menu-drawer.is-open .menu-drawer__backdrop {
+  opacity: 1;
+}
+
+.menu-drawer__panel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 40% 60%;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.45s var(--ease-editorial), transform 0.45s var(--ease-editorial);
+}
+
+.menu-drawer.is-open .menu-drawer__panel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.menu-drawer__visual {
+  position: relative;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.menu-drawer__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.09);
+  transition: transform 1.2s var(--ease-editorial);
+}
+
+.menu-drawer.is-open .menu-drawer__photo {
+  transform: scale(1);
+}
+
+.menu-drawer__visual-badge {
+  position: absolute;
+  left: 32px;
+  bottom: 32px;
+  width: 68px;
+  filter: brightness(0) invert(1) drop-shadow(0 3px 12px rgba(0, 0, 0, 0.45));
+}
+
+.menu-drawer__content {
+  background: var(--white);
+  padding: calc(var(--ticker-h) + 84px) 72px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+}
+
+.menu-drawer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(11, 68, 111, 0.2);
+}
+
+.menu-drawer__link {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 8px;
+  border-bottom: 1px solid rgba(11, 68, 111, 0.2);
+  opacity: 0;
+  transform: translateX(18px);
+  transition: opacity 0.45s var(--ease-editorial), transform 0.45s var(--ease-editorial), color 0.25s;
+}
+
+.menu-drawer.is-open .menu-drawer__link {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.menu-drawer.is-open li:nth-child(1) .menu-drawer__link { transition-delay: 0.05s; }
+.menu-drawer.is-open li:nth-child(2) .menu-drawer__link { transition-delay: 0.10s; }
+.menu-drawer.is-open li:nth-child(3) .menu-drawer__link { transition-delay: 0.15s; }
+.menu-drawer.is-open li:nth-child(4) .menu-drawer__link { transition-delay: 0.20s; }
+.menu-drawer.is-open li:nth-child(5) .menu-drawer__link { transition-delay: 0.25s; }
+.menu-drawer.is-open li:nth-child(6) .menu-drawer__link { transition-delay: 0.30s; }
+.menu-drawer.is-open li:nth-child(7) .menu-drawer__link { transition-delay: 0.35s; }
+
+.menu-drawer__link .en {
+  font-family: var(--font-en);
+  font-size: 0.85rem;
+  color: var(--vermilion);
+  width: 112px;
+  letter-spacing: 0.06em;
+}
+
+.menu-drawer__link .ja {
+  font-size: 1.25rem;
+  letter-spacing: 0.1em;
+}
+
+.menu-drawer__hover-icon {
+  margin-left: auto;
+  width: 34px;
+  opacity: 0;
+  transform: translateX(-8px) rotate(-10deg);
+  transition: opacity 0.25s, transform 0.3s var(--ease-editorial);
+}
+
+.menu-drawer__link:hover {
+  color: var(--vermilion);
+}
+
+.menu-drawer__link:hover .menu-drawer__hover-icon {
+  opacity: 1;
+  transform: translateX(0) rotate(0deg);
+}
+
+.menu-drawer__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 28px;
+}
+
+.menu-drawer__tel-label {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.menu-drawer__tel-num {
+  font-family: var(--font-en);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.menu-drawer__actions {
+  display: flex;
+  gap: 12px;
+}
+
+.drawer-mini-btn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--navy);
+  background: var(--white);
+  color: var(--navy);
+  font-size: 0.84rem;
+  transition: background 0.25s, color 0.25s;
+}
+
+.drawer-mini-btn:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+
+/* ==========================================================================
+   6. Washi Cream Canvas (Hero + About) with Fixed Seigaiha Wave Pattern
+   ========================================================================== */
+.washi-canvas {
+  position: relative;
+  background-color: var(--cream);
+  background-image:
+    radial-gradient(circle at 50% 100%, transparent 0, transparent 22px, rgba(11, 68, 111, 0.065) 22px, rgba(11, 68, 111, 0.065) 24px, transparent 24px, transparent 34px, rgba(11, 68, 111, 0.055) 34px, rgba(11, 68, 111, 0.055) 36px, transparent 36px),
+    radial-gradient(circle at 0% 50%, transparent 0, transparent 22px, rgba(11, 68, 111, 0.065) 22px, rgba(11, 68, 111, 0.065) 24px, transparent 24px, transparent 34px, rgba(11, 68, 111, 0.055) 34px, rgba(11, 68, 111, 0.055) 36px, transparent 36px),
+    radial-gradient(circle at 100% 50%, transparent 0, transparent 22px, rgba(11, 68, 111, 0.065) 22px, rgba(11, 68, 111, 0.065) 24px, transparent 24px, transparent 34px, rgba(11, 68, 111, 0.055) 34px, rgba(11, 68, 111, 0.055) 36px, transparent 36px);
+  background-size: 84px 48px;
+  background-position: bottom center;
+  background-attachment: fixed;
+  border-bottom: 1px solid var(--navy);
+}
+
+/* Soft top cream veil so Seigaiha emerges gently toward the bottom */
+.washi-canvas::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(231, 227, 210, 0.96) 0%, rgba(231, 227, 210, 0.85) 38%, rgba(231, 227, 210, 0.25) 82%, rgba(231, 227, 210, 0) 100%);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   7. HERO — Scalloped Cloud-Masked Slider
+   ========================================================================== */
+.hero {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  padding: calc(var(--ticker-h) + 52px) 48px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__stage {
+  width: 100%;
+  max-width: 1180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-cloud {
+  position: relative;
+  width: min(92vw, 1080px);
+  aspect-ratio: 1000 / 690;
+}
+
+.hero-cloud__slider {
+  position: absolute;
+  inset: 0;
+  clip-path: url(#cloudClip);
+  -webkit-clip-path: url(#cloudClip);
+  background: #d5ccb7;
+  overflow: hidden;
+}
+
+.hero-cloud__slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  transition: opacity 1.25s ease;
+}
+
+.hero-cloud__slide.is-active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero-cloud__slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1);
+}
+
+.hero-cloud__slide.is-active img {
+  animation: heroKenBurns 8.5s ease-out forwards;
+}
+
+@keyframes heroKenBurns {
+  from { transform: scale(1); }
+  to   { transform: scale(1.08); }
+}
+
+.hero-cloud__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+  overflow: visible;
+}
+
+.cloud-stroke-vermilion {
+  fill: none;
+  stroke: var(--vermilion);
+  stroke-width: 18;
+  stroke-linejoin: round;
+}
+
+.cloud-stroke-white {
+  fill: none;
+  stroke: var(--cream);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.cloud-stroke-navy {
+  fill: none;
+  stroke: var(--navy);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.hero-meta {
+  margin-top: -12px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-meta__caption {
+  font-size: 0.88rem;
+  letter-spacing: 0.16em;
+  color: var(--navy);
+  background: rgba(231, 227, 210, 0.9);
+  padding: 4px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(11, 68, 111, 0.22);
+}
+
+.hero-meta__dots {
+  display: flex;
+  gap: 10px;
+}
+
+.hero-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid var(--navy);
+  background: transparent;
+  padding: 0;
+  transition: background 0.25s, transform 0.25s;
+}
+
+.hero-dot.is-active {
+  background: var(--vermilion);
+  border-color: var(--vermilion);
+  transform: scale(1.2);
+}
+
+/* ==========================================================================
+   8. ABOUT — Illustration, Vertical Prose & Overlapping Chef Cutouts
+   ========================================================================== */
+.about {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 32px 0;
+}
+
+.about__illust-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 44px;
+}
+
+.about__illust {
+  width: min(76vw, 390px);
+  height: auto;
+  filter: drop-shadow(0 8px 16px rgba(11, 68, 111, 0.08));
+}
+
+.about__vertical-stage {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 54px;
+  min-height: 360px;
+  padding-bottom: 130px;
+}
+
+.about__heading-col {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.about__en-label {
+  font-family: var(--font-en);
+  color: var(--vermilion);
+  font-size: 0.92rem;
+  letter-spacing: 0.12em;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+}
+
+.about__title {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.6vw, 2.3rem);
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: 0.16em;
+  color: var(--navy);
+}
+
+.about__prose {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  color: var(--navy);
+}
+
+.about__line {
+  margin: 0;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.8s var(--ease-editorial), transform 0.8s var(--ease-editorial);
+}
+
+.about__prose.is-visible .about__line {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Chef Cutouts Standing at Bottom Left & Right Overlapping News Border */
+.about__chefs {
+  position: relative;
+  height: 60px;
+  pointer-events: none;
+}
+
+.about__chef {
+  position: absolute;
+  bottom: -46px;
+  margin: 0;
+  z-index: 6;
+}
+
+.about__chef--left {
+  left: 4%;
+  width: clamp(120px, 13vw, 178px);
+}
+
+.about__chef--right {
+  right: 4%;
+  width: clamp(126px, 13.5vw, 184px);
+}
+
+.about__chef img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 12px 16px rgba(0, 24, 45, 0.16));
+}
+
+/* ==========================================================================
+   9. Editorial Band Frame & Double-Offset Oval CTA
+   ========================================================================== */
+.editorial-band {
+  background: var(--white);
+  position: relative;
+}
+
+.editorial-frame {
+  max-width: 1120px;
+  margin: 0 auto;
+  border-left: 1px solid var(--navy);
+  border-right: 1px solid var(--navy);
+  padding: 96px 68px;
+}
+
+.section-en-tag {
+  font-family: var(--font-en);
+  color: var(--vermilion);
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  display: block;
+}
+
+.section-ja-vertical {
+  margin: 6px 0 0;
+  writing-mode: vertical-rl;
+  font-size: 1.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: var(--navy);
+}
+
+/* Signature jofuku.jp Double-Offset Oval CTA Button */
+.oval-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 248px;
+  height: 68px;
+  padding: 0 36px;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  color: var(--navy);
+  font-size: 0.96rem;
+  letter-spacing: 0.12em;
+  isolation: isolate;
+  transition: transform 0.28s var(--ease-editorial), color 0.28s;
+}
+
+.oval-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--vermilion);
+  border: 1.5px solid var(--navy);
+  transform: translate(5px, 5px);
+  z-index: -2;
+  transition: transform 0.28s var(--ease-editorial);
+}
+
+.oval-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--white);
+  border: 1.5px solid var(--navy);
+  z-index: -1;
+  transition: background 0.28s, transform 0.28s var(--ease-editorial);
+}
+
+.oval-cta:hover {
+  transform: translate(3px, 3px);
+  color: var(--white);
+}
+
+.oval-cta:hover::before {
+  transform: translate(1px, 1px);
+}
+
+.oval-cta:hover::after {
+  background: var(--vermilion);
+}
+
+.oval-cta__arrow {
+  font-size: 0.72rem;
+}
+
+/* White Variant for Vermilion Products Section */
+.oval-cta--white {
+  color: var(--white);
+}
+
+.oval-cta--white::before {
+  background: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  transform: translate(6px, 5px);
+}
+
+.oval-cta--white::after {
+  background: var(--vermilion);
+  border: 1.5px solid var(--white);
+}
+
+.oval-cta--white:hover {
+  color: var(--vermilion);
+}
+
+.oval-cta--white:hover::after {
+  background: var(--white);
+}
+
+/* ==========================================================================
+   10. NEWS SECTION
+   ========================================================================== */
+.news-layout {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px dashed rgba(11, 68, 111, 0.35);
+}
+
+.news-item {
+  border-bottom: 1px dashed rgba(11, 68, 111, 0.35);
+}
+
+.news-item__link {
+  display: grid;
+  grid-template-columns: 112px 92px 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 8px;
+  transition: background 0.25s, transform 0.25s var(--ease-editorial);
+}
+
+.news-item__link:hover {
+  background: rgba(231, 227, 210, 0.35);
+  transform: translateX(4px);
+}
+
+.news-item__date {
+  font-family: var(--font-en);
+  font-weight: 600;
+  color: var(--vermilion);
+  font-size: 0.92rem;
+}
+
+.news-item__cat {
+  font-size: 0.74rem;
+  text-align: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(11, 68, 111, 0.35);
+  color: var(--navy);
+}
+
+.news-item__title {
+  font-size: 0.98rem;
+  color: var(--navy);
+}
+
+.news-cta-wrap {
+  margin-top: 40px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ==========================================================================
+   11. TRANSITION MARQUEE BANDS + @keyframes moveFish
+   ========================================================================== */
+.marquee-band {
+  background: var(--white);
+  border-top: 1px solid var(--navy);
+  border-bottom: 1px solid var(--navy);
+  overflow: hidden;
+  padding: 16px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeRun 40s linear infinite;
+}
+
+.marquee-track--reverse {
+  animation-direction: reverse;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+  padding-right: 44px;
+}
+
+.marquee-phrase {
+  font-size: 1.45rem;
+  letter-spacing: 0.18em;
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.marquee-fish {
+  height: 54px;
+  width: auto;
+  animation: moveFish 2.6s ease-in-out infinite;
+}
+
+.marquee-fish--alt {
+  height: 46px;
+  animation-delay: -1.3s;
+}
+
+@keyframes marqueeRun {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes moveFish {
+  0%, 100% { transform: rotate(-3deg) translateY(-2px); }
+  50%      { transform: rotate(3.5deg) translateY(3px); }
+}
+
+/* ==========================================================================
+   12. PRODUCTS SECTION (Vermilion #a2332f + SVG drawCircle Pagination)
+   ========================================================================== */
+.products-section {
+  position: relative;
+  background: var(--vermilion);
+  color: var(--white);
+  padding: 112px 32px 104px;
+  overflow: hidden;
+}
+
+/* Diagonal Crest & Brand Watermark */
+.products-watermark {
+  position: absolute;
+  inset: -40%;
+  opacity: 0.065;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    -28deg,
+    transparent 0,
+    transparent 90px,
+    rgba(255, 255, 255, 0.3) 90px,
+    rgba(255, 255, 255, 0.3) 91px
+  );
+}
+
+.products-watermark::after {
+  content: "潮見寿司  相模名物  潮見寿司  相模名物  潮見寿司  相模名物";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8.5rem;
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  white-space: nowrap;
+  transform: rotate(-22deg);
+  color: var(--white);
+}
+
+.products-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.product-row {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.product-row--reverse .product-carousel {
+  order: 2;
+}
+
+.product-row--reverse .product-copy {
+  order: 1;
+}
+
+.product-carousel__frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--white);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 22px 44px rgba(68, 14, 12, 0.32);
+}
+
+.product-carousel__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 0.85s var(--ease-editorial), transform 1.2s var(--ease-editorial);
+}
+
+.product-carousel__slide.is-active {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 1;
+}
+
+.product-carousel__slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Animated SVG Ring Pagination (@keyframes drawCircle) */
+.circle-pagination {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.circle-dot {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  display: grid;
+  place-items: center;
+}
+
+.circle-dot svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.circle-dot .ring-track {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.22);
+  stroke-width: 1.5;
+}
+
+.circle-dot .ring-progress {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 1.8;
+  stroke-dasharray: 69.12;
+  stroke-dashoffset: 69.12;
+}
+
+.circle-dot.is-active .ring-progress {
+  animation: drawCircle 4.2s linear forwards;
+}
+
+.circle-dot .core {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  transition: background 0.25s, transform 0.25s;
+}
+
+.circle-dot.is-active .core {
+  background: var(--white);
+  transform: scale(1.25);
+}
+
+@keyframes drawCircle {
+  from { stroke-dashoffset: 69.12; }
+  to   { stroke-dashoffset: 0; }
+}
+
+.product-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.product-copy__vertical {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-copy__en {
+  font-family: var(--font-en);
+  font-size: 0.88rem;
+  letter-spacing: 0.12em;
+  color: var(--coral);
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+}
+
+.product-copy__title {
+  margin: 0;
+  font-size: clamp(1.55rem, 2.3vw, 2.05rem);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.16em;
+  color: var(--white);
+}
+
+.product-copy__desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.95;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.products-divider {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  margin: 76px 0;
+}
+
+/* Dual Large Elliptical Banners: Menu / Take Out */
+.dual-oval-row {
+  margin-top: 84px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 44px;
+}
+
+.dual-oval-banner {
+  position: relative;
+  height: 124px;
+  border-radius: 50%;
+  border: 1.5px solid var(--white);
+  background: transparent;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  z-index: 1;
+  transition: background 0.3s var(--ease-editorial), color 0.3s, transform 0.3s var(--ease-editorial);
+}
+
+.dual-oval-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.72);
+  transform: translate(7px, 6px);
+  z-index: -1;
+  transition: transform 0.3s var(--ease-editorial);
+}
+
+.dual-oval-banner:hover {
+  background: var(--white);
+  color: var(--vermilion);
+  transform: translate(3px, 3px);
+}
+
+.dual-oval-banner:hover::after {
+  transform: translate(1px, 1px);
+}
+
+.dual-oval-banner__en {
+  font-family: var(--font-en);
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+}
+
+.dual-oval-banner__ja {
+  font-size: 1.12rem;
+  letter-spacing: 0.16em;
+}
+
+.dual-oval-banner__arrow {
+  font-size: 0.8rem;
+}
+
+/* ==========================================================================
+   13. WIDE KITCHEN PHOTO & OVERLAPPING CHIRASHI BOWL + BLOG
+   ========================================================================== */
+.kitchen-banner {
+  background: var(--white);
+  padding: 0;
+  overflow: hidden;
+}
+
+.kitchen-banner__media {
+  width: 100%;
+  height: clamp(280px, 44vw, 520px);
+  overflow: hidden;
+}
+
+.kitchen-banner__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  transition: transform 1.2s var(--ease-editorial);
+}
+
+.kitchen-banner__media:hover img {
+  transform: scale(1.03);
+}
+
+.blog-section {
+  position: relative;
+}
+
+.chirashi-overlap {
+  position: absolute;
+  top: -118px;
+  right: max(4%, calc((100vw - 1120px) / 2 + 24px));
+  width: clamp(170px, 19vw, 252px);
+  margin: 0;
+  z-index: 8;
+  pointer-events: none;
+}
+
+.chirashi-overlap img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 18px 26px rgba(0, 24, 45, 0.22));
+  transition: transform 0.9s var(--ease-editorial);
+}
+
+.blog-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 44px;
+}
+
+.blog-pickup {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px;
+  margin-bottom: 48px;
+}
+
+.blog-card {
+  cursor: pointer;
+}
+
+.blog-card__thumb {
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(11, 68, 111, 0.2);
+  margin-bottom: 14px;
+}
+
+.blog-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-editorial);
+}
+
+.blog-card:hover .blog-card__thumb img {
+  transform: scale(1.06);
+}
+
+.blog-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.blog-card__date {
+  font-family: var(--font-en);
+  font-size: 0.85rem;
+  color: var(--vermilion);
+  font-weight: 600;
+}
+
+.blog-card__tag {
+  font-size: 0.72rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.blog-card__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: var(--navy);
+}
+
+.blog-grid-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--navy);
+}
+
+.blog-grid-item {
+  display: grid;
+  grid-template-columns: 112px 110px 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 8px;
+  border-bottom: 1px solid rgba(11, 68, 111, 0.28);
+}
+
+.blog-grid-item time {
+  font-family: var(--font-en);
+  font-size: 0.88rem;
+  color: var(--vermilion);
+  font-weight: 600;
+}
+
+.blog-grid-item .tag {
+  font-size: 0.74rem;
+  text-align: center;
+  border: 1px solid rgba(11, 68, 111, 0.3);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+
+.blog-grid-item p {
+  margin: 0;
+  font-size: 0.94rem;
+}
+
+.blog-cta-wrap {
+  margin-top: 42px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   14. ACCESS SECTION & NAVY FOOTER
+   ========================================================================== */
+.access-section {
+  border-top: 1px solid var(--navy);
+}
+
+.access-frame {
+  padding-bottom: 56px;
+}
+
+.access-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.access-left {
+  position: relative;
+  padding-bottom: 136px;
+}
+
+.access-map {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1.5px solid var(--navy);
+  box-shadow: 0 12px 28px rgba(11, 68, 111, 0.14);
+}
+
+.access-map__svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.access-chef-cutout {
+  position: absolute;
+  left: 24px;
+  bottom: -102px;
+  width: 146px;
+  margin: 0;
+  z-index: 8;
+  pointer-events: none;
+}
+
+.access-chef-cutout img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 12px 18px rgba(0, 24, 45, 0.25));
+}
+
+.access-table {
+  margin: 0;
+  border-top: 1px solid rgba(11, 68, 111, 0.25);
+}
+
+.access-table__row {
+  display: grid;
+  grid-template-columns: 104px 1fr;
+  gap: 18px;
+  padding: 13px 0;
+  border-bottom: 1px dashed rgba(11, 68, 111, 0.28);
+  font-size: 0.93rem;
+}
+
+.access-table__row dt {
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.access-table__row dd {
+  margin: 0;
+  color: var(--navy);
+}
+
+.access-table__row small {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.access-map-tag {
+  display: inline-block;
+  margin-left: 10px;
+  font-family: var(--font-en);
+  font-size: 0.78rem;
+  color: var(--vermilion);
+  border-bottom: 1px solid var(--vermilion);
+}
+
+.access-phone-block {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.access-phone-oval {
+  display: inline-block;
+  padding: 6px 28px;
+  border-radius: 50%;
+  border: 1px solid var(--navy);
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  color: var(--navy);
+}
+
+.access-phone-number {
+  font-family: var(--font-en);
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--navy);
+  transition: color 0.25s;
+}
+
+.access-phone-number:hover {
+  color: var(--vermilion);
+}
+
+/* Navy Footer */
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  padding: 76px 36px 56px;
+  position: relative;
+  z-index: 4;
+}
+
+.site-footer__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 100px 1fr 280px;
+  gap: 48px;
+  align-items: start;
+}
+
+.site-footer__logo {
+  width: 72px;
+  filter: brightness(0) invert(1);
+}
+
+.site-footer__nav {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 32px;
+  padding-top: 6px;
+}
+
+.site-footer__nav a {
+  writing-mode: vertical-rl;
+  font-size: 0.94rem;
+  letter-spacing: 0.18em;
+  color: rgba(255, 255, 255, 0.92);
+  transition: color 0.25s, transform 0.25s;
+}
+
+.site-footer__nav a:hover {
+  color: var(--coral);
+  transform: translateY(-4px);
+}
+
+.site-footer__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  gap: 18px;
+}
+
+.site-footer__addr {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.85;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.footer-assets-btn {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: transparent;
+  color: var(--white);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  transition: background 0.25s, color 0.25s;
+}
+
+.footer-assets-btn:hover {
+  background: var(--white);
+  color: var(--navy);
+}
+
+.site-footer__copy {
+  margin: 0;
+  font-family: var(--font-en);
+  font-size: 0.72rem;
+  opacity: 0.65;
+}
+
+/* ==========================================================================
+   15. Scroll Reveal Animations
+   ========================================================================== */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--ease-editorial), transform 0.8s var(--ease-editorial);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-chef {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.9s var(--ease-editorial), transform 0.9s var(--ease-editorial);
+}
+
+.reveal-chef.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-bowl {
+  opacity: 0;
+  transform: translateY(24px) rotate(-8deg) scale(0.92);
+  transition: opacity 0.9s var(--ease-editorial), transform 0.95s var(--ease-editorial);
+}
+
+.reveal-bowl.is-visible {
+  opacity: 1;
+  transform: translateY(0) rotate(0deg) scale(1);
+}
+
+/* ==========================================================================
+   16. Modals (Menu / Online Shop / STEP 2 Assets Inspector)
+   ========================================================================== */
+.info-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.info-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 24, 45, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.info-modal__box {
+  position: relative;
+  z-index: 2;
+  width: min(94vw, 680px);
+  max-height: 86vh;
+  overflow-y: auto;
+  background: var(--white);
+  border: 1.5px solid var(--navy);
+  border-radius: 16px;
+  padding: 40px 36px;
+  color: var(--navy);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.35);
+}
+
+.info-modal__box--wide {
+  width: min(94vw, 960px);
+}
+
+.info-modal__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--navy);
+  background: var(--white);
+  color: var(--navy);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.info-modal__close:hover {
+  background: var(--vermilion);
+  border-color: var(--vermilion);
+  color: var(--white);
+}
+
+.modal-kicker {
+  font-family: var(--font-en);
+  font-size: 0.8rem;
+  color: var(--vermilion);
+  letter-spacing: 0.1em;
+}
+
+.modal-title {
+  margin: 6px 0 18px;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.modal-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(11, 68, 111, 0.25);
+}
+
+.modal-menu-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px dashed rgba(11, 68, 111, 0.25);
+}
+
+.modal-price {
+  font-family: var(--font-en);
+  font-weight: 600;
+  color: var(--vermilion);
+  white-space: nowrap;
+}
+
+/* Assets Inspector Grid */
+.assets-inspector__tag {
+  font-family: var(--font-en);
+  font-size: 0.78rem;
+  color: var(--vermilion);
+  letter-spacing: 0.12em;
+}
+
+.assets-inspector__title {
+  margin: 6px 0 10px;
+  font-size: 1.4rem;
+}
+
+.assets-inspector__desc {
+  margin: 0 0 24px;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.assets-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.asset-card {
+  margin: 0;
+  border: 1px solid rgba(11, 68, 111, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.asset-card--checker {
+  background-color: #f4f4f4;
+  background-image:
+    linear-gradient(45deg, #dcdcdc 25%, transparent 25%),
+    linear-gradient(-45deg, #dcdcdc 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #dcdcdc 75%),
+    linear-gradient(-45deg, transparent 75%, #dcdcdc 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.asset-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.asset-card figcaption {
+  background: var(--white);
+  border-top: 1px solid rgba(11, 68, 111, 0.15);
+  padding: 8px;
+  font-size: 0.72rem;
+  text-align: center;
+  color: var(--navy);
+}
+
+/* ==========================================================================
+   17. Responsive Rules
+   ========================================================================== */
+@media (max-width: 960px) {
+  .header-tel { display: none; }
+  .fixed-logo { width: 58px; left: 16px; }
+  .editorial-frame { padding: 64px 24px; border: 0; }
+  .news-layout,
+  .product-row,
+  .access-grid,
+  .site-footer__inner,
+  .dual-oval-row,
+  .blog-pickup {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .product-row--reverse .product-carousel,
+  .product-row--reverse .product-copy { order: initial; }
+  .news-item__link,
+  .blog-grid-item { grid-template-columns: 1fr; gap: 6px; }
+  .menu-drawer__panel { grid-template-columns: 1fr; }
+  .menu-drawer__visual { display: none; }
+  .menu-drawer__content { padding: 92px 28px 36px; }
+  .about__vertical-stage { gap: 24px; padding-bottom: 180px; }
+  .about__chef--left { left: 2%; width: 112px; }
+  .about__chef--right { right: 2%; width: 116px; }
+  .chirashi-overlap { top: -82px; width: 148px; }
+  .assets-grid { grid-template-columns: repeat(2, 1fr); }
+  .site-footer__nav { justify-content: flex-start; gap: 20px; }
+  .site-footer__meta { align-items: flex-start; text-align: left; }
+}
