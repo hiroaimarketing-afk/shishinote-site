@@ -270,14 +270,38 @@
   reducedMQ.addEventListener("change", (e) => applyMotionState(e.matches, false));
 
   /* ------------------------------------------------------------------------
-     8. Work Samples Horizontal Slider
+     8. Work Samples Category Filter Badges + Horizontal Slider
      ------------------------------------------------------------------------ */
   const rail = document.querySelector(".samples-rail");
   const sampleCards = rail ? [...rail.querySelectorAll(".sample-card")] : [];
+  const sampleFilterBtns = [...document.querySelectorAll(".sample-filter-pill")];
+
+  function getVisibleSamples() {
+    return sampleCards.filter((card) => !card.hidden);
+  }
+
+  function applySampleFilter(category) {
+    sampleFilterBtns.forEach((btn) => {
+      btn.setAttribute("aria-selected", String(btn.dataset.filter === category));
+    });
+    sampleCards.forEach((card) => {
+      card.hidden = category !== "all" && card.dataset.category !== category;
+    });
+    if (rail) {
+      rail.scrollTo({ left: 0, behavior: motionPaused ? "instant" : "smooth" });
+    }
+  }
+
+  sampleFilterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => applySampleFilter(btn.dataset.filter || "all"));
+  });
+
   function slideSamples(dir) {
-    if (!rail || !sampleCards.length) return;
+    const visible = getVisibleSamples();
+    if (!rail || !visible.length) return;
     const maxScroll = rail.scrollWidth - rail.clientWidth;
-    const stops = sampleCards.map((card) => Math.min(maxScroll, card.offsetLeft - sampleCards[0].offsetLeft));
+    if (maxScroll <= 2) return;
+    const stops = visible.map((card) => Math.min(maxScroll, card.offsetLeft - visible[0].offsetLeft));
     let target;
     if (dir > 0) {
       target = stops.find((pos) => pos > rail.scrollLeft + 8) ?? 0;
