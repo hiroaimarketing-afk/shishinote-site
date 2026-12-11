@@ -700,35 +700,38 @@ img {
   background: var(--ink);
 }
 
-/* Right vertical white strips */
+/* Right vertical white strips (Chibit-style top-right placement, tight height per strip) */
 .hero-vertical {
   display: flex;
   flex-direction: row-reverse;
-  justify-content: center;
+  align-items: flex-start;
+  justify-content: flex-end;
   gap: 8px;
   align-self: start;
-  margin-top: 30px;
+  justify-self: end;
+  margin-top: 2px;
 }
 
 .hero-vertical span {
   writing-mode: vertical-rl;
   text-orientation: upright;
+  height: max-content;
   background: var(--white);
-  font-size: clamp(0.92rem, 1.45vw, 1.25rem);
+  font-size: clamp(0.88rem, 1.35vw, 1.15rem);
   font-weight: 700;
-  letter-spacing: 0.16em;
-  padding: 16px 9px;
+  letter-spacing: 0.14em;
+  padding: 15px 9px;
   border-radius: 40px;
   white-space: nowrap;
   transform-origin: top center;
 }
 
 .hero-vertical span:nth-child(2) {
-  margin-top: 34px;
+  margin-top: 18px;
 }
 
 .hero-vertical span:nth-child(3) {
-  margin-top: 68px;
+  margin-top: 36px;
   background: var(--mint);
 }
 
@@ -1000,6 +1003,8 @@ img {
   font-weight: 700;
   letter-spacing: 0.14em;
   color: var(--ink-2);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -2390,16 +2395,17 @@ html.motion-off .turn-heading mark::after {
   }
   .hero-vertical {
     justify-self: start;
+    align-items: flex-start;
     margin-top: 8px;
     margin-left: 8px;
-    padding-bottom: 24px;
+    padding-bottom: 16px;
   }
   .hero-vertical span {
-    font-size: 0.96rem;
+    font-size: 0.9rem;
     padding: 11px 7px;
   }
-  .hero-vertical span:nth-child(2) { margin-top: 14px; }
-  .hero-vertical span:nth-child(3) { margin-top: 28px; }
+  .hero-vertical span:nth-child(2) { margin-top: 12px; }
+  .hero-vertical span:nth-child(3) { margin-top: 24px; }
 
   .hero-copy h1 {
     font-size: clamp(2rem, 8.6vw, 3rem);
