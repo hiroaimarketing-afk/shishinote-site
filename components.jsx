@@ -55,10 +55,10 @@ const Header = ({ pricing }) => {
 
 const CONSULTATION_TOPICS = [
   "まだ決まっていない",
-  "ライトプラン 59,800円",
-  "集客・MEOスタンダード 98,000円",
-  "カスタム制作",
-  "補助金セット事前相談",
+  "HPスタートプラン 39,800円",
+  "きほん揃えプラン 99,800円",
+  "ぜんぶ揃えプラン 149,800円",
+  "補助金を使う場合のお見積もり相談",
 ];
 
 const ContactForm = () => {
@@ -70,7 +70,7 @@ const ContactForm = () => {
   const [status, setStatus] = React.useState({ state: "", msg: "" });
 
   React.useEffect(() => {
-    const selectSubsidy = () => setTopic("補助金セット事前相談");
+    const selectSubsidy = () => setTopic("補助金を使う場合のお見積もり相談");
     window.addEventListener("subsidy-consultation", selectSubsidy);
     return () => window.removeEventListener("subsidy-consultation", selectSubsidy);
   }, []);
