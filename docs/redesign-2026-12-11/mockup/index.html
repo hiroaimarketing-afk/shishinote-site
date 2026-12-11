@@ -29,14 +29,14 @@ header{display:flex;align-items:center;justify-content:space-between;gap:24px;he
 .vertical{display:flex;flex-direction:row-reverse;justify-content:center;gap:6px;align-self:start;margin-top:41px}.vertical span{writing-mode:vertical-rl;background:white;font-size:clamp(.85rem,1.6vw,1.3rem);font-weight:850;letter-spacing:.15em;padding:13px 7px;border-radius:40px;white-space:nowrap}.vertical span:nth-child(2){transform:translateY(36px)}.vertical span:nth-child(3){transform:translateY(72px);background:var(--mint)}.hero-copy{border-top:1px solid var(--line);padding-top:22px;position:relative}.hero-copy h1{font-size:clamp(2.6rem,6vw,5.25rem);font-weight:950;letter-spacing:.075em;line-height:1.22}.hero-copy h1 .chunk{display:inline-block}.hero-copy p{font-weight:650;margin-top:15px;line-height:1.8}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:20px}.text-link{font-size:.85rem;font-weight:800;text-underline-offset:4px}
 .stats{display:flex;align-items:center;margin-top:33px;flex-wrap:wrap;padding-left:16px}.bubble{position:relative;display:flex;min-height:100px;flex-direction:column;justify-content:center;padding:10px 31px;margin-left:-16px;min-width:205px;border:1px solid #fff;border-radius:46% 54% 45% 55% / 56% 56% 44% 44%;background:#fff;box-shadow:0 5px 8px #17233b0b;font-size:.75rem;font-weight:800;line-height:1.3}.bubble:nth-child(2){z-index:1}.bubble:nth-child(3){border-radius:54% 46% 60% 40% / 51% 53% 47% 49%}.bubble::before{content:"";position:absolute;width:11px;aspect-ratio:1;background:var(--orange);border-radius:50%;top:8px;left:25px}.bubble:nth-child(2)::before{background:#58aa95}.bubble:nth-child(3)::before{background:#efbb53}.bubble strong{font-size:2.35rem;letter-spacing:-.065em}.bubble strong small{font-size:.85rem;letter-spacing:0}.bubble:last-child strong{font-size:1.35rem;letter-spacing:.03em}.tax{font-size:.72rem;margin-top:12px}
 .concerns{max-width:780px;margin-inline:auto}.concerns ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 14px}.concerns li{position:relative;background:var(--ink);color:white;border-radius:999px;padding:18px 24px;font-weight:750;text-align:center;align-self:start}.concerns li:nth-child(even){margin-top:35px}.concerns li::after{content:"";position:absolute;bottom:-5px;left:18%;width:15px;aspect-ratio:1;background:inherit;border-radius:50%}.concerns li:nth-child(even)::after{left:auto;right:18%}.turn{font-size:clamp(1.75rem,4.7vw,3.65rem);letter-spacing:.07em;line-height:1.45;margin:32px 0 0;font-weight:950}.turn mark{position:relative;display:inline-block;color:inherit;background:none;isolation:isolate}.turn mark::after{content:"";position:absolute;inset:auto 0 .12em;height:.22em;background:var(--orange);border-radius:999px;z-index:-1}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:16px;margin-bottom:26px}.section-head h2{font-size:clamp(1.35rem,3vw,2.15rem);letter-spacing:.15em;font-weight:950}.section-head span{font-size:.78rem;font-weight:850;letter-spacing:.14em}.services{background:var(--mint)}.tabs,.slider-tools{display:flex;flex-wrap:wrap;gap:8px}.tabs button,.slider-tools button,.arrow{border:1px solid var(--ink);border-radius:999px;padding:8px 14px;background:transparent;font-weight:750;font-size:.82rem}.tabs [aria-selected="true"]{color:white;background:var(--ink)}.panel-title{font-family:Arial,sans-serif;font-size:clamp(2.8rem,7vw,5.4rem);letter-spacing:-.055em;line-height:1.15;margin:20px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:14px}.price-card,.step,.faq details,.consult{background:white;border-radius:var(--round);padding:25px}.price-card h4{margin:0;font-size:1rem}.amount{font-family:Arial,sans-serif;font-size:clamp(2rem,4vw,3.6rem);letter-spacing:-.06em;font-weight:850;margin:9px 0 16px}.amount small{font:800 .82rem "Noto Sans CJK JP",sans-serif;letter-spacing:0;margin-left:.2em}.price-card ul{list-style:none;padding:0;margin:0}.price-card li{border-top:1px dashed var(--line);padding:9px 0;font-size:.89rem}.note{font-size:.78rem;margin-top:16px;line-height:1.7}
-.dock{display:flex;align-items:center;justify-content:space-between;gap:10px;position:fixed;z-index:10;left:50%;bottom:17px;transform:translateX(-50%);background:#121823;color:white;border-radius:999px;padding:4px 6px;box-shadow:0 6px 18px #17233b33;font-size:.82rem;font-weight:800}.dock output{text-align:center;min-width:135px}.dock button{border:0;border-radius:50%;width:37px;height:37px;background:#303747;color:white;font-weight:900}.dock button:hover{color:var(--orange)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:16px;margin-bottom:26px}.section-head h2{font-size:clamp(1.35rem,3vw,2.15rem);letter-spacing:.15em;font-weight:950}.section-head span{font-size:.78rem;font-weight:850;letter-spacing:.14em}.services{background:var(--mint)}.note+.panel-title{margin-top:28px}.panel-footer{margin-top:20px}.panel-title{font-family:Arial,sans-serif;font-size:clamp(2.8rem,7vw,5.4rem);letter-spacing:-.055em;line-height:1.15;margin:20px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:14px}.price-card,.step,.faq details,.consult{background:white;border-radius:var(--round);padding:25px}.price-card h4{margin:0;font-size:1rem}.amount{font-family:Arial,sans-serif;font-size:clamp(2rem,4vw,3.6rem);letter-spacing:-.06em;font-weight:850;margin:9px 0 16px}.amount small{font:800 .82rem "Noto Sans CJK JP",sans-serif;letter-spacing:0;margin-left:.2em}.price-card ul{list-style:none;padding:0;margin:0}.price-card li{border-top:1px dashed var(--line);padding:9px 0;font-size:.89rem}.note{font-size:.78rem;margin-top:16px;line-height:1.7}
+
 .slider-tools{margin-bottom:12px;justify-content:flex-end}.rail{display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;padding:0 0 10px;scrollbar-color:#829891 transparent}.sample{flex:0 0 88%;scroll-snap-align:start;overflow:hidden;background:white;border-radius:var(--round);display:grid;grid-template-columns:1.55fr 1fr}.sample img{width:100%;height:100%;aspect-ratio:1200/760;object-fit:cover}.sample figcaption{padding:clamp(13px,3vw,35px);align-self:center}.sample h3{margin:10px 0;font-size:clamp(1.1rem,2.6vw,2rem);line-height:1.25;overflow-wrap:anywhere}.sample p{font-size:.88rem;margin:8px 0}.sample small{font-weight:800;letter-spacing:.08em}.badge{display:inline-block;background:var(--mint);border-radius:999px;font-size:.72rem;font-weight:850;padding:5px 10px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{display:grid;grid-template-columns:1fr auto;gap:13px;align-content:start}.step h3{writing-mode:vertical-rl;letter-spacing:.14em;grid-column:2;grid-row:1/3;margin-left:4px}.step b{display:grid;place-items:center;border-radius:50%;width:68px;aspect-ratio:1;background:var(--mint);font:800 2.05rem Arial}.step p{grid-column:1;font-size:.92rem;line-height:1.8}.faq details{margin-bottom:10px}.faq summary{font-weight:800;cursor:pointer}.faq details p{margin-top:13px;line-height:1.8}.contact{background:var(--mint)}.consult{display:grid;grid-template-columns:1fr 1.6fr;gap:30px;padding:clamp(20px,5vw,55px)}.consult p{line-height:1.85}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.fields label{display:grid;gap:6px;font-size:.86rem;font-weight:800}.wide{grid-column:1/-1}.fields :is(input,select,textarea){width:100%;min-width:0;border:1px solid var(--line);border-radius:13px;background:#f6f7f6;padding:10px}.fields button{justify-self:start}.fields output{font-size:.86rem}
 footer{padding:32px 0 85px}footer .wrap{display:flex;justify-content:space-between;gap:15px;align-items:center}footer img{width:125px}footer small{font-size:.75rem}.motion{position:absolute;bottom:10px;right:0;z-index:11;border:1px solid var(--ink);border-radius:999px;background:white;padding:8px 12px;font-size:.74rem;font-weight:850;box-shadow:0 4px 12px #17233b13}.motion span{display:inline-block;width:1.2em}
 .js-motion .reveal:not(.shown){opacity:0;filter:blur(7px);transform:translateY(9px)}.reveal{transition:opacity .65s,filter .65s,transform .65s}.js-motion .concerns li:not(.shown){transform:scale(.8)}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.char{display:inline-block}.js-motion .lettering .char{animation:letter .55s ease-out backwards;animation-delay:calc(var(--i) * 32ms)}@keyframes letter{from{filter:blur(9px);opacity:0;transform:translateY(8px)}}.paused.js-motion .floating,.paused .char,.paused.js-motion .pattern{animation:none}.paused .reveal{transition:none}.paused .reveal{opacity:1!important;filter:none!important;transform:none!important}
 @media(max-width:850px){header nav{gap:12px}header nav a:not(.pill){display:none}.wrap{width:calc(100% - 48px)}.showcase{grid-template-columns:minmax(0,1fr) 110px;gap:0}.vertical span{padding-inline:6px}}
-@media(max-width:600px){.wrap{width:calc(100% - 36px)}header{height:64px}header img{width:119px}header .pill{font-size:.75rem;padding:8px 13px}.section{padding-block:55px}.showcase{grid-template-columns:minmax(0,1fr);padding-bottom:12px}.stage{height:clamp(280px,83vw,500px)}.stage::before{inset:14% 0 12%;transform:rotate(18deg)}.pattern-label{bottom:6px;font-size:.7rem}.media img{border-radius:10px}.media figcaption{font-size:.55rem;padding:3px 6px}.vertical{justify-self:start;align-items:flex-start;gap:5px;margin:8px 0 0 10px;padding-bottom:24px}.vertical span{font-size:1rem;line-height:1.25;letter-spacing:.09em;padding:10px 6px}.vertical span:nth-child(2){transform:translateY(12px)}.vertical span:nth-child(3){transform:translateY(24px)}.hero-copy{padding-top:15px}.hero-copy h1{font-size:clamp(1.9rem,8.4vw,3.1rem);letter-spacing:.05em}.hero-copy p{font-size:.86rem;margin-top:10px}.hero-actions{margin-top:14px}.hero-actions .pill{font-size:.85rem;padding:10px 15px}.stats{margin-top:20px;padding-left:8px;flex-wrap:nowrap}.bubble{min-width:0;flex:1;padding:10px 8px 8px;min-height:72px;margin-left:-8px;text-align:center;font-size:.58rem}.bubble:before{width:7px;left:13px;top:3px}.bubble strong{font-size:clamp(1rem,5.05vw,1.65rem)}.bubble strong small{font-size:.57rem}.bubble:last-child strong{font-size:clamp(.75rem,3.5vw,1rem)}.concerns ul{gap:10px 7px}.concerns li{font-size:.75rem;padding:12px 9px}.concerns li:nth-child(even){margin-top:19px}.step,.price-card,.faq details{padding:17px}.steps,.consult{grid-template-columns:1fr}.step{grid-template-columns:auto 1fr auto;align-items:center}.step h3{grid-column:3}.step p{grid-column:2}.step b{width:48px;font-size:1.55rem}.sample{grid-template-columns:1fr}.sample img{height:auto}.sample figcaption{padding-bottom:17px}.dock{left:auto;right:8px;bottom:10px;transform:none;gap:3px;font-size:.69rem}.dock button{width:29px;height:29px}.dock output{min-width:103px}.motion{bottom:12px;font-size:.72rem;padding:7px 9px}footer .wrap{flex-wrap:wrap}}
+@media(max-width:600px){.wrap{width:calc(100% - 36px)}header{height:64px}header img{width:119px}header .pill{font-size:.75rem;padding:8px 13px}.section{padding-block:55px}.showcase{grid-template-columns:minmax(0,1fr);padding-bottom:12px}.stage{height:clamp(280px,83vw,500px)}.stage::before{inset:14% 0 12%;transform:rotate(18deg)}.pattern-label{bottom:6px;font-size:.7rem}.media img{border-radius:10px}.media figcaption{font-size:.55rem;padding:3px 6px}.vertical{justify-self:start;align-items:flex-start;gap:5px;margin:8px 0 0 10px;padding-bottom:24px}.vertical span{font-size:1rem;line-height:1.25;letter-spacing:.09em;padding:10px 6px}.vertical span:nth-child(2){transform:translateY(12px)}.vertical span:nth-child(3){transform:translateY(24px)}.hero-copy{padding-top:15px}.hero-copy h1{font-size:clamp(1.9rem,8.4vw,3.1rem);letter-spacing:.05em}.hero-copy p{font-size:.86rem;margin-top:10px}.hero-actions{margin-top:14px}.hero-actions .pill{font-size:.85rem;padding:10px 15px}.stats{margin-top:20px;padding-left:8px;flex-wrap:nowrap}.bubble{min-width:0;flex:1;padding:10px 8px 8px;min-height:72px;margin-left:-8px;text-align:center;font-size:.58rem}.bubble:before{width:7px;left:13px;top:3px}.bubble strong{font-size:clamp(1rem,5.05vw,1.65rem)}.bubble strong small{font-size:.57rem}.bubble:last-child strong{font-size:clamp(.75rem,3.5vw,1rem)}.concerns ul{gap:10px 7px}.concerns li{font-size:.75rem;padding:12px 9px}.concerns li:nth-child(even){margin-top:19px}.step,.price-card,.faq details{padding:17px}.steps,.consult{grid-template-columns:1fr}.step{grid-template-columns:auto 1fr auto;align-items:center}.step h3{grid-column:3}.step p{grid-column:2}.step b{width:48px;font-size:1.55rem}.sample{grid-template-columns:1fr}.sample img{height:auto}.sample figcaption{padding-bottom:17px}.motion{bottom:12px;font-size:.72rem;padding:7px 9px}footer .wrap{flex-wrap:wrap}}
 .comparison-scroll{overflow:auto;border-radius:24px;background:var(--white)}
 .comparison table{width:100%;min-width:855px;border-collapse:separate;border-spacing:0;font-size:.89rem;line-height:1.55}
 .comparison :is(th,td){text-align:left;vertical-align:top;padding:16px;border-bottom:1px solid var(--line)}
@@ -86,7 +86,7 @@ footer{padding:32px 0 85px}footer .wrap{display:flex;justify-content:space-betwe
 <h1 id="hero-title"><span class="chunk">お店の顔を、</span><span class="chunk">ぜんぶ揃える。</span></h1>
 <p>ホームページからチラシ、SNS投稿まで。同じデザインで、お店の情報を届けます。</p>
 <div class="hero-actions"><a class="pill" href="#contact">30分の無料相談 <b aria-hidden="true">↗</b></a><a class="text-link" href="#samples">制作サンプルを見る</a></div>
-<div class="stats"><div class="bubble">ライト<strong>59,800<small> 円</small></strong></div><div class="bubble">集客・MEOスタンダード<strong>98,000<small> 円</small></strong></div><div class="bubble">制作料金に<strong>原稿・写真補正</strong>込み</div></div>
+<div class="stats"><div class="bubble">HPスタート<strong>39,800<small> 円</small></strong></div><div class="bubble">きほん揃え<strong>99,800<small> 円</small></strong></div><div class="bubble">ぜんぶ揃え<strong>149,800<small> 円</small></strong></div></div>
 <p class="tax">表示価格は税込です。</p>
 </div>
 </section>
@@ -99,8 +99,64 @@ footer{padding:32px 0 85px}footer .wrap{display:flex;justify-content:space-betwe
 </section>
 <section class="services section" id="services"><div class="wrap">
 <div class="section-head"><h2>サービス概要</h2><span>SERVICE</span></div>
-<div class="tabs" role="tablist" aria-label="サービス概要"></div>
-<div id="panels"></div>
+<h3 class="panel-title">制作費</h3>
+<div class="cards">
+  <article class="price-card">
+    <h4>HPスタートプラン</h4>
+    <p class="amount">39,800<small>円</small></p>
+    <ul>
+      <li>HP 1ページ</li>
+      <li>原稿作成・既存予約先／SNS／LINEへのリンク設置</li>
+    </ul>
+  </article>
+  <article class="price-card">
+    <h4>きほん揃えプラン</h4>
+    <p class="amount">99,800<small>円</small></p>
+    <ul>
+      <li>HP 最大5ページ</li>
+      <li>原稿作成・既存予約先／SNS／LINEへのリンク設置</li>
+      <li>A4片面チラシ（デザイン1種・印刷用PDF・印刷1,000部・国内1か所配送）</li>
+      <li>Googleマップ初期整備・GA4基本設定</li>
+    </ul>
+  </article>
+  <article class="price-card">
+    <h4>ぜんぶ揃えプラン</h4>
+    <p class="amount">149,800<small>円</small></p>
+    <ul>
+      <li>HP 最大10ページ</li>
+      <li>原稿作成・既存予約先／SNS／LINEへのリンク設置</li>
+      <li>A4片面チラシ（デザイン1種・印刷用PDF・印刷1,000部・国内1か所配送）</li>
+      <li>Googleマップ初期整備・GA4基本設定</li>
+      <li>SNS投稿画像5点（各1サイズ）</li>
+      <li>LINEリッチメニュー1点（最大6枠、画像制作・リンク設定）</li>
+    </ul>
+  </article>
+</div>
+<p class="note">制作費は税込・買い切り。公開後はWix有料プラン（月1,000〜1,500円程度）と独自ドメインの実費を契約先へ直接お支払いいただきます。</p>
+<h3 class="panel-title">月額費</h3>
+<div class="cards">
+  <article class="price-card">
+    <h4>自社管理</h4>
+    <p class="amount">0<small>円／月</small></p>
+    <ul>
+      <li>シシノテへの月額費用なし</li>
+      <li>公開時に管理権限を引き渡し</li>
+      <li>更新手順をお渡しし、公開後は店舗で更新</li>
+    </ul>
+  </article>
+  <article class="price-card">
+    <h4>おまかせ保守</h4>
+    <p class="amount">4,980<small>円／月</small></p>
+    <ul>
+      <li>公開後の更新サポート（任意）</li>
+      <li>更新は月5回まで（文章・写真の差し替え）</li>
+    </ul>
+  </article>
+</div>
+<p class="note">月額費は税込です。</p>
+<div class="panel-footer">
+  <a class="text-link" href="pricing.html">追加メニュー・補助金・納期・対応範囲などの詳しい料金説明はこちら →</a>
+</div>
 </div></section>
 <section class="section wrap comparison" id="comparison">
 <div class="section-head"><h2 id="comparison-title">選び方比較</h2><span>HOW TO CHOOSE</span></div>
@@ -110,8 +166,8 @@ footer{padding:32px 0 85px}footer .wrap{display:flex;justify-content:space-betwe
 <thead><tr><th scope="col">比較項目</th><th scope="col">シシノテ<br>一括制作・買い切り</th><th scope="col">月額制サブスク型</th><th scope="col">制作会社への個別依頼</th><th scope="col">自作ツール</th></tr></thead>
 <tbody>
 <tr><th scope="row">向いているお店</th><td>お店の情報やデザインをまとめて揃えたい</td><td>運用や更新も継続して任せたい</td><td>個別の要件や仕様に合わせて作りたい</td><td>自分で作り、こまめに更新したい</td></tr>
-<tr><th scope="row">費用のかかり方</th><td>制作料金は買い切り59,800円〜（税込）</td><td>月額利用料。初期費用がかかる場合も</td><td>制作範囲に応じて見積もり。追加作業は別料金の場合も</td><td>ツールの利用料。選ぶプランや機能に応じて変動</td></tr>
-<tr><th scope="row">月額・契約期間</th><td>シシノテ月額0円を選択可。おまかせ保守は月4,980円（税込）</td><td>月額契約。最低利用期間や解約条件は要確認</td><td>制作契約と保守契約の範囲・期間を確認</td><td>無料・月額・年額など、プランごとに異なる</td></tr>
+<tr><th scope="row">費用のかかり方</th><td>制作費は税込・買い切り。HPスタート39,800円／きほん揃え99,800円／ぜんぶ揃え149,800円</td><td>月額利用料。初期費用がかかる場合も</td><td>制作範囲に応じて見積もり。追加作業は別料金の場合も</td><td>ツールの利用料。選ぶプランや機能に応じて変動</td></tr>
+<tr><th scope="row">月額・契約期間</th><td>自社管理0円／おまかせ保守4,980円（税込・任意、更新は月5回まで）</td><td>月額契約。最低利用期間や解約条件は要確認</td><td>制作契約と保守契約の範囲・期間を確認</td><td>無料・月額・年額など、プランごとに異なる</td></tr>
 <tr><th scope="row">チラシ・SNS・LINE</th><td>ホームページと一緒に一括制作可</td><td>対象に含まれるか、追加依頼できるかを確認</td><td>依頼先の対応範囲に応じて見積もり</td><td>必要な媒体を選び、自分で制作・設定</td></tr>
 <tr><th scope="row">公開後の権限・編集</th><td>権限を引き渡し。自分で編集可</td><td>編集権限や解約後の取り扱いを確認</td><td>納品時の権限、編集範囲や更新の依頼先を確認</td><td>自分のアカウントで編集。移管条件は要確認</td></tr>
 <tr><th scope="row">相談相手</th><td>シシノテに相談可。継続更新は任意の保守で対応</td><td>契約先のサポート窓口</td><td>依頼した制作会社。納品後の相談範囲は要確認</td><td>ツールのヘルプやサポート窓口</td></tr>
@@ -140,7 +196,7 @@ footer{padding:32px 0 85px}footer .wrap{display:flex;justify-content:space-betwe
 </section>
 <section class="section wrap faq" id="faq">
 <div class="section-head"><h2>よくあるご質問</h2><span>FAQ</span></div>
-<details><summary>原稿や写真は用意しておく必要がありますか？</summary><p>原稿はこちらで作成します。既存の写真があれば活用でき、スマホ写真の補正も制作料金に含まれます。</p></details>
+<details><summary>原稿や写真は用意しておく必要がありますか？</summary><p>原稿はこちらで作成します。お手元にある写真は制作に活用できます。</p></details>
 <details><summary>公開後は自分で更新できますか？</summary><p>管理権限をお渡しするので、ご自身で営業時間やメニューを更新できます。おまかせ保守も選べます。</p></details>
 <details><summary>公開までどれくらいかかりますか？</summary><p>着手から2〜3週間が目安です。制作範囲やご確認の時期により前後します。</p></details>
 <details><summary>今使っている予約サービスやLINEにつなげられますか？</summary><p>既存の予約ページやLINEへのリンクを設置できます。予約管理・業務アプリ連携（オプション）もご相談ください。</p></details>
@@ -153,7 +209,7 @@ footer{padding:32px 0 85px}footer .wrap{display:flex;justify-content:space-betwe
 <label>お名前（必須）<input name="name" autocomplete="name" required></label>
 <label>店舗名<input name="shop" autocomplete="organization"></label>
 <label class="wide">メールアドレス（必須）<input type="email" name="email" autocomplete="email" required></label>
-<label class="wide">相談したい内容<select name="topic"><option>まだ決まっていない</option><option>ホームページ制作</option><option>チラシ・SNS投稿画像などの追加制作</option><option>補助金セット</option></select></label>
+<label class="wide">相談したい内容<select name="topic"><option>まだ決まっていない</option><option>HPスタートプラン 39,800円</option><option>きほん揃えプラン 99,800円</option><option>ぜんぶ揃えプラン 149,800円</option><option>チラシ・SNS投稿画像などの追加制作</option><option>補助金を使う場合のお見積もり相談</option></select></label>
 <label class="wide">ご相談内容（任意）<textarea name="message" rows="4"></textarea></label>
 <button class="pill wide" type="submit" disabled>入力内容を確認 <b aria-hidden="true">→</b></button>
 <p class="note wide">モックアップのため入力内容は送信されません。</p>
@@ -163,77 +219,7 @@ footer{padding:32px 0 85px}footer .wrap{display:flex;justify-content:space-betwe
 </div></section>
 </main>
 <footer><div class="wrap"><a href="#top"><img src="assets/shishinote-logo-full.png" alt="シシノテ"></a><small>© シシノテ</small><a class="text-link" href="#top">ページ上部へ ↑</a></div></footer>
-<div class="dock" role="group" aria-label="サービス概要の切り替え" hidden><button type="button" aria-label="前のサービス項目">←</button><output aria-live="polite"></output><button type="button" aria-label="次のサービス項目">→</button></div>
 <script>
-const serviceItems = [
-  {name:"料金プラン", title:"Pricing", cards:[
-    ["ライトプラン","59,800","円",["基本情報を1ページに整理","原稿作成・写真補正5枚","既存の予約ページ・LINEに接続"]],
-    ["集客・MEOスタンダード","98,000","円",["ライトの内容＋写真補正は計10枚","Googleマップ（MEO）の初期整備","SNS・LINEから迷わず予約に進める導線と計測設定"]],
-    ["カスタム制作","120,000","円〜",["複数ページや撮影に対応","予約管理・業務アプリ連携（オプション）","制作範囲に合わせて事前にお見積もり"]]
-  ], note:"制作料金は税込・買い切り。公開後はWix有料プラン（月1,000〜1,500円程度）とドメインの実費が別途かかります。"},
-  {name:"追加メニュー", title:"Add-ons", cards:[
-    ["A4チラシ","16,500","円〜"],["SNS告知画像3点","11,000","円"],["LINEリッチメニュー","11,000","円〜"],["追加メニューセット","25,300","円"]
-  ], note:"ホームページと同時に制作し、写真や原稿などの素材を流用できるため、この価格でご用意できます。"},
-  {name:"公開後", title:"After Launch", cards:[
-    ["自社管理","0","円／月",["シシノテへの月額費用なし","管理権限を引き渡し"]],
-    ["おまかせ保守","4,980","円／月",["公開後の更新をサポート","保守は任意で選択可能"]]
-  ]},
-  {name:"補助金セット", title:"Subsidy", cards:[
-    ["ホームページ＋チラシ","34,600","円〜",["採択時の自己負担目安","審査あり。先払い後に補助金が入金","ホームページ単独では対象外"]]
-  ]},
-  {name:"納期", title:"Timeline", cards:[
-    ["公開までの目安","2〜3","週間",["制作着手から公開まで","制作範囲やご確認の時期により前後します"]]
-  ]},
-  {name:"対応範囲", title:"Scope", cards:[
-    ["ホームページ制作","","",["構成・原稿作成・写真補正・デザイン・公開","既存の予約ページやLINEへ接続","予約管理・業務アプリ連携（オプション）"]],
-    ["媒体を揃える追加制作","","",["A4チラシ・SNS告知画像・LINEリッチメニュー","ホームページと写真や原稿を共有"]]
-  ], note:"SNS運用代行・広告運用は行っていません。"}
-];
-
-const tabs = document.querySelector(".tabs");
-const panels = document.querySelector("#panels");
-const dock = document.querySelector(".dock");
-const dockLabel = dock.querySelector("output");
-let active = 0;
-
-serviceItems.forEach(({name,title,cards,note}, index) => {
-  tabs.insertAdjacentHTML("beforeend", `<button type="button" role="tab" id="tab-${index}" aria-controls="panel-${index}">${name}</button>`);
-  panels.insertAdjacentHTML("beforeend", `
-    <div role="tabpanel" id="panel-${index}" aria-labelledby="tab-${index}" tabindex="0" hidden>
-      <h3 class="panel-title" lang="en">${title}</h3>
-      <div class="cards">${cards.map(([label,price,unit,features]) => `
-        <article class="price-card"><h4>${label}</h4>
-        ${price ? `<p class="amount">${price}<small>${unit}</small></p>` : ""}
-        ${features ? `<ul>${features.map(feature => `<li>${feature}</li>`).join("")}</ul>` : ""}</article>`).join("")}</div>
-      ${note ? `<p class="note">${note}</p>` : ""}
-    </div>`);
-});
-
-function selectService(index, focus = false) {
-  active = (index + serviceItems.length) % serviceItems.length;
-  [...tabs.children].forEach((tab, position) => {
-    const selected = active === position;
-    tab.setAttribute("aria-selected", selected);
-    tab.tabIndex = selected ? 0 : -1;
-    panels.children[position].hidden = !selected;
-  });
-  dockLabel.textContent = serviceItems[active].name;
-  if (focus) tabs.children[active].focus();
-}
-
-selectService(0);
-[...tabs.children].forEach((tab, index) => tab.addEventListener("click", () => selectService(index)));
-tabs.addEventListener("keydown", event => {
-  const positions = {ArrowLeft:active - 1, ArrowRight:active + 1, Home:0, End:serviceItems.length - 1};
-  if (!Object.hasOwn(positions, event.key)) return;
-  event.preventDefault();
-  selectService(positions[event.key], true);
-});
-const [previousService, nextService] = dock.querySelectorAll("button");
-previousService.addEventListener("click", () => selectService(active - 1));
-nextService.addEventListener("click", () => selectService(active + 1));
-new IntersectionObserver(([entry]) => { dock.hidden = !entry.isIntersecting; }, {rootMargin:"-110px 0px -120px"}).observe(document.querySelector("#services"));
-
 const root = document.documentElement;
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const motionButton = document.querySelector(".motion");
