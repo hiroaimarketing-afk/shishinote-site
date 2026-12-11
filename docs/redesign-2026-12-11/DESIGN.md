@@ -99,7 +99,7 @@
 
 ## 9. 実装時の引き継ぎ注意・更新履歴
 
-- 本番トップページ（`index.html` / `redesign.css` / `redesign.js`）は SEO・AIO 対策のため旧 React + Babel ランタイム描画を廃止し、完全静的セマンティック HTML へ移行。JSON-LD（`WebSite` / `ProfessionalService` / `OfferCatalog` / `FAQPage` / `HowTo`）および `llms.txt` / `robots.txt` / `sitemap.xml` を整備。
+- 本番トップページ（`index.html` / `redesign.css` / `redesign.js`）および料金ページ（`pricing.html`）は SEO・AIO 対策のため旧 React + Babel ランタイム描画を廃止し、同一デザイン言語の完全静的セマンティック HTML へ統一。JSON-LD（`WebSite` / `ProfessionalService` / `OfferCatalog` / `FAQPage` / `HowTo` / `BreadcrumbList`）および `llms.txt` / `robots.txt` / `sitemap.xml` を整備。
 - トップページはFVの価格バブルとサービス概要の制作費・月額費カードを掲載する。各プランの修正回数・初年度の支払目安、追加メニュー、補助金、納期、対応範囲の12項目の比較表は料金ページ（`pricing.html`）に掲載する。
 - 連携サービス帯（ツールループ帯）、制作実績デモ（現行掲載デモ群）、無料相談（現状診断つき・`/api/contact` 連携）を維持。
 - **2026-12-11 ユーザー指示による変更**:

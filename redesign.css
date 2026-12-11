@@ -1720,6 +1720,162 @@ img {
   background: var(--bg);
 }
 
+/* ==========================================================================
+   PRICING PAGE EXTENSIONS (Unified Design System)
+   ========================================================================== */
+.pricing-intro {
+  padding: 132px 0 56px;
+}
+
+.pricing-intro h1 {
+  font-size: clamp(2.1rem, 5vw, 3.8rem);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+.pricing-intro p {
+  margin-top: 14px;
+  font-size: 1rem;
+  color: var(--ink-2);
+  max-width: 58ch;
+}
+
+.pricing-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.pricing-jump a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: background-color 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
+}
+
+.pricing-jump a:hover {
+  background: var(--ink);
+  color: var(--white);
+  border-color: var(--ink);
+}
+
+.price-card h3 {
+  font-size: 1.04rem;
+  font-weight: 700;
+}
+
+.plan-details {
+  margin-top: 16px;
+}
+
+.plan-details div {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+
+.plan-details dt {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.plan-details dd {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-top: 2px;
+}
+
+.section-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: 24px;
+}
+
+.scope-scroll {
+  overflow-x: auto;
+  border-radius: var(--radius-card);
+  background: var(--white);
+}
+
+.scope-table {
+  width: 100%;
+  min-width: 740px;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.scope-table th,
+.scope-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+  vertical-align: middle;
+}
+
+.scope-table thead th {
+  background: var(--ink);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.scope-table thead th:nth-child(3) {
+  background: var(--navy-accent);
+}
+
+.scope-table th:first-child {
+  width: 34%;
+  text-align: left;
+}
+
+.scope-table tbody th {
+  background: var(--card);
+  font-weight: 700;
+}
+
+.scope-table tbody td:nth-child(3) {
+  background: #e9f4ef;
+  font-weight: 700;
+}
+
+.scope-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.scope-table small {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.detail-copy {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+@media (max-width: 720px) {
+  .pricing-intro {
+    padding: 96px 0 36px;
+  }
+}
+
 .footer-inner {
   display: flex;
   flex-wrap: wrap;
