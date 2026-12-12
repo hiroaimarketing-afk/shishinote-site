@@ -70,7 +70,7 @@ const Plans = () => (
         },
         {
           title: "きほん揃えプラン",
-          amount: "99,800円",
+          amount: "98,000円",
           unit: "（税込）",
           features: [
             "HP 最大5ページ",
@@ -79,7 +79,7 @@ const Plans = () => (
             "Googleマップ初期整備・GA4基本設定",
             "修正：HPと販促物で各2回",
             "納期目安：4〜5週間（印刷物到着まで）",
-            "初年度の支払目安：111,800〜117,800円＋ドメイン実費",
+            "初年度の支払目安：110,000〜116,000円＋ドメイン実費",
           ],
         },
         {
@@ -158,7 +158,7 @@ const TimelineAndScope = () => (
     <section className="section pricing-section" id="scope">
       <Container>
         <SectionHead title="対応範囲" />
-        <PricingTable label="制作プラン別の対応範囲" featured={2} columns={["項目", <>HPスタートプラン<br /><strong>39,800円</strong></>, <>きほん揃えプラン<br /><strong>99,800円</strong></>, <>ぜんぶ揃えプラン<br /><strong>149,800円</strong></>]} rows={[
+        <PricingTable label="制作プラン別の対応範囲" featured={2} columns={["項目", <>HPスタートプラン<br /><strong>39,800円</strong></>, <>きほん揃えプラン<br /><strong>98,000円</strong></>, <>ぜんぶ揃えプラン<br /><strong>149,800円</strong></>]} rows={[
         ["ホームページ", "1ページ", "最大5ページ", "最大10ページ"],
         [<>原稿作成<br /><small>ヒアリングをもとに作成</small></>, "◯", "◯", "◯"],
         ["既存の予約ページ・SNS・LINEへのリンク設置", "◯", "◯", "◯"],
@@ -183,7 +183,7 @@ const Compare = () => (
     <Container>
       <SectionHead title="買い切り・月額制・大手制作会社の違い" />
       <PricingTable label="他社サービスとの比較" featured={1} columns={["項目", <><strong>シシノテ</strong><br />（買い切り＋任意保守）</>, <>月額制サブスク型<br />（初期0円タイプ）</>, <>大手制作会社<br />（個別見積もり）</>]} rows={[
-        [<><strong>初期費用</strong></>, <><strong>39,800円／99,800円／149,800円</strong>（定額）</>, <><strong>0円</strong></>, <><strong>30万円以上</strong>が多い</>],
+        [<><strong>初期費用</strong></>, <><strong>39,800円／98,000円／149,800円</strong>（定額）</>, <><strong>0円</strong></>, <><strong>30万円以上</strong>が多い</>],
         [<><strong>公開後の月額</strong></>, <><strong>シシノテ0円</strong> または 4,980円<br />（別途サイト維持の実費※）</>, "2,980円〜14,800円程度", "別途保守見積もり"],
         [<><strong>最低契約期間</strong></>, <><strong>なし（解約金0円）</strong></>, "12か月等の定めが多い", "契約による"],
         [<><strong>2年間の総額目安</strong></>, <><strong>63,800〜75,800円</strong>（HPスタート・自社管理。ドメイン実費別※）</>, "約7.2万〜12.0万円程度", "30万円以上＋運用費"],
@@ -205,7 +205,7 @@ const SubsidyTeaser = () => (
   <section className="section pricing-section band" id="subsidy-teaser">
     <Container>
       <SectionHead title="補助金を使う場合のお見積もり相談" />
-      <p className="table-context">制作総額の例は、きほん揃えプラン99,800円（税込）です。A4チラシのデザイン・印刷1,000部・配送を含みます。</p>
+      <p className="table-context">制作総額の例は、きほん揃えプラン98,000円（税込）です。A4チラシのデザイン・印刷1,000部・配送を含みます。</p>
       <aside className="subsidy-notice" aria-labelledby="subsidy-notice-title">
         <h3 id="subsidy-notice-title">補助金ご利用時のご注意</h3>
         <ul>
