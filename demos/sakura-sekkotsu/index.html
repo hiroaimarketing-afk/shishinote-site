@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>はりきゅう清風堂 さくら接骨院｜鎌倉・大船の鍼灸・接骨・女性向けケア</title>
+  <meta name="description" content="神奈川県鎌倉市大船のはりきゅう清風堂 さくら接骨院。ぎっくり腰・寝違えなどの急性症状、スポーツのケガ、女性向け鍼灸メニュー、交通事故施術、お灸教室まで丁寧に対応します。" />
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body id="top">
+  <!-- Fixed Shrinking Header (Shrinks smoothly on scroll >= 1px) -->
+  <header class="site-header" id="siteHeader">
+    <div class="w1000 header-top">
+      <a href="#top" class="brand-logo">
+        <span class="brand-logo__sub"><i class="cyan-dot"></i>はりきゅう清風堂<i class="cyan-dot"></i></span>
+        <strong class="brand-logo__main">さくら接骨院</strong>
+      </a>
+
+      <div class="header-contact">
+        <a href="tel:0467428315" class="header-tel"><span>TEL</span> 0467-42-8315</a>
+        <div class="header-hours">
+          <span class="hours-badge">受付<br />時間</span>
+          <p>月〜金 8:30–12:00 / 14:00–18:30（木曜は午前のみ）<br />※土曜 8:30–15:00　木午後・日・祝日定休</p>
+        </div>
+      </div>
+    </div>
+
+    <nav class="g-nav-bar" aria-label="メインナビゲーション">
+      <div class="w1000">
+        <ul class="g-nav">
+          <li><a href="#top">HOME</a></li>
+          <li class="has-sub">
+            <a href="#greeting">院紹介</a>
+            <ul class="submenu">
+              <li><a href="#greeting">スタッフ・ご挨拶</a></li>
+              <li><a href="#moxa-class">お灸教室のご案内</a></li>
+              <li><a href="#news">新着情報</a></li>
+              <li><a href="#footer">アクセス・営業時間</a></li>
+            </ul>
+          </li>
+          <li><a href="#symptoms"><span class="ib">悩み症状</span><span class="ib">確認</span></a></li>
+          <li class="has-sub">
+            <a href="#acute">急性症状</a>
+            <ul class="submenu">
+              <li><a href="#acute">首の寝違え・ぎっくり腰</a></li>
+              <li><a href="#sports">スポーツのケガ・故障</a></li>
+            </ul>
+          </li>
+          <li><a href="#women"><span class="ib">女性向け</span><span class="ib">メニュー</span></a></li>
+          <li><a href="#traffic"><span class="ib">交通事故</span><span class="ib">施術</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Fixed Bottom-Right Cyan Phone Bar & Circular PAGE TOP -->
+  <div class="fixed-box">
+    <a href="tel:0467428315" class="fixed-tel-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.24.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+      <span>0467-42-8315</span>
+    </a>
+    <button type="button" class="btn-pagetop" id="pageTopBtn" aria-label="ページ上部へ戻る">
+      <span>▲</span><small>PAGE<br />TOP</small>
+    </button>
+  </div>
+
+  <main class="main-wrap">
+    <!-- ======================== 1. HERO / FV (Organic Blob Mask + 2 Circular Insets + Dewdrops) ======================== -->
+    <section class="hero" aria-label="メインビジュアル">
+      <!-- Organic Blob ClipPath Definition -->
+      <svg width="0" height="0" class="svg-defs" aria-hidden="true">
+        <defs>
+          <clipPath id="heroBlobClip" clipPathUnits="objectBoundingBox">
+            <path d="M 0.52,0.03 C 0.72,-0.02 0.92,0.09 0.98,0.31 C 1.03,0.52 0.97,0.82 0.79,0.94 C 0.62,1.04 0.31,0.99 0.14,0.88 C -0.02,0.77 -0.03,0.47 0.05,0.27 C 0.14,0.07 0.34,0.08 0.52,0.03 Z" />
+          </clipPath>
+        </defs>
+      </svg>
+
+      <div class="hero__blush-band" aria-hidden="true"></div>
+
+      <div class="hero__stage">
+        <!-- Left Circular Insets (Senior Doctor + Moxa) -->
+        <div class="hero__insets">
+          <figure class="inset-circle inset-circle--doctor">
+            <img src="assets/sliced/inset_senior_doctor.jpg" alt="笑顔で問診するベテラン院長" />
+          </figure>
+          <figure class="inset-circle inset-circle--moxa">
+            <img src="assets/sliced/inset_moxa_trays.jpg" alt="自然のもぐさとお灸" />
+          </figure>
+        </div>
+
+        <!-- Vertical Catchphrase (Klee One) -->
+        <h1 class="hero__vertical-copy" id="heroCopy">
+          <span>昔ながらの手当てを、</span>
+          <span>現代を生きるあなたへ。</span>
+        </h1>
+
+        <!-- Main Organic Blob Masked Clinic Photo -->
+        <figure class="hero__blob-photo">
+          <img src="assets/sliced/hero_clinic_main.jpg" alt="明るい白木の施術室で丁寧な手技を行う施術者" />
+        </figure>
+
+        <!-- Subtle Translucent Water Dewdrop Decorations -->
+        <span class="dewdrop dewdrop--1" aria-hidden="true"></span>
+        <span class="dewdrop dewdrop--2" aria-hidden="true"></span>
+        <span class="dewdrop dewdrop--3" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ======================== 2. ACUTE SYMPTOMS & SPORTS INJURIES (Parallax Backdrop) ======================== -->
+    <section class="sec-acute" id="acute">
+      <div class="sec-acute__bg" aria-hidden="true">
+        <img src="assets/sliced/hero_clinic_main.jpg" alt="" />
+      </div>
+
+      <div class="w1000 sec-acute__inner js-parallax-box">
+        <!-- Block A: Text Left, Photo Right -->
+        <div class="col-box col-box--right reveal-up">
+          <div class="col-box__text">
+            <h2 class="droplet-title droplet-title--sm">ぎっくり腰・寝違えなどの<br />急性症状には鍼施術</h2>
+            <p>
+              朝起きた瞬間の首の寝違えや、動くのもつらいぎっくり腰。強い炎症がある時期こそ、周囲の緊張をやさしくほどく伝統の鍼施術が力を発揮します。当日のお電話でもできる限り対応いたします。
+            </p>
+            <button type="button" class="outline-btn" data-open-modal="acute">急性症状には鍼施術</button>
+          </div>
+          <figure class="col-box__photo">
+            <img src="assets/sliced/sym_shoulder_back.jpg" alt="急性腰痛への丁寧な施術" />
+          </figure>
+        </div>
+
+        <!-- Block B: Photo Left, Text Right -->
+        <div class="col-box reveal-up" id="sports">
+          <figure class="col-box__photo">
+            <img src="assets/sliced/sym_hand_limb.jpg" alt="スポーツ外傷・手脚のケア" />
+          </figure>
+          <div class="col-box__text">
+            <h2 class="droplet-title droplet-title--sm">大船でスポーツのケガ・<br />故障のサポート</h2>
+            <p>
+              学生の部活動から市民ランナー・社会人スポーツまで、捻挫・肉離れ・オスグッド・テニス肘などの早期回復と再発予防をサポート。試合日程に合わせたテーピングやコンディショニングもお任せください。
+            </p>
+            <button type="button" class="outline-btn" data-open-modal="sports">スポーツのケガ施術は当院へ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. SYMPTOM CHECK (3 Dotted-Ring Circle Cards + Slide-Up more >>) ======================== -->
+    <section class="sec-symptoms" id="symptoms">
+      <div class="w980">
+        <h2 class="droplet-title">症状確認</h2>
+
+        <div class="symptom-circles" id="symptomCircles">
+          <a href="#women" class="circle-card" style="--d: 0s">
+            <img src="assets/sliced/sym_head_neck.jpg" alt="頭・首の痛み" class="circle-card__img" />
+            <span class="circle-card__ring" aria-hidden="true"></span>
+            <span class="circle-card__label">頭・首の痛み</span>
+            <span class="circle-card__more" aria-hidden="true"><span>more &gt;&gt;</span></span>
+          </a>
+
+          <a href="#acute" class="circle-card" style="--d: 0.25s">
+            <img src="assets/sliced/sym_shoulder_back.jpg" alt="肩・腰の痛み" class="circle-card__img" />
+            <span class="circle-card__ring" aria-hidden="true"></span>
+            <span class="circle-card__label">肩・腰の痛み</span>
+            <span class="circle-card__more" aria-hidden="true"><span>more &gt;&gt;</span></span>
+          </a>
+
+          <a href="#sports" class="circle-card" style="--d: 0.5s">
+            <img src="assets/sliced/sym_hand_limb.jpg" alt="手脚のしびれ・痛み" class="circle-card__img" />
+            <span class="circle-card__ring" aria-hidden="true"></span>
+            <span class="circle-card__label">手脚の<br />しびれ・痛み</span>
+            <span class="circle-card__more" aria-hidden="true"><span>more &gt;&gt;</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. WOMEN'S MENU (Torn-Washi Upper Edge + 3-Panel Collage) ======================== -->
+    <section class="sec-women" id="women">
+      <!-- Torn-Paper Soft Organic Edge -->
+      <svg class="washi-top-edge" viewBox="0 0 1440 42" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,22 C180,4 320,34 520,16 C720,0 920,32 1140,14 C1280,4 1380,24 1440,18 L1440,42 L0,42 Z" fill="#F7F1E5" />
+      </svg>
+
+      <div class="w1000 sec-women__inner reveal-up">
+        <h2 class="droplet-title"><span class="ib">鍼施術を駆使した</span><span class="ib">女性向けメニュー</span></h2>
+
+        <div class="women-collage">
+          <img src="assets/sliced/women_gown_clipboard.jpg" alt="清潔な専用施術着と丁寧な問診シート" />
+          <img src="assets/sliced/inset_moxa_trays.jpg" alt="温かな天然もぐさのお灸" />
+          <img src="assets/sliced/sym_head_neck.jpg" alt="リラックスできる優しいケア" />
+        </div>
+
+        <p class="sec-women__desc">
+          当院では、女性特有の症状（生理痛・冷え性・つわり・逆子・産後の不調など）に特化した鍼灸メニューをご用意しております。専用の施術服も完備し、女性スタッフも在籍しておりますので、どうぞ安心してお電話・ご相談ください。
+        </p>
+
+        <div class="center-cta">
+          <button type="button" class="outline-btn outline-btn--wide" data-open-modal="women">
+            <span class="ib">大船で鍼施術を行う当院がお勧めする</span><span class="ib">女性向けメニュー</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 5. TRAFFIC ACCIDENT TREATMENT (Translucent White Card) ======================== -->
+    <section class="sec-traffic" id="traffic">
+      <div class="w1000">
+        <div class="traffic-card reveal-up">
+          <h2 class="droplet-title"><span class="ib">鎌倉市大船で</span><span class="ib">交通事故施術対応</span></h2>
+          <div class="traffic-grid">
+            <div class="traffic-copy">
+              <p>
+                交通事故直後は緊張で痛みを感じにくく、数日経ってから首のむちうち・頭痛・腰のだるさが現れることも少なくありません。当院では自賠責保険適用の施術（窓口負担0円）や、整形外科との併用・転院手続きまで親身にサポートします。
+              </p>
+              <button type="button" class="outline-btn" data-open-modal="traffic">詳しくはこちら</button>
+            </div>
+            <figure class="traffic-photo">
+              <img src="assets/sliced/inset_senior_doctor.jpg" alt="交通事故後の丁寧なカウンセリング" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 6. MOXA HEALTH CLASS & 7. STAFF GREETING ======================== -->
+    <section class="sec-clean" id="moxa-class">
+      <div class="w1000">
+        <div class="clean-row reveal-up">
+          <figure class="clean-row__photo">
+            <img src="assets/sliced/inset_moxa_trays.jpg" alt="お灸・けんこう教室" />
+          </figure>
+          <div class="clean-row__body">
+            <h2 class="droplet-title droplet-title--left">けんこう教室のご紹介</h2>
+            <p>
+              ご自宅で手軽に続けられるお灸の据え方や、季節に合わせたツボの探し方を楽しく学ぶ少人数制の「お灸けんこう教室」を毎月開催しています。初めてお灸に触れる方も大歓迎です。
+            </p>
+            <button type="button" class="outline-btn" data-open-modal="moxa">当院がお勧めする「お灸セルフケア」</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec-clean sec-clean--greeting" id="greeting">
+      <div class="w1000">
+        <div class="clean-row reveal-up">
+          <figure class="clean-row__photo">
+            <img src="assets/sliced/staff_group_3.jpg" alt="はりきゅう清風堂 さくら接骨院 スタッフ3名" />
+          </figure>
+          <div class="clean-row__body">
+            <h2 class="droplet-title droplet-title--left">さくら接骨院から、<br />皆さまへご挨拶</h2>
+            <p>
+              開院以来、地域の皆さまの「かかりつけの治療院」として、親子三代にわたり通っていただける温かい場所を目指してきました。東洋医学の知恵と丁寧な手当てで、毎日の笑顔を支え続けます。
+            </p>
+            <button type="button" class="outline-btn" data-open-modal="staff">スタッフ紹介へ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 8. LINE RESERVATION & NEWS ======================== -->
+    <section class="sec-line-news">
+      <div class="w1000">
+        <div class="line-box reveal-up">
+          <button type="button" class="line-badge-btn" data-open-modal="line">
+            <span class="line-icon">LINE</span>
+            <span class="line-text"><strong>LINEより予約受付ができるようになりました</strong><small>24時間いつでも空き状況のご相談が可能です</small></span>
+          </button>
+        </div>
+
+        <div class="news-block reveal-up" id="news">
+          <div class="news-head">
+            <h2>新着情報</h2>
+            <button type="button" class="news-more" data-open-modal="news">一覧へ &gt;</button>
+          </div>
+          <dl class="news-dl">
+            <div><dt>2026.11.30</dt><dd><a href="#moxa-class">12月の「お灸けんこう教室」開催日程が決まりました</a></dd></div>
+            <div><dt>2026.11.15</dt><dd><a href="#women">冬の冷え・むくみ対策に「温灸プラス女性向けコース」のご案内</a></dd></div>
+            <div><dt>2026.10.28</dt><dd><a href="#acute">急な寒暖差によるぎっくり腰・寝違えが増えています。早めのケアを</a></dd></div>
+            <div><dt>2026.10.09</dt><dd><a href="#footer">祝日診療・土曜午後受付時間のお知らせ</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== 9. BROWN FOOTER (#59493F) ======================== -->
+  <footer class="site-footer" id="footer">
+    <div class="w1000">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3 class="footer-ttl">ABOUT</h3>
+          <ul>
+            <li><a href="#top">HOME</a></li>
+            <li><a href="#greeting">院紹介・ご挨拶</a></li>
+            <li><a href="#moxa-class">けんこう教室</a></li>
+            <li><a href="#news">新着情報</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-ttl">MENU</h3>
+          <ul>
+            <li><a href="#symptoms">お悩み・症状確認</a></li>
+            <li><a href="#acute">急性症状（ぎっくり腰・寝違え）</a></li>
+            <li><a href="#sports">スポーツ外傷・障害</a></li>
+            <li><a href="#women">女性向けメニュー</a></li>
+            <li><a href="#traffic">交通事故施術</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--access">
+          <h3 class="footer-ttl">ACCESS</h3>
+          <p><strong>● アクセス</strong><br />〒247-0056 神奈川県鎌倉市大船2丁目14-10<br />JR「大船駅」東口より徒歩5分</p>
+          <p><strong>● 駐車場</strong><br />専用駐車場 3台完備（院前）</p>
+          <p><strong>● 営業時間</strong><br />月〜金 8:30–12:00 / 14:00–18:30（木午前のみ）<br />土曜 8:30–15:00（木午後・日・祝定休）</p>
+        </div>
+      </div>
+
+      <div class="footer-guide">
+        <span>&gt; はりきゅう清風堂 さくら接骨院</span>
+        <span>&copy; 2026 はりきゅう清風堂 さくら接骨院 All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Info Modal -->
+  <div class="s-modal" id="sakuraModal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="s-modal__backdrop" data-close-modal></div>
+    <div class="s-modal__box">
+      <button type="button" class="s-modal__close" data-close-modal aria-label="閉じる">×</button>
+      <div id="sakuraModalBody"></div>
+    </div>
+  </div>
+
+  <script src="src/main.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ひなた鍼灸院｜松本・安曇野のはり・きゅう専門治療院</title>
+  <meta name="description" content="長野県松本市・安曇野エリアのはり・きゅう専門「ひなた鍼灸院」。痛みケア、レディース・マタニティケア、妊活ケア、未病を防ぐ日常ケアまで、お一人おひとりに寄り添います。" />
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body id="top">
+  <!-- Right-Edge Fixed Yellow Reservation Tab -->
+  <button type="button" class="side-cta" data-open-modal="reserve" aria-label="ご予約・お問い合わせ">
+    <svg class="side-cta__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+      <path d="M3 7l9 6 9-6"></path>
+    </svg>
+    <span class="side-cta__text">ご予約・お問い合わせ</span>
+  </button>
+
+  <!-- Scroll-to-Top Floating Circle -->
+  <button type="button" class="page-top" id="pageTop" aria-label="ページ上部へ戻る">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Top Utility Header -->
+  <header class="site-head">
+    <div class="w980 site-head__inner">
+      <a href="#top" class="site-logo">
+        <span class="site-logo__mark" aria-hidden="true"></span>
+        <span class="site-logo__text">ひなた鍼灸院</span>
+      </a>
+      <div class="site-head__right">
+        <h1 class="site-head__seo">松本・安曇野・塩尻で鍼灸院をお探しなら、はり・きゅう専門のひなた鍼灸院へ</h1>
+        <a href="tel:0263318420" class="site-head__tel"><span>TEL.</span>0263-31-8420</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO / FV (Organic Yellow Curve + Staggered Vertical Dotted Catchphrase + Crossfade Slider) -->
+  <section class="hero" aria-label="メインビジュアル">
+    <!-- Right Crossfade Slideshow -->
+    <div class="hero__slides" id="heroSlides">
+      <div class="hero__slide is-active">
+        <img src="assets/sliced/hero_family_exterior.jpg" alt="ひなた鍼灸院の木造外観と笑顔の院長ご一家" />
+      </div>
+      <div class="hero__slide">
+        <img src="assets/sliced/care_acupuncture.jpg" alt="手首への繊細でやさしい鍼施術" />
+      </div>
+    </div>
+
+    <!-- Organic Sunflower Yellow Left Curve & Bottom White Arch Mask SVG -->
+    <svg class="hero__curve-left" viewBox="0 0 560 615" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,0 L488,0 C442,140 434,360 472,615 L0,615 Z" fill="#FCCE35" />
+    </svg>
+    <svg class="hero__curve-bottom" viewBox="0 0 1440 76" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,10 Q720,92 1440,10 L1440,76 L0,76 Z" fill="#FFFFFF" />
+    </svg>
+
+    <!-- Foreground Staggered Vertical Taglines + White Dotted Lines + Open Circle Badge -->
+    <div class="hero__overlay">
+      <div class="hero__vertical-lines" id="heroTaglines">
+        <p class="v-line" style="--d: 0.35s">あなたのお悩み、諦めません。</p>
+        <p class="v-line" style="--d: 0.85s">ゆったり、しっかり、じっくり</p>
+        <p class="v-line" style="--d: 1.35s">からだと向きあう鍼灸院です。</p>
+      </div>
+
+      <div class="hero__open-badge" id="heroBadge">
+        <span class="date">2019.5.1</span>
+        <span class="label">OPEN</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Primary Navigation Bar + Full-Width Megamenu -->
+  <nav class="main-nav" aria-label="メインメニュー">
+    <div class="w980">
+      <ul class="main-nav__list">
+        <li><a href="#top"><span class="ja">ホーム</span><span class="en">Home</span></a></li>
+        <li><a href="#concept"><span class="ja"><span class="ib">ひなた鍼灸院</span><span class="ib">について</span></span><span class="en">About</span></a></li>
+        <li class="has-mega" id="careNavItem">
+          <a href="#menu"><span class="ja">施術案内</span><span class="en">Care</span></a>
+          <div class="megamenu" role="region" aria-label="施術案内サブメニュー">
+            <a href="#reasons" class="megamenu__flow-box">
+              <strong>施術の流れ・<br />よくある質問</strong>
+              <span>初めての方も安心</span>
+            </a>
+            <a href="#menu-pain" class="megamenu__card">
+              <img src="assets/sliced/care_acupuncture.jpg" alt="痛みケア" />
+              <span>痛みケア</span>
+            </a>
+            <a href="#menu-ladies" class="megamenu__card">
+              <img src="assets/sliced/care_moxibustion.jpg" alt="レディース・マタニティ" />
+              <span><span class="ib">レディース・</span><span class="ib">マタニティ</span></span>
+            </a>
+            <a href="#menu-infertility" class="megamenu__card">
+              <img src="assets/sliced/care_medical_collab.jpg" alt="妊活・不妊ケア" />
+              <span><span class="ib">妊活・</span><span class="ib">不妊ケア</span></span>
+            </a>
+            <a href="#menu-daily" class="megamenu__card">
+              <img src="assets/sliced/hero_family_exterior.jpg" alt="日常のケア" />
+              <span>日常のケア</span>
+            </a>
+          </div>
+        </li>
+        <li><a href="#voice"><span class="ja"><span class="ib">患者様の声</span></span><span class="en">Voice</span></a></li>
+        <li><a href="#blog"><span class="ja"><span class="ib">ブログ・</span><span class="ib">お知らせ</span></span><span class="en">Blog &amp; News</span></a></li>
+        <li><a href="#access"><span class="ja"><span class="ib">アクセス・</span><span class="ib">料金</span></span><span class="en">Access &amp; Charge</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Notice Pill Banner -->
+  <div class="notice-strip">
+    <div class="w980">
+      <button type="button" class="notice-pill" data-open-modal="notice">
+        ▸ 初めてご来院される方へのご案内・感染対策について
+      </button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ======================== 1. CONCEPT & REGIONAL TRACK RECORD ======================== -->
+    <section class="concept" id="concept">
+      <div class="concept__bg-photo" aria-hidden="true">
+        <img src="assets/sliced/landscape_alps.jpg" alt="" />
+        <span class="concept__watermark">MATSUMOTO</span>
+      </div>
+
+      <div class="w980 concept__inner">
+        <div class="concept__top">
+          <div class="concept__copy reveal-up">
+            <h2 class="sec-h2 sec-h2--left">北アルプスの麓、<br />松本にある鍼灸院</h2>
+            <p>
+              ひなた鍼灸院は、四季折々の山並みを見渡す松本市にある「はり・きゅう専門」の治療院です。痛みのつらさや女性特有の不調、原因がはっきりしない自律神経の乱れまで、お一人おひとりの生活リズムに寄り添いながら丁寧に整えます。
+            </p>
+            <p>
+              完全予約制の落ち着いた空間で、お子さま連れの方からご年配の方まで安心して通っていただけます。
+            </p>
+          </div>
+
+          <div class="concept__map-card reveal-up">
+            <svg viewBox="0 0 360 220" class="area-map-svg" role="img" aria-label="長野県中信エリアからの来院マップ">
+              <rect width="360" height="220" rx="8" fill="rgba(255,255,255,0.92)" />
+              <!-- Stylized Nagano / Matsumoto basin shape -->
+              <path d="M132,20 L235,34 L276,92 L248,188 L156,204 L98,150 L108,74 Z" fill="#FCF7E7" stroke="#FCCE35" stroke-width="2" />
+              <!-- Radiating lines to surrounding towns -->
+              <g stroke="#FCCE35" stroke-width="1.5" stroke-dasharray="4 3">
+                <line x1="178" y1="112" x2="132" y2="62" />
+                <line x1="178" y1="112" x2="232" y2="66" />
+                <line x1="178" y1="112" x2="130" y2="164" />
+                <line x1="178" y1="112" x2="236" y2="162" />
+                <line x1="178" y1="112" x2="296" y2="112" />
+              </g>
+              <circle cx="132" cy="62" r="5" fill="#FBCD46" />
+              <text x="122" y="54" font-size="11" fill="#4F4F4F" text-anchor="end">安曇野市</text>
+              <circle cx="232" cy="66" r="5" fill="#FBCD46" />
+              <text x="242" y="69" font-size="11" fill="#4F4F4F">長野・上田</text>
+              <circle cx="130" cy="164" r="5" fill="#FBCD46" />
+              <text x="120" y="170" font-size="11" fill="#4F4F4F" text-anchor="end">塩尻・木曽</text>
+              <circle cx="236" cy="162" r="5" fill="#FBCD46" />
+              <text x="246" y="166" font-size="11" fill="#4F4F4F">諏訪・岡谷</text>
+              <circle cx="296" cy="112" r="5" fill="#FBCD46" />
+              <text x="296" y="132" font-size="11" fill="#4F4F4F" text-anchor="middle">県外・首都圏</text>
+              <!-- Clinic Pin -->
+              <circle cx="178" cy="112" r="14" fill="rgba(252,206,53,0.35)" class="pulse-ring" />
+              <circle cx="178" cy="112" r="7" fill="#E68A00" stroke="#fff" stroke-width="2" />
+              <rect x="128" y="84" width="100" height="20" rx="10" fill="#FCCE35" />
+              <text x="178" y="98" font-size="11" font-weight="700" fill="#333" text-anchor="middle">ひなた鍼灸院</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Bottom-Right Donut Chart Card -->
+        <div class="concept__stats reveal-up">
+          <h3 class="concept__stats-title">松本市内・近隣地域からの来院実績</h3>
+          <div class="stats-card">
+            <div class="stats-card__donut">
+              <svg viewBox="0 0 160 160" aria-label="来院地域の割合円グラフ">
+                <circle cx="80" cy="80" r="56" fill="none" stroke="#FCCE35" stroke-width="24" stroke-dasharray="172 352" transform="rotate(-90 80 80)" />
+                <circle cx="80" cy="80" r="56" fill="none" stroke="#F49D52" stroke-width="24" stroke-dasharray="78 352" stroke-dashoffset="-172" transform="rotate(-90 80 80)" />
+                <circle cx="80" cy="80" r="56" fill="none" stroke="#E86F68" stroke-width="24" stroke-dasharray="52 352" stroke-dashoffset="-250" transform="rotate(-90 80 80)" />
+                <circle cx="80" cy="80" r="56" fill="none" stroke="#9BC59D" stroke-width="24" stroke-dasharray="50 352" stroke-dashoffset="-302" transform="rotate(-90 80 80)" />
+                <text x="80" y="76" text-anchor="middle" font-size="10" fill="#666">累計来院</text>
+                <text x="80" y="94" text-anchor="middle" font-size="15" font-weight="700" fill="#333">8,400名+</text>
+              </svg>
+            </div>
+            <ul class="stats-card__legend">
+              <li><span class="dot" style="background:#FCCE35"></span>松本市内<strong>48.9%</strong></li>
+              <li><span class="dot" style="background:#F49D52"></span>安曇野市<strong>22.1%</strong></li>
+              <li><span class="dot" style="background:#E86F68"></span>塩尻市・山形村<strong>14.8%</strong></li>
+              <li><span class="dot" style="background:#9BC59D"></span>諏訪・県外ほか<strong>14.2%</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 2. 3 REASONS CHOSEN ======================== -->
+    <section class="reasons" id="reasons">
+      <div class="w980">
+        <div class="sec-head-center reveal-up">
+          <div class="dotted-rule" aria-hidden="true"></div>
+          <h2 class="sec-h2">ひなた鍼灸院が様々な地域の方々から<br />選ばれているのには、理由があります。</h2>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-card reveal-up" style="--delay: 0.1s">
+            <div class="reason-card__media">
+              <img src="assets/sliced/care_acupuncture.jpg" alt="はり・きゅう専門の繊細な技術" />
+              <span class="num-badge">01</span>
+            </div>
+            <div class="reason-card__body">
+              <h3>「はり・きゅう専門」で<br />実績を積んできた技術</h3>
+              <p>東洋医学の脈診・腹診と現代医学の評価を組み合わせ、少ない刺激で心地よく届く施術を行います。</p>
+              <button type="button" class="pill-btn" data-open-modal="reason1">詳しく見る →</button>
+            </div>
+          </article>
+
+          <article class="reason-card reveal-up" style="--delay: 0.3s">
+            <div class="reason-card__media">
+              <img src="assets/sliced/care_moxibustion.jpg" alt="治るしくみをつくるお灸ケア" />
+              <span class="num-badge">02</span>
+            </div>
+            <div class="reason-card__body">
+              <h3>治る「しくみ」を<br />つくる</h3>
+              <p>その場しのぎではなく、ご自宅での温活・セルフお灸・姿勢習慣まで伴走し再発しにくい体へ導きます。</p>
+              <button type="button" class="pill-btn" data-open-modal="reason2">詳しく見る →</button>
+            </div>
+          </article>
+
+          <article class="reason-card reveal-up" style="--delay: 0.5s">
+            <div class="reason-card__media">
+              <img src="assets/sliced/care_medical_collab.jpg" alt="地域医療機関との連携" />
+              <span class="num-badge">03</span>
+            </div>
+            <div class="reason-card__body">
+              <h3>医療連携を<br />密に行ってきた実績</h3>
+              <p>地域の内科・整形外科・産婦人科の先生方と連携し、西洋医学と鍼灸の最適な選択肢をご提案します。</p>
+              <button type="button" class="pill-btn" data-open-modal="reason3">詳しく見る →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. PATIENT VOICES ======================== -->
+    <section class="voice-section" id="voice">
+      <div class="w980">
+        <div class="sec-head-center reveal-up">
+          <div class="dotted-rule" aria-hidden="true"></div>
+          <h2 class="sec-h2">当院の口コミ・感想</h2>
+        </div>
+
+        <div class="voice-box reveal-up">
+          <div class="voice-item">
+            <div class="voice-item__top">
+              <span class="stars" aria-label="5点満点中5点">★★★★★ 5.0</span>
+              <span class="meta">松本市・40代女性／肩こり・頭痛ケア</span>
+            </div>
+            <p>「鍼は痛いのではと緊張していましたが、髪の毛ほどの細い鍼で驚くほど心地よく、途中で眠ってしまいました。翌朝の首の軽さが全然違います。」</p>
+          </div>
+          <div class="voice-item">
+            <div class="voice-item__top">
+              <span class="stars" aria-label="5点満点中5点">★★★★★ 5.0</span>
+              <span class="meta">安曇野市・30代女性／マタニティ・産後ケア</span>
+            </div>
+            <p>「妊娠中のつわりと腰痛でお世話になり、産後も子どもと一緒に通っています。お灸の温かさに毎回ほっと癒やされます。」</p>
+          </div>
+          <div class="voice-item">
+            <div class="voice-item__top">
+              <span class="stars" aria-label="5点満点中5点">★★★★★ 5.0</span>
+              <span class="meta">塩尻市・50代男性／ぎっくり腰・慢性腰痛</span>
+            </div>
+            <p>「丁寧なカウンセリングで痛みの原因をわかりやすく説明してくださり安心できました。教えていただいた自宅ケアも続けています。」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. EXPERT RECOMMENDATIONS (Zigzag Cards + Modals) ======================== -->
+    <section class="recommend-band">
+      <div class="w910">
+        <div class="sec-head-center reveal-up">
+          <div class="dotted-rule" aria-hidden="true"></div>
+          <h2 class="sec-h2">私たちがオススメします</h2>
+        </div>
+
+        <div class="rec-list">
+          <!-- Card 1 (Photo Left) -->
+          <article class="rec-card rec-card--left reveal-from-right">
+            <img src="assets/sliced/recommender_doc1_circle.png" alt="桜井 健一郎 医師" class="rec-card__avatar" />
+            <div class="rec-card__info">
+              <h3 class="rec-card__name">桜井 健一郎<span>医師</span></h3>
+              <p class="rec-card__role">医療法人社団信州会 理事長<br />松本中央内科クリニック 院長</p>
+            </div>
+            <p class="rec-card__quote">痛くて辛いイメージのある鍼治療ですが、ひなた鍼灸院の施術を受けるとそのイメージが変わります。</p>
+            <button type="button" class="rec-card__btn" data-open-modal="rec1">メッセージを読む <span class="plus">+</span></button>
+          </article>
+
+          <!-- Card 2 (Photo Right) -->
+          <article class="rec-card rec-card--right reveal-from-left">
+            <p class="rec-card__quote">伝統的な東洋医学的治療から現代鍼灸、妊活・マタニティケアまで確かな技術と温かい人柄で寄り添ってくれます。</p>
+            <div class="rec-card__info">
+              <h3 class="rec-card__name">森田 勝彦<span>先生</span></h3>
+              <p class="rec-card__role">日本伝統鍼灸学会 評議員<br />信濃はりきゅう療院 院長</p>
+            </div>
+            <img src="assets/sliced/recommender_doc2_circle.png" alt="森田 勝彦 先生" class="rec-card__avatar" />
+            <button type="button" class="rec-card__btn" data-open-modal="rec2">メッセージを読む <span class="plus">+</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 5. TREATMENT MENU (2x2 Grid with Overlapping 01-04) ======================== -->
+    <section class="menu-section" id="menu">
+      <div class="w980">
+        <div class="sec-head-center reveal-up">
+          <div class="dotted-rule" aria-hidden="true"></div>
+          <h2 class="sec-h2">施術メニュー</h2>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card reveal-up" id="menu-pain">
+            <div class="menu-card__media">
+              <img src="assets/sliced/care_acupuncture.jpg" alt="痛みケア" />
+              <span class="num-badge num-badge--corner">01</span>
+            </div>
+            <h3 class="menu-card__title">痛みケア</h3>
+            <p class="menu-card__desc">長引く腰痛・首肩のこり・四十肩・スポーツの痛みに対し、深部の筋緊張と血流を穏やかに整えます。</p>
+            <div class="menu-card__box">
+              <h4><span>●</span>どんな症状が適応？</h4>
+              <p>慢性腰痛／ぎっくり腰／首・肩こり／坐骨神経痛／頭痛・めまい／膝の痛み</p>
+            </div>
+            <button type="button" class="pill-btn" data-open-modal="menu-pain">詳しく見る →</button>
+          </article>
+
+          <article class="menu-card reveal-up" id="menu-ladies">
+            <div class="menu-card__media">
+              <img src="assets/sliced/care_moxibustion.jpg" alt="レディースケア・マタニティケア" />
+              <span class="num-badge num-badge--corner">02</span>
+            </div>
+            <h3 class="menu-card__title"><span class="ib">レディース・</span><span class="ib">マタニティケア</span></h3>
+            <p class="menu-card__desc">女性のライフステージごとに変化するホルモンバランスや冷え、妊娠中の不調・産後回復を優しく支えます。</p>
+            <div class="menu-card__box">
+              <h4><span>●</span>どんな方にオススメ？</h4>
+              <p>冷え性・むくみ／月経痛・PMS／つわり・逆子／産後の骨盤ケア・疲労回復</p>
+            </div>
+            <button type="button" class="pill-btn" data-open-modal="menu-ladies">詳しく見る →</button>
+          </article>
+
+          <article class="menu-card reveal-up" id="menu-infertility">
+            <div class="menu-card__media">
+              <img src="assets/sliced/care_medical_collab.jpg" alt="妊活・不妊ケア" />
+              <span class="num-badge num-badge--corner">03</span>
+            </div>
+            <h3 class="menu-card__title">妊活・不妊ケア</h3>
+            <p class="menu-card__desc">専門クリニックとの連携実績をもとに、骨盤内の巡りと自律神経を整え、授かりやすい土台づくりをサポートします。</p>
+            <div class="menu-card__box">
+              <h4><span>●</span>どんな方にオススメ？</h4>
+              <p>体質から整えたい方／病院での治療と併用したい方／冷えやストレスが気になる方</p>
+            </div>
+            <button type="button" class="pill-btn" data-open-modal="menu-infertility">詳しく見る →</button>
+          </article>
+
+          <article class="menu-card reveal-up" id="menu-daily">
+            <div class="menu-card__media">
+              <img src="assets/sliced/hero_family_exterior.jpg" alt="日常ケア（未病治）" />
+              <span class="num-badge num-badge--corner">04</span>
+            </div>
+            <h3 class="menu-card__title">日常ケア（未病治）</h3>
+            <p class="menu-card__desc">病気になる前の「なんとなく不調」を月1〜2回のメンテナンスで整え、季節の変わり目も健やかに過ごせる体へ。</p>
+            <div class="menu-card__box">
+              <h4><span>●</span>どんな方にオススメ？</h4>
+              <p>睡眠の質を高めたい／疲れが抜けにくい／胃腸が弱い／季節の変わり目に体調を崩しやすい</p>
+            </div>
+            <button type="button" class="pill-btn" data-open-modal="menu-daily">詳しく見る →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 6. BLOG & NEWS (2x2 Grid with Yellow Rules) ======================== -->
+    <section class="blog-section" id="blog">
+      <div class="w980">
+        <div class="sec-head-center reveal-up">
+          <div class="dotted-rule" aria-hidden="true"></div>
+          <h2 class="sec-h2">ブログ・お知らせ</h2>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-item reveal-up">
+            <figure class="blog-item__thumb"><img src="assets/sliced/care_moxibustion.jpg" alt="冬のお灸温活" /></figure>
+            <div class="blog-item__body">
+              <div class="blog-item__meta"><time>2026.11.20</time><span class="cat">セルフケア</span></div>
+              <h3>朝晩の冷え込みに。足首のツボ「三陰交」を温めるお灸のコツ</h3>
+            </div>
+          </article>
+
+          <article class="blog-item reveal-up">
+            <figure class="blog-item__thumb"><img src="assets/sliced/landscape_alps.jpg" alt="年末年始の診療" /></figure>
+            <div class="blog-item__body">
+              <div class="blog-item__meta"><time>2026.11.08</time><span class="cat">お知らせ</span></div>
+              <h3>年末年始の診療スケジュールと、12月の土曜ご予約枠について</h3>
+            </div>
+          </article>
+
+          <article class="blog-item reveal-up">
+            <figure class="blog-item__thumb"><img src="assets/sliced/care_acupuncture.jpg" alt="首こりケア" /></figure>
+            <div class="blog-item__body">
+              <div class="blog-item__meta"><time>2026.10.24</time><span class="cat">痛みケア</span></div>
+              <h3>デスクワークによる目の奥の重だるさと首こりに、鍼ができること</h3>
+            </div>
+          </article>
+
+          <article class="blog-item reveal-up">
+            <figure class="blog-item__thumb"><img src="assets/sliced/hero_family_exterior.jpg" alt="院内の様子" /></figure>
+            <div class="blog-item__body">
+              <div class="blog-item__meta"><time>2026.10.10</time><span class="cat">日々のこと</span></div>
+              <h3>お子さま連れでも気兼ねなく。キッズスペースの絵本を入れ替えました</h3>
+            </div>
+          </article>
+        </div>
+
+        <div class="blog-more reveal-up">
+          <button type="button" class="pill-btn pill-btn--lg" data-open-modal="notice">一覧を見る →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== 7. FOOTER (5px Yellow Top Border + Hanging CTA) ======================== -->
+  <footer class="site-footer" id="access">
+    <div class="w980 footer-wrap">
+      <button type="button" class="footer-hanging-cta" data-open-modal="reserve">
+        ご予約・お問い合わせ
+      </button>
+
+      <div class="footer-cols">
+        <div class="footer-info">
+          <div class="footer-logo">ひなた鍼灸院</div>
+          <a href="tel:0263318420" class="footer-tel">TEL.0263-31-8420</a>
+          <p class="footer-addr">
+            〒390-0811 長野県松本市中央3丁目6-18<br />
+            JR「松本駅」お城口より車で6分（駐車場4台）
+          </p>
+        </div>
+
+        <div class="footer-badges">
+          <div>駐車場4台完備</div>
+          <div>お子様も同伴OK</div>
+          <div>土日も診療<br />平日20時まで</div>
+          <div>完全予約制<br />待ち時間ゼロ</div>
+        </div>
+
+        <div class="footer-hours">
+          <table>
+            <thead>
+              <tr><th>診療時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>8:30–12:30</td><td>×</td><td>●</td><td>×</td><td>●</td><td>●</td><td>▲</td><td>▲</td></tr>
+              <tr><td>15:00–20:00</td><td>×</td><td>●</td><td>×</td><td>●</td><td>●</td><td>▲</td><td>▲</td></tr>
+            </tbody>
+          </table>
+          <p class="footer-hours__note">▲土日は 10:00–13:00 / 15:00–18:00<br />定休日：月曜・水曜・祝日</p>
+        </div>
+      </div>
+
+      <div class="footer-areas">
+        <h3>よくご来院いただくエリア</h3>
+        <p>松本市 ／ 安曇野市 ／ 塩尻市 ／ 山形村 ／ 朝日村 ／ 岡谷市 ／ 諏訪市 ／ 大町市 ／ 池田町 ／ 松川村 ／ 辰野町 ／ 上田市</p>
+      </div>
+    </div>
+
+    <div class="footer-map" role="img" aria-label="長野県松本市中央 ひなた鍼灸院 アクセスマップ">
+      <svg viewBox="0 0 1440 280" preserveAspectRatio="xMidYMid slice">
+        <rect width="1440" height="280" fill="#F5F3EE" />
+        <g stroke="#FFFFFF" stroke-width="10" fill="none">
+          <path d="M0 140 H1440" />
+          <path d="M520 0 V280" />
+          <path d="M980 0 V280" />
+        </g>
+        <path d="M0 210 Q720 185 1440 220" stroke="#D2E4EC" stroke-width="18" fill="none" />
+        <rect x="442" y="122" width="110" height="32" rx="4" fill="#666666" />
+        <text x="497" y="143" fill="#FFFFFF" font-size="13" text-anchor="middle">JR松本駅</text>
+        <circle cx="810" cy="140" r="22" fill="rgba(252,206,53,0.45)" />
+        <circle cx="810" cy="140" r="10" fill="#E68A00" stroke="#FFFFFF" stroke-width="2.5" />
+        <rect x="742" y="90" width="136" height="32" rx="16" fill="#FCCE35" />
+        <text x="810" y="111" fill="#333333" font-size="13" font-weight="700" text-anchor="middle">ひなた鍼灸院</text>
+      </svg>
+    </div>
+
+    <p class="footer-copy">&copy; 2026 ひなた鍼灸院 All Rights Reserved.</p>
+  </footer>
+
+  <!-- Remodal-style Popup Dialog -->
+  <div class="remodal-overlay" id="remodal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="remodal-backdrop" data-close-modal></div>
+    <div class="remodal-box">
+      <button type="button" class="remodal-close" data-close-modal aria-label="閉じる">×</button>
+      <div id="remodalBody"></div>
+      <div class="remodal-actions">
+        <button type="button" class="remodal-ok" data-close-modal>閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/main.js" type="module"></script>
+</body>
+</html>

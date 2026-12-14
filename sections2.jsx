@@ -28,6 +28,11 @@ const PORTFOLIO_DATA = {
     { img: "assets/portfolio/gym-forge-fv.jpg", tags: ["クロスフィット", "インダストリアル"], name: "FORGE CROSS TRAINING", desc: "目黒のファンクショナルジムを想定し、無骨なスチール調とWODプログラム紹介を整理した構成例。", url: "demos/gym-forge/" },
     { img: "assets/portfolio/gym-aqua-fv.jpg", tags: ["プール・サウナ", "リゾートスパ"], name: "AQUA & FLOW WELLNESS", desc: "二子玉川のプール＆リカバリー施設を想定し、開放的なリゾート感と施設体験導線を整えた構成例。", url: "demos/gym-aqua/" },
   ],
+  seitai: [
+    { img: "assets/portfolio/hinata-shinkyu-fv.jpg", tags: ["鍼灸専門", "地域密着・温活"], name: "ひなた鍼灸院", desc: "松本・安曇野のはり・きゅう専門治療院を想定し、ひまわりイエローの有機カーブFV・縦書きキャッチ・医師推薦ジグザグカードで魅せる構成例。", url: "demos/hinata-shinkyu/" },
+    { img: "assets/portfolio/meguro-sekkotsu-fv.jpg", tags: ["接骨院・整体", "駅近・予約特化"], name: "目黒駅前接骨院（整体院併設）", desc: "目黒駅徒歩2分の接骨・整体院を想定し、スライド式営業時間タブ・透過症状アイコン・8ステップ導線で予約につなげる構成例。", url: "demos/meguro-sekkotsu/" },
+    { img: "assets/portfolio/sakura-sekkotsu-fv.jpg", tags: ["鍼灸・接骨", "急性・女性ケア"], name: "はりきゅう清風堂 さくら接骨院", desc: "鎌倉・大船の鍼灸接骨院を想定し、有機ブロブFV・水滴モチーフ・ホバーで現れる円形症状カードで安心感を伝える構成例。", url: "demos/sakura-sekkotsu/" },
+  ],
 };
 
 const Portfolio = () => {
@@ -37,6 +42,7 @@ const Portfolio = () => {
     { key: "clinic",  label: "クリニック・歯科（6）" },
     { key: "cafe",    label: "カフェ・飲食店（10）" },
     { key: "fitness", label: "ジム・フィットネス（7）" },
+    { key: "seitai",  label: "整体院・マッサージサロン（3）" },
   ];
   return (
     <section className="section band" id="works">

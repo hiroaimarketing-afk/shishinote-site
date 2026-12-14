@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>目黒駅前接骨院（整体院併設）｜JR目黒駅東口から徒歩2分</title>
+  <meta name="description" content="JR目黒駅東口から徒歩2分、平日20:45まで受付。肩こり・腰痛・姿勢骨盤矯正・産後ケア・交通事故施術まで国家資格者が丁寧に対応する目黒駅前接骨院（整体院併設）です。" />
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body id="top">
+  <!-- Fixed Header (Switches to translucent fixed bar on scroll > 50) -->
+  <header class="l-header" id="siteHeader">
+    <div class="l-header__inner">
+      <a href="#top" class="l-header__logo">
+        <span class="l-header__eyebrow">JR目黒駅東口から徒歩2分</span>
+        <strong class="l-header__name"><span class="ib">目黒駅前接骨院</span><small class="ib">（整体院併設）</small></strong>
+      </a>
+
+      <nav class="l-header__nav" aria-label="メインナビゲーション">
+        <a href="#symptom">当院のご案内</a>
+        <a href="#process">受付時間・流れ</a>
+        <a href="#access">所在地・地図</a>
+        <a href="#commitments">交通事故施術</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+
+      <button type="button" class="l-header__tel" data-open-tel>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.24.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+        <span>03-6450-8219</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Right-Edge Slide-Out 営業時間 Drawer (Hover or Click to expand) -->
+  <aside class="c-calendar" id="hoursDrawer" aria-label="営業時間クイック確認">
+    <div class="c-calendar__cont">
+      <button type="button" class="c-calendar__tab" id="hoursTabBtn" aria-expanded="false">
+        <span class="clock-dot" aria-hidden="true">🕒</span>
+        <span class="tab-txt">営<br />業<br />時<br />間</span>
+      </button>
+      <div class="c-calendar__body">
+        <p class="c-calendar__head">目黒駅前接骨院 受付時間</p>
+        <table class="hours-tbl">
+          <thead>
+            <tr><th>受付時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日祝</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10:15–14:00</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>▲</td><td>▲</td></tr>
+            <tr><td>16:00–20:45</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>▲</td><td>▲</td></tr>
+          </tbody>
+        </table>
+        <p class="c-calendar__note">▲土日祝 9:00–13:00 / 15:00–17:30（年中無休）</p>
+        <div class="c-calendar__btns">
+          <button type="button" class="c-btn c-btn--web" data-open-web>WEBで予約</button>
+          <button type="button" class="c-btn c-btn--line" data-open-line>LINEで予約</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Fixed Bottom Reservation CTA Bar (Auto-hides at footer) -->
+  <div class="c-cta-fixed" id="fixedCtaBar">
+    <div class="l-wrapper">
+      <div class="cta-bar-card">
+        <button type="button" class="cta-bar__tel" data-open-tel>
+          <span class="num">📞 03-6450-8219</span>
+          <span class="time">平日 10:15–14:00 / 16:00–20:45　土日祝 9:00–13:00 / 15:00–17:30</span>
+        </button>
+        <div class="cta-bar__btns">
+          <button type="button" class="c-btn c-btn--web has-shine" data-open-web>WEBで予約</button>
+          <button type="button" class="c-btn c-btn--line" data-open-line>LINEで予約</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll-to-Top Floating Circle -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="上部へ戻る">▲</button>
+
+  <main class="p-front">
+    <!-- ======================== 1. HERO / FV ======================== -->
+    <section class="p-frontView" aria-label="メインビジュアル">
+      <div class="p-frontView__image">
+        <img src="assets/sliced/hero_treatment.jpg" alt="国家資格者による丁寧な整体・手技施術" />
+      </div>
+
+      <div class="l-wrapper p-frontView__cont">
+        <p class="hero-eyebrow"><span class="ib">＼ 続いている不調のお悩み、</span><span class="ib">お聞かせください！ ／</span></p>
+        <h1 class="hero-headline">
+          <span class="line-box line-box--sm">あなたの大切な</span><br />
+          <span class="line-box line-box--lg">
+            <em class="brown">健康</em><small>と</small><em class="amber">元気</em><small>を</small>
+          </span><br />
+          <span class="line-box line-box--md">
+            <span class="dot-em">サ</span><span class="dot-em">ポ</span><span class="dot-em">ー</span><span class="dot-em">ト</span>します
+          </span>
+        </h1>
+
+        <div class="hero-badges">
+          <div class="hero-badge"><span>JR目黒駅<br />東口から</span><strong>徒歩<em>2</em>分</strong></div>
+          <div class="hero-badge"><span>累計施術数</span><strong>12,000<small>件</small></strong><span>以上</span></div>
+          <div class="hero-badge"><span>平日</span><strong>20:45<small>まで</small></strong><span>受付</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 2. INLINE CTA BAR ======================== -->
+    <section class="inline-cta-sec">
+      <div class="l-wrapper">
+        <p class="cta-kicker"><span class="dual-dots" aria-hidden="true"></span>ご予約・お問い合わせ 承っております！</p>
+        <div class="cta-bar-card">
+          <button type="button" class="cta-bar__tel" data-open-tel>
+            <span class="num">📞 03-6450-8219</span>
+            <span class="time">平日 10:15–14:00 / 16:00–20:45　土日祝 9:00–13:00 / 15:00–17:30</span>
+          </button>
+          <div class="cta-bar__btns">
+            <button type="button" class="c-btn c-btn--web has-shine" data-open-web>WEBで予約</button>
+            <button type="button" class="c-btn c-btn--line" data-open-line>LINEで予約</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. PROMO BANNER CAROUSEL ======================== -->
+    <section class="banner-carousel-sec" aria-label="おすすめ施術バナー">
+      <div class="l-wrapper">
+        <div class="carousel-stage">
+          <button type="button" class="carousel-arrow carousel-arrow--prev" id="bnrPrev" aria-label="前のバナー">‹</button>
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="bnrTrack">
+              <article class="promo-slide is-active">
+                <div class="promo-slide__text">
+                  <span class="promo-tag">姿勢・骨盤矯正</span>
+                  <h3>猫背・反り腰・骨盤の歪みを<br />根本からバランス調整</h3>
+                  <p>AI姿勢分析と国家資格者の手技で、負担のかかりにくい立ち姿へ導きます。</p>
+                </div>
+                <img src="assets/sliced/clinic_consult.jpg" alt="姿勢分析とカウンセリング" />
+              </article>
+
+              <article class="promo-slide">
+                <div class="promo-slide__text">
+                  <span class="promo-tag">首・肩の不調</span>
+                  <h3>デスクワークの慢性肩こり・<br />頭痛・眼精疲労をスッキリ解放</h3>
+                  <p>肩甲骨はがしと深層筋アプローチで、重だるい首肩の巡りを整えます。</p>
+                </div>
+                <img src="assets/sliced/hero_treatment.jpg" alt="首・肩の手技施術" />
+              </article>
+
+              <article class="promo-slide">
+                <div class="promo-slide__text">
+                  <span class="promo-tag">ぎっくり腰・腰痛</span>
+                  <h3>急な腰の痛みや繰り返す腰痛に<br />当日予約ですぐ対応</h3>
+                  <p>平日20:45まで・土日祝も受付。動けないつらさを早期に和らげます。</p>
+                </div>
+                <img src="assets/sliced/clinic_interior.jpg" alt="清潔で落ち着いた施術ベッド" />
+              </article>
+            </div>
+          </div>
+          <button type="button" class="carousel-arrow carousel-arrow--next" id="bnrNext" aria-label="次のバナー">›</button>
+        </div>
+        <div class="carousel-dots" id="bnrDots">
+          <button type="button" class="c-dot is-active" data-bnr="0" aria-label="バナー1"></button>
+          <button type="button" class="c-dot" data-bnr="1" aria-label="バナー2"></button>
+          <button type="button" class="c-dot" data-bnr="2" aria-label="バナー3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. PATIENT REVIEWS (4 Cards) ======================== -->
+    <section class="p-frontReview">
+      <div class="l-wrapper">
+        <div class="review-head fade-up">
+          <span class="review-chat-icon" aria-hidden="true">💬</span>
+          <h2>当院の口コミ</h2>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card fade-up">
+            <div class="review-card__top"><strong>M.K さん</strong><span class="stars">5.0 ★★★★★</span></div>
+            <p>「長年のデスクワークで肩こりと頭痛がひどかったのですが、初回から首の可動域が大きく変わり驚きました。目黒駅からすぐで仕事帰りに通いやすいです。」</p>
+          </article>
+          <article class="review-card fade-up">
+            <div class="review-card__top"><strong>Y.S さん</strong><span class="stars">5.0 ★★★★★</span></div>
+            <p>「産後の骨盤矯正でお世話になっています。毎回体の状態を写真でわかりやすく説明してくださるので、自分の変化を実感できて安心感があります。」</p>
+          </article>
+          <article class="review-card fade-up">
+            <div class="review-card__top"><strong>T.N さん</strong><span class="stars">5.0 ★★★★★</span></div>
+            <p>「朝起きた瞬間にぎっくり腰になり当日予約で伺いました。無理のない施術で帰りにはしっかり歩けるようになり本当に助かりました。」</p>
+          </article>
+          <article class="review-card fade-up">
+            <div class="review-card__top"><strong>A.H さん</strong><span class="stars">5.0 ★★★★★</span></div>
+            <p>「院内がとても清潔で明るく、スタッフの皆さんが笑顔で迎えてくれます。土日も開いているので予定に合わせて無理なく通えています。」</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 5. TARGET SYMPTOMS (Sliced 6 Transparent Icons) ======================== -->
+    <section class="p-frontSymptom" id="symptom">
+      <div class="l-wrapper">
+        <div class="symptom-head fade-up">
+          <span class="speech-badge">こんな症状でお悩みの方に</span>
+          <h2><span class="ib">目黒駅前接骨院は</span><em class="ib">強い！</em></h2>
+        </div>
+
+        <!-- 6 Transparent Black Line-Art Symptom Icons -->
+        <div class="symptom-icons-row fade-up">
+          <a href="#symptoms-all" class="sym-icon-pill"><img src="assets/sliced/icon_shoulder.png" alt="肩こり" /><span>肩こり</span></a>
+          <a href="#symptoms-all" class="sym-icon-pill"><img src="assets/sliced/icon_neck.png" alt="むちうち" /><span>むちうち</span></a>
+          <a href="#symptoms-all" class="sym-icon-pill"><img src="assets/sliced/icon_legs.png" alt="O脚・X脚" /><span>O脚・X脚</span></a>
+          <a href="#symptoms-all" class="sym-icon-pill"><img src="assets/sliced/icon_pelvis.png" alt="産後骨盤" /><span>産後骨盤</span></a>
+          <a href="#symptoms-all" class="sym-icon-pill"><img src="assets/sliced/icon_posture.png" alt="猫背" /><span>猫背</span></a>
+          <a href="#symptoms-all" class="sym-icon-pill"><img src="assets/sliced/icon_back.png" alt="腰痛" /><span>腰痛</span></a>
+        </div>
+
+        <!-- 2x2 Needs Cards -->
+        <div class="needs-grid fade-up">
+          <div class="needs-card">
+            <img src="assets/sliced/icon_shoulder.png" alt="" class="needs-card__icon" />
+            <p>国家資格者の施術で、<br />コリや痛みをしっかりケアしたい</p>
+            <button type="button" class="needs-card__btn" data-open-web>詳細はこちら ›</button>
+          </div>
+          <div class="needs-card">
+            <img src="assets/sliced/icon_posture.png" alt="" class="needs-card__icon" />
+            <p>骨盤・姿勢の歪みを整えて、<br />不調が出にくい身体にしたい</p>
+            <button type="button" class="needs-card__btn" data-open-web>詳細はこちら ›</button>
+          </div>
+          <div class="needs-card">
+            <img src="assets/sliced/icon_neck.png" alt="" class="needs-card__icon" />
+            <p>パソコンやスマートフォンの使用による<br />首こり・眼精疲労を解消したい</p>
+            <button type="button" class="needs-card__btn" data-open-web>詳細はこちら ›</button>
+          </div>
+          <div class="needs-card">
+            <img src="assets/sliced/icon_back.png" alt="" class="needs-card__icon" />
+            <p>交通事故後のつらい後遺症や<br />違和感を早めにケアしたい</p>
+            <button type="button" class="needs-card__btn" data-open-web>詳細はこちら ›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 6. DIRECTOR GREETING & STAFF LIST ======================== -->
+    <section class="c-profile" id="staff">
+      <div class="l-wrapper">
+        <div class="director-wrap fade-up">
+          <div class="director-photo-col">
+            <img src="assets/sliced/staff_director.jpg" alt="院長 鈴木 健太" class="director-photo" />
+            <div class="director-profile-card">
+              <span class="prof-kicker">● Profile</span>
+              <p class="prof-kana">すずき けんた</p>
+              <h3 class="prof-name">鈴木 健太<span>院長</span></h3>
+              <ul>
+                <li>出身地：東京都世田谷区</li>
+                <li>血液型：A型</li>
+                <li>趣味：ランニング・珈琲焙煎</li>
+                <li>資格：柔道整復師（国家資格）</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="director-msg-col">
+            <h2 class="c-ttl"><span class="dual-dots" aria-hidden="true"></span>目黒駅前接骨院<br />院長ごあいさつ</h2>
+            <h4>■ 地域のみなさまへ</h4>
+            <p>
+              皆様の健康と笑顔を支えたい——その想いを胸に、施術家として歩んでまいりました。痛みを抱えることの辛さを知るからこそ、一人ひとりに寄り添い、心から安心できる施術をお届けしたいと思っています。
+            </p>
+            <div class="director-more-body" id="directorMore" hidden>
+              <p>
+                当院では、ただ揉みほぐすだけでなく「なぜその痛みが出ているのか」を姿勢・関節・生活習慣の視点から丁寧に紐解きます。お仕事帰りや休日にも通いやすい体制を整えておりますので、どんな小さな違和感でもお気軽にご相談ください。
+              </p>
+            </div>
+            <button type="button" class="more-toggle-btn" id="directorMoreBtn" aria-expanded="false">▼ もっと見る</button>
+          </div>
+        </div>
+
+        <!-- Staff List Cards (Open Staff Modal) -->
+        <div class="staff-list-block fade-up">
+          <h3 class="staff-list-title">スタッフ一覧</h3>
+          <div class="staff-grid">
+            <button type="button" class="staff-card" data-staff="female">
+              <img src="assets/sliced/staff_female.jpg" alt="小林 結衣" />
+              <span class="staff-card__name">小林 結衣</span>
+              <span class="staff-card__role">柔道整復師／産後・姿勢ケア担当</span>
+              <span class="corner-wedge" aria-hidden="true">›</span>
+            </button>
+            <button type="button" class="staff-card" data-staff="male">
+              <img src="assets/sliced/staff_male.jpg" alt="渡辺 大輔" />
+              <span class="staff-card__name">渡辺 大輔</span>
+              <span class="staff-card__role">柔道整復師／スポーツ・腰痛担当</span>
+              <span class="corner-wedge" aria-hidden="true">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 7. 7 REASONS CHOSEN (4 + 3 Flex Grid) ======================== -->
+    <section class="p-frontReason">
+      <div class="l-wrapper">
+        <h2 class="c-ttl c-ttl--center fade-up"><span class="dual-dots" aria-hidden="true"></span>目黒駅前接骨院が選ばれるポイント</h2>
+        <div class="reason-7-grid fade-up">
+          <div class="r7-card"><span class="r7-num">01</span><h3>JR目黒駅東口から徒歩2分</h3><p>駅近で雨の日やお仕事帰りにも無理なく通えます。</p></div>
+          <div class="r7-card"><span class="r7-num">02</span><h3>全員が国家資格保有者</h3><p>解剖学に基づいた安全で的確な手技をご提供します。</p></div>
+          <div class="r7-card"><span class="r7-num">03</span><h3>平日20:45・土日祝も営業</h3><p>忙しい方でも生活リズムに合わせて予約可能です。</p></div>
+          <div class="r7-card"><span class="r7-num">04</span><h3>丁寧なAI姿勢分析</h3><p>お体の状態を可視化し納得のいく施術計画をご提案。</p></div>
+          <div class="r7-card"><span class="r7-num">05</span><h3>清潔で明るい半個室空間</h3><p>女性のお客様お一人でも安心してお過ごしいただけます。</p></div>
+          <div class="r7-card"><span class="r7-num">06</span><h3>交通事故施術・労災対応</h3><p>保険会社との手続きや転院のご相談もフルサポート。</p></div>
+          <div class="r7-card"><span class="r7-num">07</span><h3>LINE・WEBで24時間予約</h3><p>思い立った時にスマホから空き枠をすぐ確認できます。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 8. COMMITMENTS (.c-btn02 Orange Corner Tab Cards) ======================== -->
+    <section class="commitments-sec" id="commitments">
+      <div class="l-wrapper">
+        <h2 class="c-ttl c-ttl--center fade-up"><span class="dual-dots" aria-hidden="true"></span>当院のこだわり・施術メニュー</h2>
+        <div class="c-btn02-grid fade-up">
+          <button type="button" class="c-btn02" data-open-web><span>整骨院・整体施術</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>骨盤矯正・姿勢矯正</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>産後骨盤矯正</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>肩甲骨はがし</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>筋膜リリースストレッチ</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>交通事故・むちうち施術</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>労災保険施術</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>スポーツ外傷ケア</span></button>
+          <button type="button" class="c-btn02" data-open-web><span>女性に通いやすい理由</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 9. 8-STEP TREATMENT PROCESS ======================== -->
+    <section class="c-process" id="process">
+      <div class="l-wrapper">
+        <h2 class="c-ttl c-ttl--center fade-up"><span class="dual-dots" aria-hidden="true"></span>当院の受付から施術までの流れ</h2>
+        <div class="process-grid fade-up">
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>1</strong></span><img src="assets/sliced/clinic_interior.jpg" alt="ご来院・受付" /><h3>ご来院・受付</h3><p>笑顔でお迎えし、予診票のご記入をお願いしております。</p></div>
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>2</strong></span><img src="assets/sliced/clinic_consult.jpg" alt="カウンセリング" /><h3>カウンセリング</h3><p>現在の痛みや生活習慣、なりたい姿を詳しく伺います。</p></div>
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>3</strong></span><img src="assets/sliced/hero_treatment.jpg" alt="姿勢・可動域検査" /><h3>姿勢・可動域検査</h3><p>関節の動きと姿勢バランスを検査し根本原因を特定します。</p></div>
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>4</strong></span><img src="assets/sliced/clinic_consult.jpg" alt="施術方針の説明" /><h3>施術プランのご説明</h3><p>期間・料金・施術内容をわかりやすくご納得いただけるまで説明。</p></div>
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>5</strong></span><img src="assets/sliced/hero_treatment.jpg" alt="オーダーメイド施術" /><h3>オーダーメイド施術</h3><p>お体に負担のない心地よい圧で深層筋と骨格を整えます。</p></div>
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>6</strong></span><img src="assets/sliced/clinic_interior.jpg" alt="効果の再確認" /><h3>施術後の再確認</h3><p>ビフォーアフターの体の軽さ・動きやすさを一緒に確認します。</p></div>
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>7</strong></span><img src="assets/sliced/clinic_consult.jpg" alt="セルフケア指導" /><h3>セルフケアのご提案</h3><p>ご自宅でできる簡単なストレッチや姿勢のコツをお伝えします。</p></div>
+          <div class="step-card"><span class="step-lbl">STEP<br /><strong>8</strong></span><img src="assets/sliced/clinic_interior.jpg" alt="お会計・次回予約" /><h3>お会計・お見送り</h3><p>各種キャッシュレス決済対応。次回の目安もご案内いたします。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 10. EXPANDABLE SYMPTOMS DIRECTORY ======================== -->
+    <section class="p-frontGroup" id="symptoms-all">
+      <div class="l-wrapper">
+        <h2 class="c-ttl c-ttl--center fade-up"><span class="dual-dots" aria-hidden="true"></span>こんな症状でお悩みの方へ</h2>
+        <div class="symptom-accordion" id="symptomAccordion">
+          <div class="c-btn02-grid">
+            <a href="#access" class="c-btn02"><span>慢性肩こり・首こり</span></a>
+            <a href="#access" class="c-btn02"><span>腰痛・ぎっくり腰</span></a>
+            <a href="#access" class="c-btn02"><span>坐骨神経痛</span></a>
+            <a href="#access" class="c-btn02"><span>猫背・巻き肩</span></a>
+            <a href="#access" class="c-btn02"><span>反り腰・骨盤の歪み</span></a>
+            <a href="#access" class="c-btn02"><span>産後の骨盤矯正</span></a>
+            <a href="#access" class="c-btn02"><span>ストレートネック</span></a>
+            <a href="#access" class="c-btn02"><span>緊張型頭痛・眼精疲労</span></a>
+            <a href="#access" class="c-btn02"><span>四十肩・五十肩</span></a>
+            <a href="#access" class="c-btn02"><span>自律神経の乱れ・不眠</span></a>
+            <a href="#access" class="c-btn02"><span>顎関節の違和感</span></a>
+            <a href="#access" class="c-btn02"><span>ゴルフ肘・テニス肘</span></a>
+            <a href="#access" class="c-btn02"><span>膝の痛み・変形性膝関節症</span></a>
+            <a href="#access" class="c-btn02"><span>足底筋膜炎・捻挫</span></a>
+            <a href="#access" class="c-btn02"><span>交通事故後のむちうち</span></a>
+            <a href="#access" class="c-btn02"><span>手足のしびれ・冷え</span></a>
+            <a href="#access" class="c-btn02"><span>背中の張り・呼吸の浅さ</span></a>
+            <a href="#access" class="c-btn02"><span>野球肩・ランナー膝</span></a>
+          </div>
+        </div>
+        <div class="accordion-btn-wrap">
+          <button type="button" class="c-viewMoreBtn" id="accordionTrigger">もっと見る</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 11. FAQ ======================== -->
+    <section class="p-frontQa" id="faq">
+      <div class="l-wrapper">
+        <h2 class="c-ttl c-ttl--center fade-up"><span class="dual-dots" aria-hidden="true"></span>よくある質問</h2>
+        <div class="qa-list fade-up">
+          <article class="qa-card">
+            <h3 class="qa-card__q"><span>Q1.</span>予約なしでも施術を受けられますか？</h3>
+            <p class="qa-card__a">ご予約優先制となっておりますが、空きがあれば当日のご案内も可能です。お待たせしないためにも、WEB・LINEまたはお電話での事前予約をおすすめしております。</p>
+          </article>
+          <article class="qa-card">
+            <h3 class="qa-card__q"><span>Q2.</span>着替えは持参する必要がありますか？</h3>
+            <p class="qa-card__a">清潔なお着替え（上下）を無料でご用意しておりますので、スーツやスカートなどお仕事帰り・お出かけの服装のままお気軽にお越しいただけます。</p>
+          </article>
+          <article class="qa-card">
+            <h3 class="qa-card__q"><span>Q3.</span>ボキボキ鳴らすような痛い施術でしょうか？</h3>
+            <p class="qa-card__a">無理に強く押したり鳴らしたりする施術は行いません。お一人おひとりの体調とご希望に合わせて力加減を調整いたしますのでご安心ください。</p>
+          </article>
+          <article class="qa-card">
+            <h3 class="qa-card__q"><span>Q4.</span>健康保険や交通事故の自賠責保険は使えますか？</h3>
+            <p class="qa-card__a">急性・亜急性のケガには健康保険が適用されます。また交通事故によるむちうち等は自賠責保険適用で窓口負担0円にて施術が可能です。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== 12. FOOTER (#FBF6ED Top + #6A3A06 Copyright) ======================== -->
+  <footer class="l-footer" id="access">
+    <div class="l-footer__top">
+      <div class="l-wrapper">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="l-header__eyebrow">JR目黒駅東口から徒歩2分</span>
+            <p class="footer-clinic-name">目黒駅前接骨院（整体院併設）</p>
+            <p class="footer-addr">〒141-0021 東京都品川区上大崎2丁目15-8<br />目黒駅前テラスビル 2F</p>
+          </div>
+
+          <div class="footer-table-wrap">
+            <table class="hours-tbl">
+              <thead>
+                <tr><th>受付時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日祝</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>10:15–14:00</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>▲</td><td>▲</td></tr>
+                <tr><td>16:00–20:45</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>▲</td><td>▲</td></tr>
+              </tbody>
+            </table>
+            <p class="footer-hours-note">▲土日祝 9:00–13:00 / 15:00–17:30　年中無休（※年末年始除く）</p>
+          </div>
+
+          <div class="footer-cta-col">
+            <button type="button" class="footer-tel-link" data-open-tel>📞 03-6450-8219</button>
+            <div class="footer-btns">
+              <button type="button" class="c-btn c-btn--web" data-open-web>WEBで予約</button>
+              <button type="button" class="c-btn c-btn--line" data-open-line>LINEで予約</button>
+            </div>
+          </div>
+        </div>
+
+        <nav class="footer-sitemap" id="footerSitemap" aria-label="フッターナビゲーション">
+          <a href="#top">トップページ</a>
+          <a href="#symptom">当院のご案内</a>
+          <a href="#process">施術の流れ</a>
+          <a href="#faq">よくある質問</a>
+        </nav>
+      </div>
+    </div>
+    <p class="l-footer__copyright">Copyright &copy; 2026 目黒駅前接骨院（整体院併設） All rights reserved.</p>
+  </footer>
+
+  <!-- Unified Interactive Modal (Tel First/Return, WEB/LINE, Staff Detail) -->
+  <div class="c-modal" id="clinicModal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="c-modal__backdrop" data-close-modal></div>
+    <div class="c-modal__box">
+      <button type="button" class="c-modal__close" data-close-modal aria-label="閉じる">×</button>
+      <div id="clinicModalBody"></div>
+    </div>
+  </div>
+
+  <script src="src/main.js" type="module"></script>
+</body>
+</html>
